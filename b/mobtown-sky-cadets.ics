@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DIYPensacola//Shows//EN
+X-WR-CALNAME:diypensacola: MobTown Sky Cadets
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-11-28-bettys-east-hillbillies-mobtown-sky-cadets@diypensacola
+DTSTAMP:20261128T000000Z
+SEQUENCE:9728069
+DTSTART;TZID=America/Chicago:20261128T210000
+DTEND;TZID=America/Chicago:20261129T000000
+SUMMARY:East Hillbillies\, MobTown Sky Cadets\, Cletus Bean @ Betty’s
+DESCRIPTION:East Hillbillies\, MobTown Sky Cadets\, Cletus Bean\n9pm\n$10\n
+ https://diypensacola.com/s/2026-11-28-bettys-east-hillbillies-mobtown-sky-
+ cadets.html\n\nEast Hillbillies tonight at @bettys_on_belmont
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-11-28-bettys-east-hillbillies-mobtown-s
+ ky-cadets.html
+END:VEVENT
+END:VCALENDAR

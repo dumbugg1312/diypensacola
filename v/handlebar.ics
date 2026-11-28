@@ -23,20 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-handlebar-fatejacket-exformation@diypensacola
-DTSTAMP:20261123T000000Z
-SEQUENCE:14463090
-DTSTART;TZID=America/Chicago:20261127T190000
-DTEND;TZID=America/Chicago:20261127T220000
-SUMMARY:Fatejacket\, Exformation\, Jupiter Pilot @ The Handlebar
-DESCRIPTION:Fatejacket\, Exformation\, Jupiter Pilot\n7pm\n$10-$15\nhttps:/
- /diypensacola.com/s/2026-11-27-handlebar-fatejacket-exformation.html\n\n@f
- atejacket @exformationband @jupiterpilotband
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-11-27-handlebar-fatejacket-exformation.
- html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-handlebar-future-elevators-cavae-mundi@diypensacola
 DTSTAMP:20261123T000000Z
 SEQUENCE:12398578
@@ -152,6 +138,21 @@ LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-08-handlebar-cliff-cash.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-09-handlebar-the-void-winds-escape-ism@diypensacola
+DTSTAMP:20261128T000000Z
+SEQUENCE:3196990
+DTSTART;TZID=America/Chicago:20261209T200000
+DTEND;TZID=America/Chicago:20261209T230000
+SUMMARY:The Void Winds\, Escape-ism @ The Handlebar
+DESCRIPTION:The Void Winds\, Escape-ism\nThe Void Winds 8pm / Escape-ism 9p
+ m\n$25 donation\nhttps://diypensacola.com/s/2026-12-09-handlebar-the-void-
+ winds-escape-ism.html\n\nWPNX live broadcast Dec 9 at @thehandlebar850\n\n
+ @freeradiopnx @thevoid_winds
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-09-handlebar-the-void-winds-escape-i
+ sm.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-10-handlebar-your-arms-are-my-cocoon-febuary@diypensacola
 DTSTAMP:20261113T000000Z
 SEQUENCE:11858303
@@ -214,14 +215,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-handlebar-rickshaw-billies-burger-patrol@diypensacola
 DTSTAMP:20260921T000000Z
-SEQUENCE:7447187
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Rickshaw Billie’s Burger Patrol @ The Handlebar (time TBA)
-DESCRIPTION:Rickshaw Billie’s Burger Patrol\ntime not listed\, check the 
- venue\nhttps://diypensacola.com/s/2026-12-17-handlebar-rickshaw-billies-bu
- rger-patrol.html\n\nRickshaw Billie’s Burger Patrol dec 17 at @thehandle
- bar850
+SEQUENCE:5091333
+DTSTART;TZID=America/Chicago:20261217T190000
+DTEND;TZID=America/Chicago:20261217T220000
+SUMMARY:Rickshaw Billie’s Burger Patrol\, Brass Wizard\, The Family Magic
+  @ The Handlebar
+DESCRIPTION:Rickshaw Billie’s Burger Patrol\, Brass Wizard\, The Family M
+ agic\n7pm\nhttps://diypensacola.com/s/2026-12-17-handlebar-rickshaw-billie
+ s-burger-patrol.html\n\nRickshaw Billie’s Burger Patrol dec 17 at @theha
+ ndlebar850
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-17-handlebar-rickshaw-billies-burger
  -patrol.html
@@ -253,6 +255,22 @@ DESCRIPTION:Five Eight\, Heavy Kid\, The Bottoms\ndoors 7pm / show 8pm\nhtt
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-19-handlebar-five-eight-heavy-kid.ht
  ml
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-handlebar-ihatesundays-tirra-lirra@diypensacola
+DTSTAMP:20261128T000000Z
+SEQUENCE:3292312
+DTSTART;TZID=America/Chicago:20261220T180000
+DTEND;TZID=America/Chicago:20261220T214500
+SUMMARY:IHateSundays\, Tirra Lirra\, Machine +4 @ The Handlebar
+DESCRIPTION:IHateSundays\, Tirra Lirra\, Machine\, The Snatches\, Mother’
+ s Milk\, ReplacingyourstreetlightswithLEDs\, Kwitter\ndoors 6pm / show 6:4
+ 5pm\nhttps://diypensacola.com/s/2026-12-20-handlebar-ihatesundays-tirra-li
+ rra.html\n\nEmo locals showcase Dec 20 at @thehandlebar850\, benefit for G
+ ulf Coast Kids\n\n@theihatesundays @tirralirraband @mothersmilk.official
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-20-handlebar-ihatesundays-tirra-lirr
+ a.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-handlebar-ty-thomas-benefit-show-goodwin-rainer@diypensacola
@@ -343,6 +361,24 @@ DESCRIPTION:Silverada\n6pm\nhttps://diypensacola.com/s/2027-01-24-handlebar
  -silverada.html\n\nSilverada Jan 24 at @thehandlebar850
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-24-handlebar-silverada.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-handlebar-poolside-at-the-flamingo-demsfightinwords@diypensa
+ cola
+DTSTAMP:20261128T000000Z
+SEQUENCE:11559886
+DTSTART;TZID=America/Chicago:20270201T190000
+DTEND;TZID=America/Chicago:20270201T230000
+SUMMARY:Poolside at the Flamingo\, Demsfightinwords\, Oinkliteration +1 @ T
+ he Handlebar
+DESCRIPTION:Poolside at the Flamingo\, Demsfightinwords\, Oinkliteration\, 
+ Blindfold Knife Fight\ndoors 7pm / music 8pm\n$10 adv / $15 dos\nhttps://d
+ iypensacola.com/s/2027-02-01-handlebar-poolside-at-the-flamingo-demsfighti
+ nwords.html\n\nPoolside at the Flamingo Feb 1 at @thehandlebar850\n\n@wris
+ tmeetsrazorbooking @oinkliteration @blindfoldknifefightfl
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-02-01-handlebar-poolside-at-the-flaming
+ o-demsfightinwords.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-handlebar-never-easy-wayside@diypensacola
