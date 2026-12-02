@@ -23,19 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-17-handlebar-little-image@diypensacola
-DTSTAMP:20260919T000000Z
-SEQUENCE:480317
-DTSTART;TZID=America/Chicago:20261117T190000
-DTEND;TZID=America/Chicago:20261117T223000
-SUMMARY:Little Image\, Gabrielle Grace\, Morning Trips @ The Handlebar
-DESCRIPTION:Little Image\, Gabrielle Grace\, Morning Trips\ndoors 7pm / sho
- w 7:30pm\nhttps://diypensacola.com/s/2026-11-17-handlebar-little-image.htm
- l\n\nLittle Image at @thehandlebar850 Nov 17
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-11-17-handlebar-little-image.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-18-handlebar-wayne-hancock@diypensacola
 DTSTAMP:20260919T000000Z
 SEQUENCE:8517676
@@ -459,6 +446,21 @@ DESCRIPTION:Serena’s Fire\, Silenced\, Knives\, Widow Anchor\ndoors 7pm /
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-12-handlebar-serenas-fire-silenced.h
  tml
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-handlebar-katie-dineen-renee-amelia@diypensacola
+DTSTAMP:20261202T000000Z
+SEQUENCE:13668536
+DTSTART;TZID=America/Chicago:20261213T150000
+DTEND;TZID=America/Chicago:20261213T180000
+SUMMARY:Katie Dineen\, Renee Amelia\, Steve Herwin +2 @ The Handlebar
+DESCRIPTION:Katie Dineen\, Renee Amelia\, Steve Herwin\, Cori\, Uncle Emmin
+ gton\n3pm\n$10\nhttps://diypensacola.com/s/2026-12-13-handlebar-katie-dine
+ en-renee-amelia.html\n\nSongwriter rounds matinee Dec 13 at @thehandlebar8
+ 50\n\n@katiedineensings @steve.herwin
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-13-handlebar-katie-dineen-renee-amel
+ ia.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-the-den-spider-shed-coastal-high-school@diypensacola

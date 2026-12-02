@@ -39,4 +39,19 @@ LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-22-handlebar-ty-thomas-benefit-show-
  goodwin-rainer.html
 END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-handlebar-katie-dineen-renee-amelia@diypensacola
+DTSTAMP:20261202T000000Z
+SEQUENCE:13668536
+DTSTART;TZID=America/Chicago:20261213T150000
+DTEND;TZID=America/Chicago:20261213T180000
+SUMMARY:Katie Dineen\, Renee Amelia\, Steve Herwin +2 @ The Handlebar
+DESCRIPTION:Katie Dineen\, Renee Amelia\, Steve Herwin\, Cori\, Uncle Emmin
+ gton\n3pm\n$10\nhttps://diypensacola.com/s/2026-12-13-handlebar-katie-dine
+ en-renee-amelia.html\n\nSongwriter rounds matinee Dec 13 at @thehandlebar8
+ 50\n\n@katiedineensings @steve.herwin
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-13-handlebar-katie-dineen-renee-amel
+ ia.html
+END:VEVENT
 END:VCALENDAR
