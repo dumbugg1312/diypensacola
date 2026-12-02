@@ -37,6 +37,20 @@ LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-05-bettys-surfwax-tokyo-coyote.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-09-bettys-help-us-decorate-our-tree@diypensacola
+DTSTAMP:20261202T000000Z
+SEQUENCE:7711013
+DTSTART;TZID=America/Chicago:20261209T180000
+DTEND;TZID=America/Chicago:20261209T210000
+SUMMARY:Help Us Decorate Our Tree @ Betty’s
+DESCRIPTION:Help Us Decorate Our Tree\n6pm\nsliding scale\nhttps://diypensa
+ cola.com/s/2026-12-09-bettys-help-us-decorate-our-tree.html\n\nSupport the
+  NWFL Wildlife Sanctuary at @bettys_on_belmont Dec 9 💞
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-09-bettys-help-us-decorate-our-tree.
+ html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-10-bettys-holy-locust-johanna-rose-the-dreamboats@diypensacola
 DTSTAMP:20261005T000000Z
 SEQUENCE:4355348
