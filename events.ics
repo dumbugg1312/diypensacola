@@ -200,10 +200,11 @@ DTSTAMP:20261015T000000Z
 SEQUENCE:1378615
 DTSTART;TZID=America/Chicago:20261202T190000
 DTEND;TZID=America/Chicago:20261202T220000
-SUMMARY:20 Watt Tombstone @ The Handlebar
-DESCRIPTION:20 Watt Tombstone\nshow 7pm\nhttps://diypensacola.com/s/2026-12
- -02-handlebar-20-watt-tombstone.html\n\n20 Watt Tombstone Dec 2 at @thehan
- dlebar850
+SUMMARY:20 Watt Tombstone\, Power Bomb\, Coastal High School @ The Handleba
+ r
+DESCRIPTION:20 Watt Tombstone\, Power Bomb\, Coastal High School\nshow 7pm\
+ nhttps://diypensacola.com/s/2026-12-02-handlebar-20-watt-tombstone.html\n\
+ n20 Watt Tombstone Dec 2 at @thehandlebar850
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-02-handlebar-20-watt-tombstone.html
 END:VEVENT
@@ -229,10 +230,10 @@ DTSTAMP:20261005T000000Z
 SEQUENCE:2953118
 DTSTART;TZID=America/Chicago:20261204T190000
 DTEND;TZID=America/Chicago:20261204T220000
-SUMMARY:In Her Own Words\, Rematch @ The Handlebar
-DESCRIPTION:In Her Own Words\, Rematch\ndoors 7pm\nhttps://diypensacola.com
- /s/2026-12-04-handlebar-in-her-own-words.html\n\nIn Her Own Words Dec 4 at
-  @thehandlebar850
+SUMMARY:In Her Own Words\, Rematch\, Safety Training +1 @ The Handlebar
+DESCRIPTION:In Her Own Words\, Rematch\, Safety Training\, Empty Hands\ndoo
+ rs 7pm\nhttps://diypensacola.com/s/2026-12-04-handlebar-in-her-own-words.h
+ tml\n\nIn Her Own Words Dec 4 at @thehandlebar850
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-04-handlebar-in-her-own-words.html
 END:VEVENT
@@ -460,6 +461,22 @@ URL:https://diypensacola.com/s/2026-12-12-handlebar-serenas-fire-silenced.h
  tml
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-13-the-den-spider-shed-coastal-high-school@diypensacola
+DTSTAMP:20261201T000000Z
+SEQUENCE:5943014
+DTSTART;TZID=America/Chicago:20261213T180000
+DTEND;TZID=America/Chicago:20261213T220000
+SUMMARY:Spidershed\, Coastal High School\, replacingstreetlightswithleds +1
+  @ The Den
+DESCRIPTION:Spidershed\, Coastal High School\, replacingstreetlightswithled
+ s\, 10\,000 Pound Manatee\ndoors 6pm / music 7pm\n$10\nhttps://diypensacol
+ a.com/s/2026-12-13-the-den-spider-shed-coastal-high-school.html\n\nWack Me
+ tal Weekend with Spider Shed Dec 13!\n\n@spidershed.nwfl @chs0nline
+LOCATION:The Den
+URL:https://diypensacola.com/s/2026-12-13-the-den-spider-shed-coastal-high-
+ school.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-14-handlebar-wadeview-spidershed@diypensacola
 DTSTAMP:20261122T000000Z
 SEQUENCE:16693243
@@ -473,6 +490,22 @@ DESCRIPTION:Wadeview\, Spidershed\, Bastard Son\, 10\,000 Pound Manatee\ndo
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-14-handlebar-wadeview-spidershed.htm
  l
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-309-craft-night-with-wanda-doomy-wanda-doomy@diypensacola
+DTSTAMP:20261201T000000Z
+SEQUENCE:6243409
+DTSTART;TZID=America/Chicago:20261217T180000
+DTEND;TZID=America/Chicago:20261217T220000
+SUMMARY:Community Craft Night & Adult Swim with Wanda Doomy\, Wanda Doomy @
+  309
+DESCRIPTION:Community Craft Night & Adult Swim with Wanda Doomy\, Wanda Doo
+ my\n6-10pm\nfree\nhttps://diypensacola.com/s/2026-12-17-309-craft-night-wi
+ th-wanda-doomy-wanda-doomy.html\n\nCraft night with Wanda Doomy Dec 17 at 
+ @309punkproject!
+LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-17-309-craft-night-with-wanda-doomy-
+ wanda-doomy.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-handlebar-rickshaw-billies-burger-patrol@diypensacola
@@ -581,6 +614,24 @@ DESCRIPTION:Ty Thomas Benefit Show\, Goodwin Rainer\, Outlook Bleak\, Stufy
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-22-handlebar-ty-thomas-benefit-show-
  goodwin-rainer.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-309-wanda-doomy-309-air-artist-talk-closing-exhibition-wanda
+ -doomy@diypensacola
+DTSTAMP:20261201T000000Z
+SEQUENCE:7830353
+DTSTART;TZID=America/Chicago:20261227T180000
+DTEND;TZID=America/Chicago:20261227T220000
+SUMMARY:Wanda Doomy: 309 AIR Artist Talk & Closing Exhibition\, Wanda Doomy
+  @ 309
+DESCRIPTION:Wanda Doomy: 309 AIR Artist Talk & Closing Exhibition\, Wanda D
+ oomy\ndoors 6pm / talk 6:30pm\, until 10pm\nfree\nhttps://diypensacola.com
+ /s/2026-12-27-309-wanda-doomy-309-air-artist-talk-closing-exhibition-wanda
+ -doomy.html\n\nWanda Doomy artist talk + closing show Dec 27 at @309punkpr
+ oject!
+LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-27-309-wanda-doomy-309-air-artist-ta
+ lk-closing-exhibition-wanda-doomy.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-handlebar-the-thot-after-christmas-drag-show-thotberry-short

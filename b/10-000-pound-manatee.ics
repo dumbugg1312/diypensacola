@@ -37,4 +37,20 @@ LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-14-handlebar-wadeview-spidershed.htm
  l
 END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-the-den-spider-shed-coastal-high-school@diypensacola
+DTSTAMP:20261201T000000Z
+SEQUENCE:5943014
+DTSTART;TZID=America/Chicago:20261213T180000
+DTEND;TZID=America/Chicago:20261213T220000
+SUMMARY:Spidershed\, Coastal High School\, replacingstreetlightswithleds +1
+  @ The Den
+DESCRIPTION:Spidershed\, Coastal High School\, replacingstreetlightswithled
+ s\, 10\,000 Pound Manatee\ndoors 6pm / music 7pm\n$10\nhttps://diypensacol
+ a.com/s/2026-12-13-the-den-spider-shed-coastal-high-school.html\n\nWack Me
+ tal Weekend with Spider Shed Dec 13!\n\n@spidershed.nwfl @chs0nline
+LOCATION:The Den
+URL:https://diypensacola.com/s/2026-12-13-the-den-spider-shed-coastal-high-
+ school.html
+END:VEVENT
 END:VCALENDAR

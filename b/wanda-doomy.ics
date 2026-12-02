@@ -22,4 +22,38 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-27-309-wanda-doomy-309-air-artist-talk-closing-exhibition-wanda
+ -doomy@diypensacola
+DTSTAMP:20261201T000000Z
+SEQUENCE:7830353
+DTSTART;TZID=America/Chicago:20261227T180000
+DTEND;TZID=America/Chicago:20261227T220000
+SUMMARY:Wanda Doomy: 309 AIR Artist Talk & Closing Exhibition\, Wanda Doomy
+  @ 309
+DESCRIPTION:Wanda Doomy: 309 AIR Artist Talk & Closing Exhibition\, Wanda D
+ oomy\ndoors 6pm / talk 6:30pm\, until 10pm\nfree\nhttps://diypensacola.com
+ /s/2026-12-27-309-wanda-doomy-309-air-artist-talk-closing-exhibition-wanda
+ -doomy.html\n\nWanda Doomy artist talk + closing show Dec 27 at @309punkpr
+ oject!
+LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-27-309-wanda-doomy-309-air-artist-ta
+ lk-closing-exhibition-wanda-doomy.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-309-craft-night-with-wanda-doomy-wanda-doomy@diypensacola
+DTSTAMP:20261201T000000Z
+SEQUENCE:6243409
+DTSTART;TZID=America/Chicago:20261217T180000
+DTEND;TZID=America/Chicago:20261217T220000
+SUMMARY:Community Craft Night & Adult Swim with Wanda Doomy\, Wanda Doomy @
+  309
+DESCRIPTION:Community Craft Night & Adult Swim with Wanda Doomy\, Wanda Doo
+ my\n6-10pm\nfree\nhttps://diypensacola.com/s/2026-12-17-309-craft-night-wi
+ th-wanda-doomy-wanda-doomy.html\n\nCraft night with Wanda Doomy Dec 17 at 
+ @309punkproject!
+LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-17-309-craft-night-with-wanda-doomy-
+ wanda-doomy.html
+END:VEVENT
 END:VCALENDAR
