@@ -22,18 +22,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-02-handlebar-20-watt-tombstone@diypensacola
-DTSTAMP:20261015T000000Z
-SEQUENCE:1378615
-DTSTART;TZID=America/Chicago:20261202T190000
-DTEND;TZID=America/Chicago:20261202T220000
-SUMMARY:20 Watt Tombstone\, Power Bomb\, Coastal High School @ The Handleba
- r
-DESCRIPTION:20 Watt Tombstone\, Power Bomb\, Coastal High School\nshow 7pm\
- nhttps://diypensacola.com/s/2026-12-02-handlebar-20-watt-tombstone.html\n\
- n20 Watt Tombstone Dec 2 at @thehandlebar850
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-02-handlebar-20-watt-tombstone.html
-END:VEVENT
 END:VCALENDAR

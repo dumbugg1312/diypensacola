@@ -23,6 +23,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-03-bettys-snake-and-the-rabbit-dandelioness@diypensacola
+DTSTAMP:20261203T000000Z
+SEQUENCE:1943036
+DTSTART;TZID=America/Chicago:20261203T190000
+DTEND;TZID=America/Chicago:20261203T220000
+SUMMARY:Snake and the Rabbit\, dandelioness\, Mira Lazuli @ Betty’s
+DESCRIPTION:Snake and the Rabbit\, dandelioness\, Mira Lazuli\ndoors 7pm\nh
+ ttps://diypensacola.com/s/2026-12-03-bettys-snake-and-the-rabbit-dandelion
+ ess.html\n\nSnake and the Rabbit tonight at @bettys_on_belmont\n\n@snakean
+ dtherabbit
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-03-bettys-snake-and-the-rabbit-dande
+ lioness.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-05-bettys-surfwax-tokyo-coyote@diypensacola
 DTSTAMP:20261123T000000Z
 SEQUENCE:13272984
@@ -56,14 +71,30 @@ DTSTAMP:20261005T000000Z
 SEQUENCE:4355348
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Holy Locust\, Johanna Rose & The Dreamboats @ Betty’s (time TBA)
-DESCRIPTION:Holy Locust\, Johanna Rose & The Dreamboats\ntime not listed\, 
- check the venue\nhttps://diypensacola.com/s/2026-12-10-bettys-holy-locust-
- johanna-rose-the-dreamboats.html\n\nHoly Locust Dec 10 at @bettys_on_belmo
- nt!
+SUMMARY:Holy Locust\, Johanna Rose & The Dreamboats\, Other +1 @ Betty’s 
+ (time TBA)
+DESCRIPTION:Holy Locust\, Johanna Rose & The Dreamboats\, Other\, The Earth
+ ly Delights Sideshow\ntime not listed\, check the venue\nhttps://diypensac
+ ola.com/s/2026-12-10-bettys-holy-locust-johanna-rose-the-dreamboats.html\n
+ \nHoly Locust Dec 10 at @bettys_on_belmont!
 LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-10-bettys-holy-locust-johanna-rose-t
  he-dreamboats.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-bettys-deadly-fists-of-kung-fu-cursed-body@diypensacola
+DTSTAMP:20261203T000000Z
+SEQUENCE:10758652
+DTSTART;TZID=America/Chicago:20261212T200000
+DTEND;TZID=America/Chicago:20261212T230000
+SUMMARY:Deadly Fists of Kung Fu\, Cursed Body @ Betty’s
+DESCRIPTION:Deadly Fists of Kung Fu\, Cursed Body\n8pm\nhttps://diypensacol
+ a.com/s/2026-12-12-bettys-deadly-fists-of-kung-fu-cursed-body.html\n\nDead
+ ly Fists of Kung Fu vs. Cursed Body\, Dec 12 at @bettys_on_belmont\n\n@cur
+ sedbodyband
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-12-bettys-deadly-fists-of-kung-fu-cu
+ rsed-body.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-bettys-nye-bettys-bash@diypensacola

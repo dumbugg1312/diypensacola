@@ -22,4 +22,19 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-12-bettys-deadly-fists-of-kung-fu-cursed-body@diypensacola
+DTSTAMP:20261203T000000Z
+SEQUENCE:10758652
+DTSTART;TZID=America/Chicago:20261212T200000
+DTEND;TZID=America/Chicago:20261212T230000
+SUMMARY:Deadly Fists of Kung Fu\, Cursed Body @ Betty’s
+DESCRIPTION:Deadly Fists of Kung Fu\, Cursed Body\n8pm\nhttps://diypensacol
+ a.com/s/2026-12-12-bettys-deadly-fists-of-kung-fu-cursed-body.html\n\nDead
+ ly Fists of Kung Fu vs. Cursed Body\, Dec 12 at @bettys_on_belmont\n\n@cur
+ sedbodyband
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-12-bettys-deadly-fists-of-kung-fu-cu
+ rsed-body.html
+END:VEVENT
 END:VCALENDAR
