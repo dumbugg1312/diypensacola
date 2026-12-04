@@ -1,7 +1,7 @@
-var CACHE='diypensacola-17577ecf6335';
+var CACHE='diypensacola-b75c3fcb6561';
 var FONTS='diypensacola-fonts';
 var SHELL=["./", "offline.html", "style.css", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
-var PRECACHE=["flyers/thumbs/2026-12-03_handlebar_bubblegum-chainsaw.webp", "flyers/thumbs/2026-12-03_bettys_snake-and-the-rabbit.webp", "flyers/thumbs/2026-12-04_handlebar_in-her-own-words.webp", "flyers/thumbs/2026-12-05_handlebar_statement-of-pride.webp", "flyers/thumbs/2026-12-05_the-den_headcannon.webp", "flyers/thumbs/2026-12-05_bettys_surfwax.webp", "flyers/thumbs/2026-12-06_cordova-square_pensacola-punk-rock-flea-market.webp", "flyers/thumbs/2026-12-06_handlebar_the-crimson-armada.webp", "flyers/thumbs/2026-12-07_handlebar_d-r-i.webp", "flyers/thumbs/2026-12-08_handlebar_cliff-cash.webp", "flyers/thumbs/2026-12-09_bettys_help-us-decorate-our-tree.webp", "flyers/thumbs/2026-12-09_handlebar_the-void-winds.webp", "flyers/thumbs/2026-12-12_the-den_lesion.webp"];
+var PRECACHE=["flyers/thumbs/2026-12-04_handlebar_in-her-own-words.webp", "flyers/thumbs/2026-12-05_handlebar_statement-of-pride.webp", "flyers/thumbs/2026-12-05_the-den_headcannon.webp", "flyers/thumbs/2026-12-05_bettys_surfwax.webp", "flyers/thumbs/2026-12-06_cordova-square_pensacola-punk-rock-flea-market.webp", "flyers/thumbs/2026-12-06_handlebar_the-crimson-armada.webp", "flyers/thumbs/2026-12-07_handlebar_d-r-i.webp", "flyers/thumbs/2026-12-08_handlebar_cliff-cash.webp", "flyers/thumbs/2026-12-09_bettys_help-us-decorate-our-tree.webp", "flyers/thumbs/2026-12-09_handlebar_the-void-winds.webp", "flyers/thumbs/2026-12-10_handlebar_your-arms-are-my-cocoon.webp", "flyers/thumbs/2026-12-11_handlebar_the-casualties.webp"];
 var NAV_WAIT=3000;
 var ASSET_WAIT=1500;
 var slowAt=0;

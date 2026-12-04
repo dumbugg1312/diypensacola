@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DIYPensacola//Shows//EN
+X-WR-CALNAME:diypensacola: Drayton Sawyer
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-30-handlebar-scream-out-loud-drayton-sawyer@diypensacola
+DTSTAMP:20261204T000000Z
+SEQUENCE:15446968
+DTSTART;TZID=America/Chicago:20270130T180000
+DTEND;TZID=America/Chicago:20270130T220000
+SUMMARY:Scream Out Loud\, Drayton Sawyer\, Hopout +1 @ The Handlebar
+DESCRIPTION:Scream Out Loud\, Drayton Sawyer\, Hopout\, Afterdusk\ndoors 6p
+ m / show 7pm\n$15 at the door\nhttps://diypensacola.com/s/2027-01-30-handl
+ ebar-scream-out-loud-drayton-sawyer.html\n\nScream Out Loud self-titled al
+ bum anniversary Jan 30 at @thehandlebar850\, Drayton Sawyer reunion too!\n
+ \n@screamoutloudfl @hopout_theband @afterduskband
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-30-handlebar-scream-out-loud-drayton
+ -sawyer.html
+END:VEVENT
+END:VCALENDAR

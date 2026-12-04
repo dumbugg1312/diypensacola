@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DIYPensacola//Shows//EN
+X-WR-CALNAME:diypensacola: Silver and Gold Drag Show
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-13-handlebar-silver-and-gold-drag-show-andy-rodginous@diypensac
+ ola
+DTSTAMP:20261204T000000Z
+SEQUENCE:14205690
+DTSTART;TZID=America/Chicago:20261213T193000
+DTEND;TZID=America/Chicago:20261213T223000
+SUMMARY:Silver and Gold Drag Show\, Andy Rodginous\, Vantasia Divine +3 @ T
+ he Handlebar
+DESCRIPTION:Silver and Gold Drag Show\, Andy Rodginous\, Vantasia Divine\, 
+ Jay Jay DuVay\, Xena-Morphine\, Deja Amor\ndoors 7:30pm\n18+ $15 / 21+ $10
+ \nhttps://diypensacola.com/s/2026-12-13-handlebar-silver-and-gold-drag-sho
+ w-andy-rodginous.html\n\nSilver and Gold drag show Dec 13 at @thehandlebar
+ 850 💞\n\n@andy_rodginous @jayjay_duvay_king
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-13-handlebar-silver-and-gold-drag-sh
+ ow-andy-rodginous.html
+END:VEVENT
+END:VCALENDAR

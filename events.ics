@@ -23,20 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-19-handlebar-katie-dineen-hope-given@diypensacola
-DTSTAMP:20261103T000000Z
-SEQUENCE:15021192
-DTSTART;TZID=America/Chicago:20261119T180000
-DTEND;TZID=America/Chicago:20261119T210000
-SUMMARY:Katie Dineen\, Hope Given\, Jacob Brock +1 @ The Handlebar
-DESCRIPTION:Katie Dineen\, Hope Given\, Jacob Brock\, Ed Adams\n6pm\n$10\nh
- ttps://diypensacola.com/s/2026-11-19-handlebar-katie-dineen-hope-given.htm
- l\n\nSongwriter rounds Nov 19 at @thehandlebar850!\n\n@katiedineensings
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-11-19-handlebar-katie-dineen-hope-given
- .html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-handlebar-freddy-todd@diypensacola
 DTSTAMP:20261031T000000Z
 SEQUENCE:10020367
@@ -193,7 +179,8 @@ SUMMARY:Bubblegum Chainsaw\, Lettersfromcarswell\, Spidershed +1 @ The Hand
  lebar
 DESCRIPTION:Bubblegum Chainsaw\, Lettersfromcarswell\, Spidershed\, Lesion\
  ndoors 6pm / music 7pm\n$15\nhttps://diypensacola.com/s/2026-12-03-handleb
- ar-bubblegum-chainsaw-lettersfromcarswell.html
+ ar-bubblegum-chainsaw-lettersfromcarswell.html\n\nBubblegum Chainsaw this 
+ thursday at @thehandlebar850!
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-03-handlebar-bubblegum-chainsaw-lett
  ersfromcarswell.html
@@ -511,6 +498,24 @@ URL:https://diypensacola.com/s/2026-12-13-the-den-spider-shed-coastal-high-
  school.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-13-handlebar-silver-and-gold-drag-show-andy-rodginous@diypensac
+ ola
+DTSTAMP:20261204T000000Z
+SEQUENCE:14205690
+DTSTART;TZID=America/Chicago:20261213T193000
+DTEND;TZID=America/Chicago:20261213T223000
+SUMMARY:Silver and Gold Drag Show\, Andy Rodginous\, Vantasia Divine +3 @ T
+ he Handlebar
+DESCRIPTION:Silver and Gold Drag Show\, Andy Rodginous\, Vantasia Divine\, 
+ Jay Jay DuVay\, Xena-Morphine\, Deja Amor\ndoors 7:30pm\n18+ $15 / 21+ $10
+ \nhttps://diypensacola.com/s/2026-12-13-handlebar-silver-and-gold-drag-sho
+ w-andy-rodginous.html\n\nSilver and Gold drag show Dec 13 at @thehandlebar
+ 850 💞\n\n@andy_rodginous @jayjay_duvay_king
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-13-handlebar-silver-and-gold-drag-sh
+ ow-andy-rodginous.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-14-handlebar-wadeview-spidershed@diypensacola
 DTSTAMP:20261122T000000Z
 SEQUENCE:16693243
@@ -700,6 +705,23 @@ LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-31-bettys-nye-bettys-bash.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-10-handlebar-collective-dust-coralines-collapse@diypensacola
+DTSTAMP:20261204T000000Z
+SEQUENCE:7662432
+DTSTART;TZID=America/Chicago:20270110T180000
+DTEND;TZID=America/Chicago:20270110T213000
+SUMMARY:Collective Dust\, Coraline’s Collapse\, Pacific Skyline +3 @ The 
+ Handlebar
+DESCRIPTION:Collective Dust\, Coraline’s Collapse\, Pacific Skyline\, Slu
+ gbleed\, Bubblegum Chainsaw\, Silenced\ndoors 6pm / show 6:30pm\nhttps://d
+ iypensacola.com/s/2027-01-10-handlebar-collective-dust-coralines-collapse.
+ html\n\nCollective Dust Jan 10 at @thehandlebar850\n\n@slugbleed @bubblegu
+ m_chainsaw @silenced_mobileal
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-10-handlebar-collective-dust-coralin
+ es-collapse.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-12-handlebar-big-d-and-the-kids-table-omnigone@diypensacola
 DTSTAMP:20261027T000000Z
 SEQUENCE:8900996
@@ -753,6 +775,22 @@ DESCRIPTION:Silverada\n6pm\nhttps://diypensacola.com/s/2027-01-24-handlebar
  -silverada.html\n\nSilverada Jan 24 at @thehandlebar850
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-24-handlebar-silverada.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-handlebar-scream-out-loud-drayton-sawyer@diypensacola
+DTSTAMP:20261204T000000Z
+SEQUENCE:15446968
+DTSTART;TZID=America/Chicago:20270130T180000
+DTEND;TZID=America/Chicago:20270130T220000
+SUMMARY:Scream Out Loud\, Drayton Sawyer\, Hopout +1 @ The Handlebar
+DESCRIPTION:Scream Out Loud\, Drayton Sawyer\, Hopout\, Afterdusk\ndoors 6p
+ m / show 7pm\n$15 at the door\nhttps://diypensacola.com/s/2027-01-30-handl
+ ebar-scream-out-loud-drayton-sawyer.html\n\nScream Out Loud self-titled al
+ bum anniversary Jan 30 at @thehandlebar850\, Drayton Sawyer reunion too!\n
+ \n@screamoutloudfl @hopout_theband @afterduskband
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-30-handlebar-scream-out-loud-drayton
+ -sawyer.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-handlebar-poolside-at-the-flamingo-demsfightinwords@diypensa
