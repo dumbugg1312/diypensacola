@@ -23,19 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-handlebar-in-her-own-words@diypensacola
-DTSTAMP:20261005T000000Z
-SEQUENCE:2953118
-DTSTART;TZID=America/Chicago:20261204T190000
-DTEND;TZID=America/Chicago:20261204T220000
-SUMMARY:In Her Own Words\, Rematch\, Safety Training +1 @ The Handlebar
-DESCRIPTION:In Her Own Words\, Rematch\, Safety Training\, Empty Hands\ndoo
- rs 7pm\nhttps://diypensacola.com/s/2026-12-04-handlebar-in-her-own-words.h
- tml\n\nIn Her Own Words Dec 4 at @thehandlebar850
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-04-handlebar-in-her-own-words.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-handlebar-statement-of-pride-point-of-contact@diypensacola
 DTSTAMP:20260925T000000Z
 SEQUENCE:8571714
@@ -556,6 +543,25 @@ DESCRIPTION:Comehelpglo\, Shlumpy\, Comehelpmae\ntime not listed\, check th
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-03-26-handlebar-comehelpglo-shlumpy.htm
  l
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-27-handlebar-extermination-dismemberment-organectomy@diypensaco
+ la
+DTSTAMP:20261205T000000Z
+SEQUENCE:11056056
+DTSTART;TZID=America/Chicago:20270327T180000
+DTEND;TZID=America/Chicago:20270327T220000
+SUMMARY:Extermination Dismemberment\, Organectomy\, Vomit Forth +2 @ The Ha
+ ndlebar
+DESCRIPTION:Extermination Dismemberment\, Organectomy\, Vomit Forth\, Necro
+ ticGoreBeast\, Exformation\ndoors 6pm / music 7pm\n$15 adv / $20 dos\nhttp
+ s://diypensacola.com/s/2027-03-27-handlebar-extermination-dismemberment-or
+ ganectomy.html\n\nExtermination Dismemberment and Organectomy Mar 27 at @t
+ hehandlebar850 😤\n\n@vomitforth @exformationband @wristmeetsrazorbookin
+ g
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-03-27-handlebar-extermination-dismember
+ ment-organectomy.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-29-handlebar-marbin@diypensacola

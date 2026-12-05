@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DIYPensacola//Shows//EN
+X-WR-CALNAME:diypensacola shows
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-11-the-hoa-tirra-lirra-grave-chorus@diypensacola
+DTSTAMP:20261205T000000Z
+SEQUENCE:11291759
+DTSTART;TZID=America/Chicago:20261211T180000
+DTEND;TZID=America/Chicago:20261211T220000
+SUMMARY:Tirra Lirra\, Grave Chorus\, Outlook Bleak +2 @ The HOA
+DESCRIPTION:Tirra Lirra\, Grave Chorus\, Outlook Bleak\, The Snatches\, Kwi
+ tter\ndoors 6 / music 7\n$10 ($5 if you bring a Christmas tree ornament)\n
+ https://diypensacola.com/s/2026-12-11-the-hoa-tirra-lirra-grave-chorus.htm
+ l\n\nHoliday HOA meeting Dec 11\, DM @thehoa850 for the address\n\n@tirral
+ irraband @gravechorus @outlook_bleak @thesnatches @kwitter850
+LOCATION:The HOA
+URL:https://diypensacola.com/s/2026-12-11-the-hoa-tirra-lirra-grave-chorus.
+ html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:tonight: Tirra Lirra\, Grave Chorus\, Outlook Bleak\, The Snatc
+ hes\, Kwitter @ The HOA
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

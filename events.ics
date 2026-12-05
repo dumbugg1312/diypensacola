@@ -23,31 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-20-handlebar-freddy-todd@diypensacola
-DTSTAMP:20261031T000000Z
-SEQUENCE:10020367
-DTSTART;TZID=America/Chicago:20261120T200000
-DTEND;TZID=America/Chicago:20261120T230000
-SUMMARY:Freddy Todd @ The Handlebar
-DESCRIPTION:Freddy Todd\n8PM\nhttps://diypensacola.com/s/2026-11-20-handleb
- ar-freddy-todd.html\n\nFreddy Todd Nov 20 at @thehandlebar850!
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-11-20-handlebar-freddy-todd.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-20-bettys-valerie-sassyfras@diypensacola
-DTSTAMP:20261002T000000Z
-SEQUENCE:4923533
-DTSTART;TZID=America/Chicago:20261120T210000
-DTEND;TZID=America/Chicago:20261120T230000
-SUMMARY:Valerie SassyFras @ Betty’s
-DESCRIPTION:Valerie SassyFras\n9-11pm\nhttps://diypensacola.com/s/2026-11-2
- 0-bettys-valerie-sassyfras.html\n\nValerie SassyFras at @bettys_on_belmont
-  Nov 20 💞\n\n@valsassyfras
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-11-20-bettys-valerie-sassyfras.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-21-309-outcry-alchemists-of-rage-film-screening@diypensacola
 DTSTAMP:20261116T000000Z
 SEQUENCE:15848070
@@ -260,20 +235,6 @@ LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-05-bettys-surfwax-tokyo-coyote.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-06-cordova-square-pensacola-punk-rock-flea-market@diypensacola
-DTSTAMP:20261119T000000Z
-SEQUENCE:5355236
-DTSTART;TZID=America/Chicago:20261206T120000
-DTEND;TZID=America/Chicago:20261206T173000
-SUMMARY:Pensacola Punk Rock Flea Market @ Cordova Square
-DESCRIPTION:Pensacola Punk Rock Flea Market\n12pm-5:30pm\nfree\nhttps://diy
- pensacola.com/s/2026-12-06-cordova-square-pensacola-punk-rock-flea-market.
- html\n\nPensacola Punk Rock Flea Market Dec 6 at Cordova Square!
-LOCATION:Cordova Square
-URL:https://diypensacola.com/s/2026-12-06-cordova-square-pensacola-punk-roc
- k-flea-market.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-06-handlebar-the-crimson-armada-spiral@diypensacola
 DTSTAMP:20261021T000000Z
 SEQUENCE:10320299
@@ -392,6 +353,22 @@ LOCATION:The Den
 URL:https://diypensacola.com/s/2026-12-11-the-den-brotality-sacreus.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-the-hoa-tirra-lirra-grave-chorus@diypensacola
+DTSTAMP:20261205T000000Z
+SEQUENCE:11291759
+DTSTART;TZID=America/Chicago:20261211T180000
+DTEND;TZID=America/Chicago:20261211T220000
+SUMMARY:Tirra Lirra\, Grave Chorus\, Outlook Bleak +2 @ The HOA
+DESCRIPTION:Tirra Lirra\, Grave Chorus\, Outlook Bleak\, The Snatches\, Kwi
+ tter\ndoors 6 / music 7\n$10 ($5 if you bring a Christmas tree ornament)\n
+ https://diypensacola.com/s/2026-12-11-the-hoa-tirra-lirra-grave-chorus.htm
+ l\n\nHoliday HOA meeting Dec 11\, DM @thehoa850 for the address\n\n@tirral
+ irraband @gravechorus @outlook_bleak @thesnatches @kwitter850
+LOCATION:The HOA
+URL:https://diypensacola.com/s/2026-12-11-the-hoa-tirra-lirra-grave-chorus.
+ html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-handlebar-the-casualties-bullshit-detector@diypensacola
 DTSTAMP:20260925T000000Z
 SEQUENCE:12774571
@@ -465,6 +442,21 @@ DESCRIPTION:Deadly Fists of Kung Fu\, Cursed Body\n8pm\nhttps://diypensacol
 LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-12-bettys-deadly-fists-of-kung-fu-cu
  rsed-body.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-cordova-square-pensacola-punk-rock-flea-market@diypensacola
+DTSTAMP:20261205T000000Z
+SEQUENCE:14973654
+DTSTART;TZID=America/Chicago:20261213T120000
+DTEND;TZID=America/Chicago:20261213T173000
+SUMMARY:Pensacola Punk Rock Flea Market @ Cordova Square
+DESCRIPTION:Pensacola Punk Rock Flea Market\n12pm-5:30pm\nfree\nhttps://diy
+ pensacola.com/s/2026-12-13-cordova-square-pensacola-punk-rock-flea-market.
+ html\n\nPensacola Punk Rock Flea Market moved to Sunday Dec 13 at Cordova 
+ Square!
+LOCATION:Cordova Square
+URL:https://diypensacola.com/s/2026-12-13-cordova-square-pensacola-punk-roc
+ k-flea-market.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-handlebar-katie-dineen-renee-amelia@diypensacola
@@ -975,6 +967,25 @@ DESCRIPTION:Comehelpglo\, Shlumpy\, Comehelpmae\ntime not listed\, check th
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-03-26-handlebar-comehelpglo-shlumpy.htm
  l
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-27-handlebar-extermination-dismemberment-organectomy@diypensaco
+ la
+DTSTAMP:20261205T000000Z
+SEQUENCE:11056056
+DTSTART;TZID=America/Chicago:20270327T180000
+DTEND;TZID=America/Chicago:20270327T220000
+SUMMARY:Extermination Dismemberment\, Organectomy\, Vomit Forth +2 @ The Ha
+ ndlebar
+DESCRIPTION:Extermination Dismemberment\, Organectomy\, Vomit Forth\, Necro
+ ticGoreBeast\, Exformation\ndoors 6pm / music 7pm\n$15 adv / $20 dos\nhttp
+ s://diypensacola.com/s/2027-03-27-handlebar-extermination-dismemberment-or
+ ganectomy.html\n\nExtermination Dismemberment and Organectomy Mar 27 at @t
+ hehandlebar850 😤\n\n@vomitforth @exformationband @wristmeetsrazorbookin
+ g
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-03-27-handlebar-extermination-dismember
+ ment-organectomy.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-29-handlebar-marbin@diypensacola
