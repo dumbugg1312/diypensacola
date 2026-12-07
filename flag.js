@@ -410,16 +410,18 @@ if(!window.matchMedia||!matchMedia('(max-width:640px)').matches)return;
 v=localStorage.getItem(TK)||'';
 if(v==='done')return;
 var t=new Date(),d=t.getFullYear()+'-'+(t.getMonth()+1)+'-'+t.getDate(),p=v.split('|'),n=+p[0]||0;
-if(p[1]!==d){n++;localStorage.setItem(TK,n+'|'+d);}
-if(n>4)return;
+if(p[1]===d||n>=3)return;
+localStorage.setItem(TK,(n+1)+'|'+d);
 }catch(e){return;}
 tag=document.createElement('span');
 tag.className='wpnxtag';tag.setAttribute('aria-hidden','true');
 tag.textContent='live local radio';
 bar.appendChild(tag);
 tag.addEventListener('click',function(){chip.click();});
-function side(){tag.classList.toggle('away',(window.scrollY||0)>40);}
+var a2=document.getElementById('a2hs');
+function side(){tag.classList.toggle('away',(window.scrollY||0)>40||!!(a2&&!a2.hidden));}
 side();window.addEventListener('scroll',side,{passive:true});
+if(a2&&window.MutationObserver)new MutationObserver(side).observe(a2,{attributes:true,attributeFilter:['hidden']});
 chip.addEventListener('click',function(){
 try{localStorage.setItem(TK,'done');}catch(e){}
 window.removeEventListener('scroll',side);
