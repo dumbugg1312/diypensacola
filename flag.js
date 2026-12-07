@@ -406,7 +406,6 @@ window.__wpnx={toggle:toggle,stop:stop,state:function(){return [on,wait];}};
 (function(){
 var TK='wpnxtag',v,tag;
 try{
-if(!window.matchMedia||!matchMedia('(max-width:640px)').matches)return;
 v=localStorage.getItem(TK)||'';
 if(v==='done')return;
 var t=new Date(),d=t.getFullYear()+'-'+(t.getMonth()+1)+'-'+t.getDate(),p=v.split('|'),n=+p[0]||0;
