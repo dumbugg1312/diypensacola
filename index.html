@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; media-src https://wpnx.org; img-src 'self' data: https://diypensacola.goatcounter.com; font-src https://fonts.gstatic.com; connect-src 'self' https://api.github.com https://raw.githubusercontent.com https://diypensacola.goatcounter.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-rCn+6q2B8lSiN63BzUREu3v0ylkZIFbaDWKHS27eoas=' 'sha256-QhIIXQTZT99pdIHJqnSvbnZQW6cIKld4l13Z9Gohlzk='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; media-src https://wpnx.org; img-src 'self' data: https://diypensacola.goatcounter.com; font-src https://fonts.gstatic.com; connect-src 'self' https://api.github.com https://raw.githubusercontent.com https://diypensacola.goatcounter.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-cz2Nnyd208RkSUMUt0kfypaj+UO6kbPSxSc1ANhdyFo=' 'sha256-QhIIXQTZT99pdIHJqnSvbnZQW6cIKld4l13Z9Gohlzk='">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>punk, metal & diy shows in pensacola, fl · diypensacola</title>
 <meta name="google-site-verification" content="mCPAfeTI42S8iiavz0GuOHuEVdFiCpX39gd_E4Qo8lA">
@@ -216,7 +216,7 @@ document.addEventListener('DOMContentLoaded',function(){mo.disconnect();});
 <div class="drow" id="dprice"></div>
 <div class="drow" id="dage"></div>
 <p class="dcap" id="dcap"></p>
-<div class="dactions"><button id="dsave" class="dbtn savetoggle" type="button" aria-pressed="false">save this show</button><a id="ddir" class="dbtn" target="_blank" rel="noopener" hidden>directions</a><a id="dhousedm" class="dbtn" href="https://ig.me/m/diypensacola" target="_blank" rel="noopener" hidden>dm for the address &#8599;</a><a id="dcal" class="dbtn" download>add to calendar</a><a id="dvenpage" class="dbtn" href="#" hidden>venue page</a><a id="dpage" class="dbtn" href="#" hidden>this show's page</a><button id="dshare" class="dbtn" type="button">share this show</button></div>
+<div class="dactions"><button id="dsave" class="dbtn savetoggle" type="button" aria-pressed="false">save this show</button><a id="ddir" class="dbtn" target="_blank" rel="noopener" hidden>directions</a><a id="dhousedm" class="dbtn" href="https://ig.me/m/diypensacola" target="_blank" rel="noopener" hidden>dm for the address &#8599;</a><a id="dcal" class="dbtn" download>add to calendar</a><a id="dpage" class="dbtn" href="#" hidden>this show's page</a><button id="dshare" class="dbtn" type="button">share this show</button></div>
 </div>
 </div>
 </div>
@@ -663,7 +663,15 @@ bx.appendChild(l);
 });
 bx.hidden=!acts.length;
 }
-setText('dvenue',g('venuename')+(g('addr')?'  ·  '+g('addr'):g('city')?'  ·  '+g('city'):''));
+var dv=document.getElementById('dvenue');
+if(dv){
+var vn=g('venuename'), vsl=g('venue'), vtail=g('addr')?'  ·  '+g('addr'):g('city')?'  ·  '+g('city'):'';
+dv.textContent='';
+if(vn&&vsl){var va=document.createElement('a');va.href='v/'+vsl+'.html';va.textContent=vn;dv.appendChild(va);}
+else if(vn)dv.appendChild(document.createTextNode(vn));
+if(vtail)dv.appendChild(document.createTextNode(vtail));
+dv.hidden=!(vn||vtail);
+}
 var st=g('state');
 var dc=document.getElementById('dcancel');
 var al=g('alert'),mb=!st&&(al==='1'||al==='c');
@@ -686,8 +694,6 @@ var dir=document.getElementById('ddir'), du=g('dir');
 if(du&&!house&&!radio){dir.href=du;dir.hidden=false;dir.textContent=(g('addr')?'directions':'open in maps')+'\u00a0\u2197';}else{dir.hidden=true;}
 var cal=document.getElementById('dcal'), ic=g('ics');
 if(cal){if(ic&&!st){cal.href=ic;if(!window.dpIOS)cal.download=((g('lineup')||'event').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'')||'event')+'.ics';cal.hidden=false;}else{cal.hidden=true;}}
-var vp=document.getElementById('dvenpage'), vs=g('venue');
-if(vp){if(vs){vp.href='v/'+vs+'.html';vp.hidden=false;}else{vp.hidden=true;}}
 var dp=document.getElementById('dpage'), dpid=g('id');
 if(dp){if(dpid){dp.href='s/'+dpid+'.html';dp.hidden=false;}else{dp.hidden=true;}}
 var ds=document.getElementById('dsave');
