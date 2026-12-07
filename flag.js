@@ -403,6 +403,29 @@ paint();
 function toggle(){if(on)stop();else start();}
 chip.addEventListener('click',toggle);
 window.__wpnx={toggle:toggle,stop:stop,state:function(){return [on,wait];}};
+(function(){
+var TK='wpnxtag',v,tag;
+try{
+if(!window.matchMedia||!matchMedia('(max-width:640px)').matches)return;
+v=localStorage.getItem(TK)||'';
+if(v==='done')return;
+var t=new Date(),d=t.getFullYear()+'-'+(t.getMonth()+1)+'-'+t.getDate(),p=v.split('|'),n=+p[0]||0;
+if(p[1]!==d){n++;localStorage.setItem(TK,n+'|'+d);}
+if(n>4)return;
+}catch(e){return;}
+tag=document.createElement('span');
+tag.className='wpnxtag';tag.setAttribute('aria-hidden','true');
+tag.textContent='live local radio';
+bar.appendChild(tag);
+tag.addEventListener('click',function(){chip.click();});
+function side(){tag.classList.toggle('away',(window.scrollY||0)>40);}
+side();window.addEventListener('scroll',side,{passive:true});
+chip.addEventListener('click',function(){
+try{localStorage.setItem(TK,'done');}catch(e){}
+window.removeEventListener('scroll',side);
+if(tag.parentNode)tag.parentNode.removeChild(tag);
+});
+})();
 document.addEventListener('click',function(e){if(on&&ytface(e))stop();},true);
 function pageLink(a){
 if(!a||a.hasAttribute('download')||(a.target&&a.target!=='_self'))return false;
