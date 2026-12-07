@@ -22,4 +22,19 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-09-bunny-club-the-void-winds-escape-ism@diypensacola
+DTSTAMP:20261206T000000Z
+SEQUENCE:12408711
+DTSTART;TZID=America/Chicago:20261209T190000
+DTEND;TZID=America/Chicago:20261209T220000
+SUMMARY:The Void Winds\, Escape-ism @ Bunny Club
+DESCRIPTION:The Void Winds\, Escape-ism\n7pm\n$25 donation\nhttps://diypens
+ acola.com/s/2026-12-09-bunny-club-the-void-winds-escape-ism.html\n\nEscape
+ -ism and The Void Winds Dec 9 at the Bunny Club\n\n@freeradiopnx @thevoid_
+ winds
+LOCATION:Bunny Club
+URL:https://diypensacola.com/s/2026-12-09-bunny-club-the-void-winds-escape-
+ ism.html
+END:VEVENT
 END:VCALENDAR

@@ -23,51 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-21-309-outcry-alchemists-of-rage-film-screening@diypensacola
-DTSTAMP:20261116T000000Z
-SEQUENCE:15848070
-DTSTART;TZID=America/Chicago:20261121T180000
-DTEND;TZID=America/Chicago:20261121T213000
-SUMMARY:OUTCRY: Alchemists of Rage Film Screening @ 309
-DESCRIPTION:OUTCRY: Alchemists of Rage Film Screening\ndoors 6pm / film 6:3
- 0pm\nhttps://diypensacola.com/s/2026-11-21-309-outcry-alchemists-of-rage-f
- ilm-screening.html\n\nOUTCRY: Alchemists of Rage screening + artist Q&A No
- v 21 at @309punkproject
-LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-11-21-309-outcry-alchemists-of-rage-fil
- m-screening.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-handlebar-cremro-smith-aj-the-musician@diypensacola
-DTSTAMP:20261103T000000Z
-SEQUENCE:9705004
-DTSTART;TZID=America/Chicago:20261121T200000
-DTEND;TZID=America/Chicago:20261121T230000
-SUMMARY:CremRo Smith\, AJ The Musician\, Knuk +3 @ The Handlebar
-DESCRIPTION:CremRo Smith\, AJ The Musician\, Knuk\, Sco Mazzi\, Txnka\, Kia
- ra Symone\n8pm\nhttps://diypensacola.com/s/2026-11-21-handlebar-cremro-smi
- th-aj-the-musician.html\n\nCremRo Smith Nov 21 at @thehandlebar850!\n\n@cr
- emrosmith
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-11-21-handlebar-cremro-smith-aj-the-mus
- ician.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-bettys-other-ihatesundays@diypensacola
-DTSTAMP:20261104T000000Z
-SEQUENCE:9447994
-DTSTART;TZID=America/Chicago:20261121T200000
-DTEND;TZID=America/Chicago:20261122T000000
-SUMMARY:Other\, Ihatesundays\, Conflict of Interests +1 @ Betty’s
-DESCRIPTION:Other\, Ihatesundays\, Conflict of Interests\, beautysleep\ndoo
- rs 8 / music 9\n$10\nhttps://diypensacola.com/s/2026-11-21-bettys-other-ih
- atesundays.html\n\nWack Booking’s Pensacola debut\, Nov 21 at @bettys_on
- _belmont\n@otherband @theihatesundays @conflictofinterestsband @beautyslee
- p850
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-11-21-bettys-other-ihatesundays.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-handlebar-fatejacket-exformation@diypensacola
 DTSTAMP:20261123T000000Z
 SEQUENCE:14463090
@@ -292,19 +247,19 @@ URL:https://diypensacola.com/s/2026-12-09-bettys-help-us-decorate-our-tree.
  html
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-09-handlebar-the-void-winds-escape-ism@diypensacola
-DTSTAMP:20261128T000000Z
-SEQUENCE:3196990
-DTSTART;TZID=America/Chicago:20261209T200000
-DTEND;TZID=America/Chicago:20261209T230000
-SUMMARY:The Void Winds\, Escape-ism @ The Handlebar
-DESCRIPTION:The Void Winds\, Escape-ism\nThe Void Winds 8pm / Escape-ism 9p
- m\n$25 donation\nhttps://diypensacola.com/s/2026-12-09-handlebar-the-void-
- winds-escape-ism.html\n\nWPNX live broadcast Dec 9 at @thehandlebar850\n\n
- @freeradiopnx @thevoid_winds
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-09-handlebar-the-void-winds-escape-i
- sm.html
+UID:2026-12-09-bunny-club-the-void-winds-escape-ism@diypensacola
+DTSTAMP:20261206T000000Z
+SEQUENCE:12408711
+DTSTART;TZID=America/Chicago:20261209T190000
+DTEND;TZID=America/Chicago:20261209T220000
+SUMMARY:The Void Winds\, Escape-ism @ Bunny Club
+DESCRIPTION:The Void Winds\, Escape-ism\n7pm\n$25 donation\nhttps://diypens
+ acola.com/s/2026-12-09-bunny-club-the-void-winds-escape-ism.html\n\nEscape
+ -ism and The Void Winds Dec 9 at the Bunny Club\n\n@freeradiopnx @thevoid_
+ winds
+LOCATION:Bunny Club
+URL:https://diypensacola.com/s/2026-12-09-bunny-club-the-void-winds-escape-
+ ism.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-handlebar-your-arms-are-my-cocoon-febuary@diypensacola
