@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; media-src https://wpnx.org; img-src 'self' data: https://diypensacola.goatcounter.com; font-src https://fonts.gstatic.com; connect-src 'self' https://api.github.com https://raw.githubusercontent.com https://diypensacola.goatcounter.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-MkBzmrvxkY6kP12UCwJm1wbIWjoIfcDtOI92bdAzObA=' 'sha256-QhIIXQTZT99pdIHJqnSvbnZQW6cIKld4l13Z9Gohlzk='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; media-src https://wpnx.org; img-src 'self' data: https://diypensacola.goatcounter.com; font-src https://fonts.gstatic.com; connect-src 'self' https://api.github.com https://raw.githubusercontent.com https://diypensacola.goatcounter.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-rCn+6q2B8lSiN63BzUREu3v0ylkZIFbaDWKHS27eoas=' 'sha256-QhIIXQTZT99pdIHJqnSvbnZQW6cIKld4l13Z9Gohlzk='">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>punk, metal & diy shows in pensacola, fl · diypensacola</title>
 <meta name="google-site-verification" content="mCPAfeTI42S8iiavz0GuOHuEVdFiCpX39gd_E4Qo8lA">
@@ -2026,16 +2026,17 @@ tag=document.createElement('span');
 tag.className='wpnxtag';tag.setAttribute('aria-hidden','true');
 tag.textContent='live local radio';
 bar.appendChild(tag);
-tag.addEventListener('click',function(){chip.click();});
+tag.addEventListener('click',retire);
 var a2=document.getElementById('a2hs');
 function side(){tag.classList.toggle('away',(window.scrollY||0)>40||!!(a2&&!a2.hidden));}
 side();window.addEventListener('scroll',side,{passive:true});
 if(a2&&window.MutationObserver)new MutationObserver(side).observe(a2,{attributes:true,attributeFilter:['hidden']});
-chip.addEventListener('click',function(){
+function retire(){
 try{localStorage.setItem(TK,'done');}catch(e){}
 window.removeEventListener('scroll',side);
 if(tag.parentNode)tag.parentNode.removeChild(tag);
-});
+}
+chip.addEventListener('click',retire);
 })();
 document.addEventListener('click',function(e){if(on&&ytface(e))stop();},true);
 function pageLink(a){

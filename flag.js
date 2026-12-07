@@ -416,16 +416,17 @@ tag=document.createElement('span');
 tag.className='wpnxtag';tag.setAttribute('aria-hidden','true');
 tag.textContent='live local radio';
 bar.appendChild(tag);
-tag.addEventListener('click',function(){chip.click();});
+tag.addEventListener('click',retire);
 var a2=document.getElementById('a2hs');
 function side(){tag.classList.toggle('away',(window.scrollY||0)>40||!!(a2&&!a2.hidden));}
 side();window.addEventListener('scroll',side,{passive:true});
 if(a2&&window.MutationObserver)new MutationObserver(side).observe(a2,{attributes:true,attributeFilter:['hidden']});
-chip.addEventListener('click',function(){
+function retire(){
 try{localStorage.setItem(TK,'done');}catch(e){}
 window.removeEventListener('scroll',side);
 if(tag.parentNode)tag.parentNode.removeChild(tag);
-});
+}
+chip.addEventListener('click',retire);
 })();
 document.addEventListener('click',function(e){if(on&&ytface(e))stop();},true);
 function pageLink(a){
