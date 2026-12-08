@@ -23,6 +23,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-17-downtown-music-hall-bunny-the-bear-dot-dot-curve@diypensacol
+ a
+DTSTAMP:20261109T000000Z
+SEQUENCE:7822355
+DTSTART;TZID=America/Chicago:20261217T180000
+DTEND;TZID=America/Chicago:20261217T220000
+SUMMARY:Bunny The Bear\, Dot Dot Curve :)\, Mourning Glories +1 @ Downtown 
+ Music Hall
+DESCRIPTION:Bunny The Bear\, Dot Dot Curve :)\, Mourning Glories\, Coastal 
+ High School\ndoors 6pm / music 7pm\n$15 adv / $20 door\nhttps://diypensaco
+ la.com/s/2026-12-17-downtown-music-hall-bunny-the-bear-dot-dot-curve.html\
+ n\nBunny The Bear 15 year anniversary tour\, Dec 17 at @downtown_music_hal
+ l\n\n@thebunnythebear @wristmeetsrazorbooking
+LOCATION:Downtown Music Hall
+URL:https://diypensacola.com/s/2026-12-17-downtown-music-hall-bunny-the-bea
+ r-dot-dot-curve.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-13-the-den-spider-shed-coastal-high-school@diypensacola
 DTSTAMP:20261201T000000Z
 SEQUENCE:5943014

@@ -1,7 +1,7 @@
-var CACHE='diypensacola-f622152504d9';
+var CACHE='diypensacola-dbbed5af0150';
 var FONTS='diypensacola-fonts';
 var SHELL=["./", "offline.html", "style.css", "style.css?v=cbc5aed841", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
-var PRECACHE=["flyers/thumbs/2026-12-07_handlebar_d-r-i.webp", "flyers/thumbs/2026-12-08_handlebar_cliff-cash.webp", "flyers/thumbs/2026-12-09_bettys_help-us-decorate-our-tree.webp", "flyers/thumbs/2026-12-09_bunny-club_the-void-winds.webp", "flyers/thumbs/2026-12-10_handlebar_your-arms-are-my-cocoon.webp", "flyers/thumbs/2026-12-10_bettys_holy-locust.webp", "flyers/thumbs/2026-12-11_the-den_brotality.webp", "flyers/thumbs/2026-12-11_the-hoa_tirra-lirra.webp", "flyers/thumbs/2026-12-11_handlebar_the-casualties.webp", "flyers/thumbs/2026-12-12_the-den_lesion.webp"];
+var PRECACHE=["flyers/thumbs/2026-12-08_handlebar_cliff-cash.webp", "flyers/thumbs/2026-12-09_bettys_help-us-decorate-our-tree.webp", "flyers/thumbs/2026-12-09_bunny-club_the-void-winds.webp", "flyers/thumbs/2026-12-10_handlebar_your-arms-are-my-cocoon.webp", "flyers/thumbs/2026-12-10_bettys_holy-locust.webp", "flyers/thumbs/2026-12-11_the-den_brotality.webp", "flyers/thumbs/2026-12-11_the-hoa_tirra-lirra.webp", "flyers/thumbs/2026-12-11_handlebar_the-casualties.webp", "flyers/thumbs/2026-12-12_the-den_lesion.webp", "flyers/thumbs/2026-12-12_handlebar_serenas-fire.webp"];
 var NAV_WAIT=3000;
 var ASSET_WAIT=1500;
 var slowAt=0;

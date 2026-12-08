@@ -23,20 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-handlebar-d-r-i-authors-of-fate@diypensacola
-DTSTAMP:20261015T000000Z
-SEQUENCE:276495
-DTSTART;TZID=America/Chicago:20261207T190000
-DTEND;TZID=America/Chicago:20261207T220000
-SUMMARY:D.R.I.\, Authors of Fate\, Cursed Body @ The Handlebar
-DESCRIPTION:D.R.I.\, Authors of Fate\, Cursed Body\nshow 7pm\nhttps://diype
- nsacola.com/s/2026-12-07-handlebar-d-r-i-authors-of-fate.html\n\nD.R.I. De
- c 7 at @thehandlebar850
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-07-handlebar-d-r-i-authors-of-fate.h
- tml
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-08-handlebar-cliff-cash@diypensacola
 DTSTAMP:20260919T000000Z
 SEQUENCE:16159064
@@ -467,6 +453,31 @@ DESCRIPTION:Wild Pink\, Why Bonnie\ndoors 7pm / show 7:30pm\nhttps://diypen
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-03-09-handlebar-wild-pink-why-bonnie.ht
  ml
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-14-handlebar-slothrust@diypensacola
+DTSTAMP:20261208T000000Z
+SEQUENCE:5648337
+DTSTART;TZID=America/Chicago:20270314T180000
+DTEND;TZID=America/Chicago:20270314T220000
+SUMMARY:Slothrust @ The Handlebar
+DESCRIPTION:Slothrust\ndoors 6pm / show 7pm\nhttps://diypensacola.com/s/202
+ 7-03-14-handlebar-slothrust.html\n\nSlothrust Mar 14 at @thehandlebar850
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-03-14-handlebar-slothrust.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-24-handlebar-lunar-vacation@diypensacola
+DTSTAMP:20261208T000000Z
+SEQUENCE:10257766
+DTSTART;TZID=America/Chicago:20270324T190000
+DTEND;TZID=America/Chicago:20270324T230000
+SUMMARY:Lunar Vacation @ The Handlebar
+DESCRIPTION:Lunar Vacation\ndoors 7pm / show 8pm\nhttps://diypensacola.com/
+ s/2027-03-24-handlebar-lunar-vacation.html\n\nLunar Vacation Mar 24 at @th
+ ehandlebar850\n@lunar_vacation
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-03-24-handlebar-lunar-vacation.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-25-handlebar-comehelpglo-shlumpy@diypensacola
