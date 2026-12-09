@@ -726,6 +726,19 @@ LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-24-handlebar-silverada.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-25-handlebar-oh-sleeper-nygma@diypensacola
+DTSTAMP:20261209T000000Z
+SEQUENCE:12775744
+DTSTART;TZID=America/Chicago:20270125T180000
+DTEND;TZID=America/Chicago:20270125T220000
+SUMMARY:Oh\, Sleeper\, NYGMA @ The Handlebar
+DESCRIPTION:Oh\, Sleeper\, NYGMA\ndoors 6pm / show 7pm\nhttps://diypensacol
+ a.com/s/2027-01-25-handlebar-oh-sleeper-nygma.html\n\nOh\, Sleeper Jan 25 
+ at @thehandlebar850!
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-25-handlebar-oh-sleeper-nygma.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-30-handlebar-scream-out-loud-drayton-sawyer@diypensacola
 DTSTAMP:20261204T000000Z
 SEQUENCE:15446968

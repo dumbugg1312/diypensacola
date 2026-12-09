@@ -23,19 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-08-handlebar-cliff-cash@diypensacola
-DTSTAMP:20260919T000000Z
-SEQUENCE:16159064
-DTSTART;TZID=America/Chicago:20261208T190000
-DTEND;TZID=America/Chicago:20261208T224000
-SUMMARY:Cliff Cash @ The Handlebar
-DESCRIPTION:Cliff Cash\ndoors 7pm / show 7:40pm\nhttps://diypensacola.com/s
- /2026-12-08-handlebar-cliff-cash.html\n\nCliff Cash Dec 8 at @thehandlebar
- 850 😤\n\n@cliffcashcomedy
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-08-handlebar-cliff-cash.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-10-handlebar-your-arms-are-my-cocoon-febuary@diypensacola
 DTSTAMP:20261113T000000Z
 SEQUENCE:11858303
@@ -294,6 +281,19 @@ DESCRIPTION:Silverada\n6pm\nhttps://diypensacola.com/s/2027-01-24-handlebar
  -silverada.html\n\nSilverada Jan 24 at @thehandlebar850
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-24-handlebar-silverada.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-handlebar-oh-sleeper-nygma@diypensacola
+DTSTAMP:20261209T000000Z
+SEQUENCE:12775744
+DTSTART;TZID=America/Chicago:20270125T180000
+DTEND;TZID=America/Chicago:20270125T220000
+SUMMARY:Oh\, Sleeper\, NYGMA @ The Handlebar
+DESCRIPTION:Oh\, Sleeper\, NYGMA\ndoors 6pm / show 7pm\nhttps://diypensacol
+ a.com/s/2027-01-25-handlebar-oh-sleeper-nygma.html\n\nOh\, Sleeper Jan 25 
+ at @thehandlebar850!
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-25-handlebar-oh-sleeper-nygma.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-handlebar-scream-out-loud-drayton-sawyer@diypensacola
