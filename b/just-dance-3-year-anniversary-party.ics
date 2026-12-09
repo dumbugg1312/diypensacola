@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DIYPensacola//Shows//EN
+X-WR-CALNAME:diypensacola: Just Dance 3 Year Anniversary Party
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-08-21-bettys-just-dance-3-year-anniversary-party@diypensacola
+DTSTAMP:20261209T000000Z
+SEQUENCE:181335
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Just Dance 3 Year Anniversary Party @ Betty’s (time TBA)
+DESCRIPTION:Just Dance 3 Year Anniversary Party\ntime not listed\, check th
+ e venue\nhttps://diypensacola.com/s/2027-08-21-bettys-just-dance-3-year-an
+ niversary-party.html\n\nJust Dance Aug 21 at @bettys_on_belmont\, 3 year a
+ nniversary party!\n\n@just.dance.850
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-08-21-bettys-just-dance-3-year-annivers
+ ary-party.html
+END:VEVENT
+END:VCALENDAR

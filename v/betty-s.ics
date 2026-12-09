@@ -81,4 +81,58 @@ DESCRIPTION:NYE Betty’s Bash\ntime not listed\, check the venue\nhttps://
 LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-31-bettys-nye-bettys-bash.html
 END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-bettys-just-dance@diypensacola
+DTSTAMP:20261209T000000Z
+SEQUENCE:6732085
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Just Dance @ Betty’s (time TBA)
+DESCRIPTION:Just Dance\ntime not listed\, check the venue\nhttps://diypensa
+ cola.com/s/2027-03-20-bettys-just-dance.html\n\nJust Dance Mar 20 at @bett
+ ys_on_belmont!\n\n@just.dance.850
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-03-20-bettys-just-dance.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-29-bettys-just-dance@diypensacola
+DTSTAMP:20261209T000000Z
+SEQUENCE:8143243
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Just Dance @ Betty’s (time TBA)
+DESCRIPTION:Just Dance\ntime not listed\, check the venue\nhttps://diypensa
+ cola.com/s/2027-05-29-bettys-just-dance.html\n\nJust Dance May 29 at @bett
+ ys_on_belmont!\n\n@just.dance.850
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-05-29-bettys-just-dance.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-21-bettys-just-dance-3-year-anniversary-party@diypensacola
+DTSTAMP:20261209T000000Z
+SEQUENCE:181335
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Just Dance 3 Year Anniversary Party @ Betty’s (time TBA)
+DESCRIPTION:Just Dance 3 Year Anniversary Party\ntime not listed\, check th
+ e venue\nhttps://diypensacola.com/s/2027-08-21-bettys-just-dance-3-year-an
+ niversary-party.html\n\nJust Dance Aug 21 at @bettys_on_belmont\, 3 year a
+ nniversary party!\n\n@just.dance.850
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-08-21-bettys-just-dance-3-year-annivers
+ ary-party.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-16-bettys-just-dance@diypensacola
+DTSTAMP:20261209T000000Z
+SEQUENCE:13322906
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Just Dance @ Betty’s (time TBA)
+DESCRIPTION:Just Dance\ntime not listed\, check the venue\nhttps://diypensa
+ cola.com/s/2027-10-16-bettys-just-dance.html\n\nJust Dance Oct 16 at @bett
+ ys_on_belmont!\n\n@just.dance.850
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-10-16-bettys-just-dance.html
+END:VEVENT
 END:VCALENDAR
