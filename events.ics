@@ -339,6 +339,18 @@ URL:https://diypensacola.com/s/2026-12-11-handlebar-the-casualties-bullshit
  -detector.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-pensacola-cinema-art-naza@diypensacola
+DTSTAMP:20261210T000000Z
+SEQUENCE:16473734
+DTSTART;TZID=America/Chicago:20261212T130000
+DTEND;TZID=America/Chicago:20261212T160000
+SUMMARY:NAZA @ Pensacola Cinema Art
+DESCRIPTION:NAZA\n1pm\n$10 donation\nhttps://diypensacola.com/s/2026-12-12-
+ pensacola-cinema-art-naza.html
+LOCATION:Pensacola Cinema Art
+URL:https://diypensacola.com/s/2026-12-12-pensacola-cinema-art-naza.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-the-den-lesion-caca-del-diablo@diypensacola
 DTSTAMP:20261122T000000Z
 SEQUENCE:13922503
@@ -427,6 +439,20 @@ DESCRIPTION:Katie Dineen\, Renee Amelia\, Steve Herwin\, Cori\, Uncle Emmin
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-13-handlebar-katie-dineen-renee-amel
  ia.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-golden-hour-linoprint-workshop-eden-o@diypensacola
+DTSTAMP:20261210T000000Z
+SEQUENCE:13365342
+DTSTART;TZID=America/Chicago:20261213T150000
+DTEND;TZID=America/Chicago:20261213T170000
+SUMMARY:Linoprint Workshop\, Eden O. @ Golden Hour
+DESCRIPTION:Linoprint Workshop\, Eden O.\n3-5pm\n$30\nhttps://diypensacola.
+ com/s/2026-12-13-golden-hour-linoprint-workshop-eden-o.html\n\nLinoprint w
+ orkshop with Eden O.\n\n@the.undergrowth
+LOCATION:Golden Hour
+URL:https://diypensacola.com/s/2026-12-13-golden-hour-linoprint-workshop-ed
+ en-o.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-the-den-spider-shed-coastal-high-school@diypensacola
@@ -1006,6 +1032,20 @@ DESCRIPTION:Marbin\ndoors 6pm / show 7pm\nhttps://diypensacola.com/s/2027-0
  3-29-handlebar-marbin.html\n\nMarbin Mar 29 at @thehandlebar850
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-03-29-handlebar-marbin.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-13-handlebar-mike-watt-the-missingmen@diypensacola
+DTSTAMP:20261210T000000Z
+SEQUENCE:5077676
+DTSTART;TZID=America/Chicago:20270413T190000
+DTEND;TZID=America/Chicago:20270413T224500
+SUMMARY:Mike Watt + The Missingmen @ The Handlebar
+DESCRIPTION:Mike Watt + The Missingmen\ndoors 7pm / show 7:45pm\nhttps://di
+ ypensacola.com/s/2027-04-13-handlebar-mike-watt-the-missingmen.html\n\nMik
+ e Watt + The Missingmen Apr 13 at @thehandlebar850!
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-04-13-handlebar-mike-watt-the-missingme
+ n.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-handlebar-the-menzingers-hot-water-music@diypensacola

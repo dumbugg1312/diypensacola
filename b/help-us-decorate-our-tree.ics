@@ -22,18 +22,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-09-bettys-help-us-decorate-our-tree@diypensacola
-DTSTAMP:20261202T000000Z
-SEQUENCE:7711013
-DTSTART;TZID=America/Chicago:20261209T180000
-DTEND;TZID=America/Chicago:20261209T210000
-SUMMARY:Help Us Decorate Our Tree @ Betty’s
-DESCRIPTION:Help Us Decorate Our Tree\n6pm\nsliding scale\nhttps://diypensa
- cola.com/s/2026-12-09-bettys-help-us-decorate-our-tree.html\n\nSupport the
-  NWFL Wildlife Sanctuary at @bettys_on_belmont Dec 9 💞
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-09-bettys-help-us-decorate-our-tree.
- html
-END:VEVENT
 END:VCALENDAR

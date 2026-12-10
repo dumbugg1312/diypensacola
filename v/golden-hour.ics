@@ -22,4 +22,18 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-13-golden-hour-linoprint-workshop-eden-o@diypensacola
+DTSTAMP:20261210T000000Z
+SEQUENCE:13365342
+DTSTART;TZID=America/Chicago:20261213T150000
+DTEND;TZID=America/Chicago:20261213T170000
+SUMMARY:Linoprint Workshop\, Eden O. @ Golden Hour
+DESCRIPTION:Linoprint Workshop\, Eden O.\n3-5pm\n$30\nhttps://diypensacola.
+ com/s/2026-12-13-golden-hour-linoprint-workshop-eden-o.html\n\nLinoprint w
+ orkshop with Eden O.\n\n@the.undergrowth
+LOCATION:Golden Hour
+URL:https://diypensacola.com/s/2026-12-13-golden-hour-linoprint-workshop-ed
+ en-o.html
+END:VEVENT
 END:VCALENDAR
