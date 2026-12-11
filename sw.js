@@ -1,4 +1,4 @@
-var CACHE='diypensacola-f7e70e62846c';
+var CACHE='diypensacola-974eeb7409de';
 var FONTS='diypensacola-fonts';
 var SHELL=["./", "offline.html", "style.css", "style.css?v=cbc5aed841", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
 var PRECACHE=["flyers/thumbs/2026-12-10_handlebar_your-arms-are-my-cocoon.webp", "flyers/thumbs/2026-12-10_bettys_holy-locust.webp", "flyers/thumbs/2026-12-11_the-den_brotality.webp", "flyers/thumbs/2026-12-11_the-hoa_tirra-lirra.webp", "flyers/thumbs/2026-12-11_handlebar_the-casualties.webp", "flyers/thumbs/2026-12-12_pensacola-cinema-art_naza.webp", "flyers/thumbs/2026-12-12_the-den_lesion.webp", "flyers/thumbs/2026-12-12_pacific-kava-bar_torso-man.webp", "flyers/thumbs/2026-12-12_handlebar_serenas-fire.webp", "flyers/thumbs/2026-12-12_bettys_deadly-fists-of-kung-fu.webp"];
