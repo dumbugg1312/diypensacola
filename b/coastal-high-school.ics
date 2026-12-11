@@ -40,37 +40,4 @@ LOCATION:Downtown Music Hall
 URL:https://diypensacola.com/s/2026-12-17-downtown-music-hall-bunny-the-bea
  r-dot-dot-curve.html
 END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-the-den-spider-shed-coastal-high-school@diypensacola
-DTSTAMP:20261201T000000Z
-SEQUENCE:5493736
-DTSTART;TZID=America/Chicago:20261213T180000
-DTEND;TZID=America/Chicago:20261213T220000
-SUMMARY:Spidershed\, Coastal High School\, replacingstreetlightswithleds +1
-  @ The Den
-DESCRIPTION:Spidershed\, Coastal High School\, replacingstreetlightswithled
- s\, 10\,000 Pound Manatee\ndoors 6pm / music 7pm\n$10\nhttps://diypensacol
- a.com/s/2026-12-13-the-den-spider-shed-coastal-high-school.html\n\nWack Me
- tal Weekend with Spider Shed Dec 13!\n\n@spidershed.nwfl @chs0nline
-LOCATION:The Den
-URL:https://diypensacola.com/s/2026-12-13-the-den-spider-shed-coastal-high-
- school.html
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-the-den-brotality-sacreus@diypensacola
-DTSTAMP:20260915T000000Z
-SEQUENCE:10688807
-DTSTART;TZID=America/Chicago:20261211T180000
-DTEND;TZID=America/Chicago:20261211T220000
-SUMMARY:Brotality\, Sacreus\, Coastal High School @ The Den
-DESCRIPTION:Brotality\, Sacreus\, Coastal High School\ndoors 6pm\, music 7p
- m\n$10 adv / $15 dos\nhttps://diypensacola.com/s/2026-12-11-the-den-brotal
- ity-sacreus.html\n\nbrotality\, sacreus\, and coastal highschool at the de
- n\, friday december 11. doors 6\, music at 7. $10 advance\, $15 at the doo
- r.
-LOCATION:The Den
-URL:https://diypensacola.com/s/2026-12-11-the-den-brotality-sacreus.html
-STATUS:CANCELLED
-END:VEVENT
 END:VCALENDAR

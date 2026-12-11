@@ -1,7 +1,7 @@
-var CACHE='diypensacola-d40f4630dac3';
+var CACHE='diypensacola-b6ae04278df0';
 var FONTS='diypensacola-fonts';
 var SHELL=["./", "offline.html", "style.css", "style.css?v=cbc5aed841", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
-var PRECACHE=["flyers/thumbs/2026-12-11_the-den_brotality.webp", "flyers/thumbs/2026-12-11_the-hoa_tirra-lirra.webp", "flyers/thumbs/2026-12-11_handlebar_the-casualties.webp", "flyers/thumbs/2026-12-12_pensacola-cinema-art_naza.webp", "flyers/thumbs/2026-12-12_the-den_lesion.webp", "flyers/thumbs/2026-12-12_pacific-kava-bar_torso-man.webp", "flyers/thumbs/2026-12-12_handlebar_serenas-fire.webp", "flyers/thumbs/2026-12-12_bettys_deadly-fists-of-kung-fu.webp", "flyers/thumbs/2026-12-13_cordova-square_pensacola-punk-rock-flea-market.webp", "flyers/thumbs/2026-12-13_handlebar_katie-dineen.webp", "flyers/thumbs/2026-12-13_the-den_spider-shed.webp"];
+var PRECACHE=["flyers/thumbs/2026-12-11_the-hoa_tirra-lirra.webp", "flyers/thumbs/2026-12-11_handlebar_the-casualties.webp", "flyers/thumbs/2026-12-12_pensacola-cinema-art_naza.webp", "flyers/thumbs/2026-12-12_pacific-kava-bar_torso-man.webp", "flyers/thumbs/2026-12-12_handlebar_serenas-fire.webp", "flyers/thumbs/2026-12-12_bettys_deadly-fists-of-kung-fu.webp", "flyers/thumbs/2026-12-13_cordova-square_pensacola-punk-rock-flea-market.webp", "flyers/thumbs/2026-12-13_handlebar_katie-dineen.webp", "flyers/thumbs/2026-12-13_golden-hour_linoprint-workshop.webp", "flyers/thumbs/2026-12-13_handlebar_silver-and-gold-drag-show.webp", "flyers/thumbs/2026-12-18_handlebar_whitmer-thomas.webp", "flyers/thumbs/2026-12-19_309_weirdo-the-story-of-five-eight.webp"];
 var NAV_WAIT=3000;
 var ASSET_WAIT=1500;
 var slowAt=0;
