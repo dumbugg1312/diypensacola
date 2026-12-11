@@ -23,22 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-10-bettys-holy-locust-johanna-rose-the-dreamboats@diypensacola
-DTSTAMP:20261005T000000Z
-SEQUENCE:4355348
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Holy Locust\, Johanna Rose & The Dreamboats\, Other +1 @ Betty’s 
- (time TBA)
-DESCRIPTION:Holy Locust\, Johanna Rose & The Dreamboats\, Other\, The Earth
- ly Delights Sideshow\ntime not listed\, check the venue\nhttps://diypensac
- ola.com/s/2026-12-10-bettys-holy-locust-johanna-rose-the-dreamboats.html\n
- \nHoly Locust Dec 10 at @bettys_on_belmont!
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-10-bettys-holy-locust-johanna-rose-t
- he-dreamboats.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-12-bettys-deadly-fists-of-kung-fu-cursed-body@diypensacola
 DTSTAMP:20261203T000000Z
 SEQUENCE:10758652

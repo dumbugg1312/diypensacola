@@ -23,7 +23,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-13-the-den-spider-shed-coastal-high-school@diypensacola
 DTSTAMP:20261201T000000Z
-SEQUENCE:5943014
+SEQUENCE:5493736
 DTSTART;TZID=America/Chicago:20261213T180000
 DTEND;TZID=America/Chicago:20261213T220000
 SUMMARY:Spidershed\, Coastal High School\, replacingstreetlightswithleds +1
@@ -35,11 +35,6 @@ DESCRIPTION:Spidershed\, Coastal High School\, replacingstreetlightswithled
 LOCATION:The Den
 URL:https://diypensacola.com/s/2026-12-13-the-den-spider-shed-coastal-high-
  school.html
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:tonight: Spidershed\, Coastal High School\, replacingstreetligh
- tswithleds\, 10\,000 Pound Manatee @ The Den
-TRIGGER:-PT2H
-END:VALARM
+STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR

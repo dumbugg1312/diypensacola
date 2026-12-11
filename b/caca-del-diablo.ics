@@ -25,7 +25,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-12-the-den-lesion-caca-del-diablo@diypensacola
 DTSTAMP:20261122T000000Z
-SEQUENCE:13922503
+SEQUENCE:9346948
 DTSTART;TZID=America/Chicago:20261212T180000
 DTEND;TZID=America/Chicago:20261212T210000
 SUMMARY:Lesion\, Caca Del Diablo\, The Snatches +1 @ The Den
@@ -36,5 +36,6 @@ DESCRIPTION:Lesion\, Caca Del Diablo\, The Snatches\, Bitchass\ndoors 6pm\n
 LOCATION:The Den
 URL:https://diypensacola.com/s/2026-12-12-the-den-lesion-caca-del-diablo.ht
  ml
+STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR

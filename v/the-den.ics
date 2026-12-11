@@ -25,7 +25,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-11-the-den-brotality-sacreus@diypensacola
 DTSTAMP:20260915T000000Z
-SEQUENCE:3406179
+SEQUENCE:10688807
 DTSTART;TZID=America/Chicago:20261211T180000
 DTEND;TZID=America/Chicago:20261211T220000
 SUMMARY:Brotality\, Sacreus\, Coastal High School @ The Den
@@ -36,11 +36,12 @@ DESCRIPTION:Brotality\, Sacreus\, Coastal High School\ndoors 6pm\, music 7p
  r.
 LOCATION:The Den
 URL:https://diypensacola.com/s/2026-12-11-the-den-brotality-sacreus.html
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-the-den-lesion-caca-del-diablo@diypensacola
 DTSTAMP:20261122T000000Z
-SEQUENCE:13922503
+SEQUENCE:9346948
 DTSTART;TZID=America/Chicago:20261212T180000
 DTEND;TZID=America/Chicago:20261212T210000
 SUMMARY:Lesion\, Caca Del Diablo\, The Snatches +1 @ The Den
@@ -51,11 +52,12 @@ DESCRIPTION:Lesion\, Caca Del Diablo\, The Snatches\, Bitchass\ndoors 6pm\n
 LOCATION:The Den
 URL:https://diypensacola.com/s/2026-12-12-the-den-lesion-caca-del-diablo.ht
  ml
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-the-den-spider-shed-coastal-high-school@diypensacola
 DTSTAMP:20261201T000000Z
-SEQUENCE:5943014
+SEQUENCE:5493736
 DTSTART;TZID=America/Chicago:20261213T180000
 DTEND;TZID=America/Chicago:20261213T220000
 SUMMARY:Spidershed\, Coastal High School\, replacingstreetlightswithleds +1
@@ -67,5 +69,6 @@ DESCRIPTION:Spidershed\, Coastal High School\, replacingstreetlightswithled
 LOCATION:The Den
 URL:https://diypensacola.com/s/2026-12-13-the-den-spider-shed-coastal-high-
  school.html
+STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR

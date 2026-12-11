@@ -23,7 +23,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-11-the-den-brotality-sacreus@diypensacola
 DTSTAMP:20260915T000000Z
-SEQUENCE:3406179
+SEQUENCE:10688807
 DTSTART;TZID=America/Chicago:20261211T180000
 DTEND;TZID=America/Chicago:20261211T220000
 SUMMARY:Brotality\, Sacreus\, Coastal High School @ The Den
@@ -34,10 +34,6 @@ DESCRIPTION:Brotality\, Sacreus\, Coastal High School\ndoors 6pm\, music 7p
  r.
 LOCATION:The Den
 URL:https://diypensacola.com/s/2026-12-11-the-den-brotality-sacreus.html
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:tonight: Brotality\, Sacreus\, Coastal High School @ The Den
-TRIGGER:-PT2H
-END:VALARM
+STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR
