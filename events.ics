@@ -23,21 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-handlebar-fatejacket-exformation@diypensacola
-DTSTAMP:20261123T000000Z
-SEQUENCE:14463090
-DTSTART;TZID=America/Chicago:20261127T190000
-DTEND;TZID=America/Chicago:20261127T220000
-SUMMARY:Fatejacket\, Exformation\, Jupiter Pilot @ The Handlebar
-DESCRIPTION:Fatejacket\, Exformation\, Jupiter Pilot\n7pm\n$10-$15\nhttps:/
- /diypensacola.com/s/2026-11-27-handlebar-fatejacket-exformation.html\n\nFa
- tejacket 4th anniversary show this Friday at @thehandlebar850\n\n@fatejack
- et @exformationband @jupiterpilotband
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-11-27-handlebar-fatejacket-exformation.
- html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-handlebar-future-elevators-cavae-mundi@diypensacola
 DTSTAMP:20261123T000000Z
 SEQUENCE:12398578
@@ -291,6 +276,22 @@ DESCRIPTION:Holy Locust\, Johanna Rose & The Dreamboats\, Other\, The Earth
 LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-10-bettys-holy-locust-johanna-rose-t
  he-dreamboats.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-the-den-brotality-sacreus@diypensacola
+DTSTAMP:20261212T000000Z
+SEQUENCE:10688807
+DTSTART;TZID=America/Chicago:20261211T180000
+DTEND;TZID=America/Chicago:20261211T220000
+SUMMARY:Brotality\, Sacreus\, Coastal High School @ The Den
+DESCRIPTION:Brotality\, Sacreus\, Coastal High School\ndoors 6pm\, music 7p
+ m\n$10 adv / $15 dos\nhttps://diypensacola.com/s/2026-12-11-the-den-brotal
+ ity-sacreus.html\n\nbrotality\, sacreus\, and coastal highschool at the de
+ n\, friday december 11. doors 6\, music at 7. $10 advance\, $15 at the doo
+ r.
+LOCATION:The Den
+URL:https://diypensacola.com/s/2026-12-11-the-den-brotality-sacreus.html
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-the-hoa-tirra-lirra-grave-chorus@diypensacola
@@ -663,6 +664,19 @@ DESCRIPTION:Big D and the Kids Table\, Omnigone\ndoors 6:30pm / show 7:30pm
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-12-handlebar-big-d-and-the-kids-tabl
  e-omnigone.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-pacific-kava-bar-swamp-rats@diypensacola
+DTSTAMP:20261212T000000Z
+SEQUENCE:12055752
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Swamp Rats @ Pacific Kava Bar (time TBA)
+DESCRIPTION:Swamp Rats\ntime not listed\, check the venue\nhttps://diypensa
+ cola.com/s/2027-01-15-pacific-kava-bar-swamp-rats.html\n\nSwamp Rats Jan 1
+ 5 at Pacific Kava\n\n@swampratsmusic @shuttlepunx
+LOCATION:Pacific Kava Bar
+URL:https://diypensacola.com/s/2027-01-15-pacific-kava-bar-swamp-rats.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-handlebar-colour-revolt@diypensacola

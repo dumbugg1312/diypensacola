@@ -37,4 +37,17 @@ LOCATION:Pacific Kava Bar
 URL:https://diypensacola.com/s/2026-12-12-pacific-kava-bar-torso-man-cletus
  -bean.html
 END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-pacific-kava-bar-swamp-rats@diypensacola
+DTSTAMP:20261212T000000Z
+SEQUENCE:12055752
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Swamp Rats @ Pacific Kava Bar (time TBA)
+DESCRIPTION:Swamp Rats\ntime not listed\, check the venue\nhttps://diypensa
+ cola.com/s/2027-01-15-pacific-kava-bar-swamp-rats.html\n\nSwamp Rats Jan 1
+ 5 at Pacific Kava\n\n@swampratsmusic @shuttlepunx
+LOCATION:Pacific Kava Bar
+URL:https://diypensacola.com/s/2027-01-15-pacific-kava-bar-swamp-rats.html
+END:VEVENT
 END:VCALENDAR
