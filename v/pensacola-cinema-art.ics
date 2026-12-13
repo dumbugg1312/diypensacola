@@ -22,16 +22,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-12-pensacola-cinema-art-naza@diypensacola
-DTSTAMP:20261210T000000Z
-SEQUENCE:16473734
-DTSTART;TZID=America/Chicago:20261212T130000
-DTEND;TZID=America/Chicago:20261212T160000
-SUMMARY:NAZA @ Pensacola Cinema Art
-DESCRIPTION:NAZA\n1pm\n$10 donation\nhttps://diypensacola.com/s/2026-12-12-
- pensacola-cinema-art-naza.html
-LOCATION:Pensacola Cinema Art
-URL:https://diypensacola.com/s/2026-12-12-pensacola-cinema-art-naza.html
-END:VEVENT
 END:VCALENDAR

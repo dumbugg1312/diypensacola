@@ -25,15 +25,15 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-20-handlebar-ihatesundays-tirra-lirra@diypensacola
 DTSTAMP:20261128T000000Z
-SEQUENCE:3292312
+SEQUENCE:9055085
 DTSTART;TZID=America/Chicago:20261220T180000
-DTEND;TZID=America/Chicago:20261220T214500
-SUMMARY:IHateSundays\, Tirra Lirra\, Machine +4 @ The Handlebar
-DESCRIPTION:IHateSundays\, Tirra Lirra\, Machine\, The Snatches\, Mother’
- s Milk\, replacingstreetlightswithleds\, Kwitter\ndoors 6pm / show 6:45pm\
- nhttps://diypensacola.com/s/2026-12-20-handlebar-ihatesundays-tirra-lirra.
- html\n\nEmo locals showcase Dec 20 at @thehandlebar850\, benefit for Gulf 
- Coast Kids\n\n@theihatesundays @tirralirraband @mothersmilk.official
+DTEND;TZID=America/Chicago:20261220T213000
+SUMMARY:Tirra Lirra\, IHateSundays\, Machina +4 @ The Handlebar
+DESCRIPTION:Tirra Lirra\, IHateSundays\, Machina\, The Snatches\, Kwitter\,
+  replacingstreetlightswithleds\, Ponyboy\ndoors 6pm / music 6:30pm\n$15\nh
+ ttps://diypensacola.com/s/2026-12-20-handlebar-ihatesundays-tirra-lirra.ht
+ ml\n\nEmo locals showcase Dec 20 at @thehandlebar850\, benefit for Gulf Co
+ ast Kids\n\n@theihatesundays @tirralirraband
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-20-handlebar-ihatesundays-tirra-lirr
  a.html

@@ -23,34 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-handlebar-future-elevators-cavae-mundi@diypensacola
-DTSTAMP:20261123T000000Z
-SEQUENCE:12398578
-DTSTART;TZID=America/Chicago:20261128T190000
-DTEND;TZID=America/Chicago:20261128T230000
-SUMMARY:Future Elevators\, Cavae Mundi @ The Handlebar
-DESCRIPTION:Future Elevators\, Cavae Mundi\ndoors 7pm / show 8pm\nhttps://d
- iypensacola.com/s/2026-11-28-handlebar-future-elevators-cavae-mundi.html\n
- \nFuture Elevators and @cavaemundi this Saturday at @thehandlebar850
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-11-28-handlebar-future-elevators-cavae-
- mundi.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-bettys-east-hillbillies-mobtown-sky-cadets@diypensacola
-DTSTAMP:20261128T000000Z
-SEQUENCE:9728069
-DTSTART;TZID=America/Chicago:20261128T210000
-DTEND;TZID=America/Chicago:20261129T000000
-SUMMARY:East Hillbillies\, MobTown Sky Cadets\, Cletus Bean @ Betty’s
-DESCRIPTION:East Hillbillies\, MobTown Sky Cadets\, Cletus Bean\n9pm\n$10\n
- https://diypensacola.com/s/2026-11-28-bettys-east-hillbillies-mobtown-sky-
- cadets.html\n\nEast Hillbillies tonight at @bettys_on_belmont
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-11-28-bettys-east-hillbillies-mobtown-s
- ky-cadets.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-29-pensacola-liberation-center-the-snatches-bastard-son@diypens
  acola
 DTSTAMP:20261116T000000Z
@@ -279,7 +251,7 @@ URL:https://diypensacola.com/s/2026-12-10-bettys-holy-locust-johanna-rose-t
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-the-den-brotality-sacreus@diypensacola
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261213T000000Z
 SEQUENCE:10688807
 DTSTART;TZID=America/Chicago:20261211T180000
 DTEND;TZID=America/Chicago:20261211T220000
@@ -332,9 +304,26 @@ DTSTART;TZID=America/Chicago:20261212T130000
 DTEND;TZID=America/Chicago:20261212T160000
 SUMMARY:NAZA @ Pensacola Cinema Art
 DESCRIPTION:NAZA\n1pm\n$10 donation\nhttps://diypensacola.com/s/2026-12-12-
- pensacola-cinema-art-naza.html
+ pensacola-cinema-art-naza.html\n\nEVERYONE check out this incredibly impor
+ tant film THIS SATURDAY at the Studer building downtown
 LOCATION:Pensacola Cinema Art
 URL:https://diypensacola.com/s/2026-12-12-pensacola-cinema-art-naza.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-the-den-lesion-caca-del-diablo@diypensacola
+DTSTAMP:20261213T000000Z
+SEQUENCE:9346948
+DTSTART;TZID=America/Chicago:20261212T180000
+DTEND;TZID=America/Chicago:20261212T210000
+SUMMARY:Lesion\, Caca Del Diablo\, The Snatches +1 @ The Den
+DESCRIPTION:Lesion\, Caca Del Diablo\, The Snatches\, Bitchass\ndoors 6pm\n
+ $10 pwyc\nhttps://diypensacola.com/s/2026-12-12-the-den-lesion-caca-del-di
+ ablo.html\n\nPunkmas with Lesion Dec 12 🖤\n\n@lesion_bandfl @caca.del.d
+ iablo
+LOCATION:The Den
+URL:https://diypensacola.com/s/2026-12-12-the-den-lesion-caca-del-diablo.ht
+ ml
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-pacific-kava-bar-torso-man-cletus-bean@diypensacola
@@ -554,15 +543,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-handlebar-ihatesundays-tirra-lirra@diypensacola
 DTSTAMP:20261128T000000Z
-SEQUENCE:3292312
+SEQUENCE:9055085
 DTSTART;TZID=America/Chicago:20261220T180000
-DTEND;TZID=America/Chicago:20261220T214500
-SUMMARY:IHateSundays\, Tirra Lirra\, Machine +4 @ The Handlebar
-DESCRIPTION:IHateSundays\, Tirra Lirra\, Machine\, The Snatches\, Mother’
- s Milk\, replacingstreetlightswithleds\, Kwitter\ndoors 6pm / show 6:45pm\
- nhttps://diypensacola.com/s/2026-12-20-handlebar-ihatesundays-tirra-lirra.
- html\n\nEmo locals showcase Dec 20 at @thehandlebar850\, benefit for Gulf 
- Coast Kids\n\n@theihatesundays @tirralirraband @mothersmilk.official
+DTEND;TZID=America/Chicago:20261220T213000
+SUMMARY:Tirra Lirra\, IHateSundays\, Machina +4 @ The Handlebar
+DESCRIPTION:Tirra Lirra\, IHateSundays\, Machina\, The Snatches\, Kwitter\,
+  replacingstreetlightswithleds\, Ponyboy\ndoors 6pm / music 6:30pm\n$15\nh
+ ttps://diypensacola.com/s/2026-12-20-handlebar-ihatesundays-tirra-lirra.ht
+ ml\n\nEmo locals showcase Dec 20 at @thehandlebar850\, benefit for Gulf Co
+ ast Kids\n\n@theihatesundays @tirralirraband
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-20-handlebar-ihatesundays-tirra-lirr
  a.html
