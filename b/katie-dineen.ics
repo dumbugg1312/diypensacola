@@ -23,18 +23,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-13-handlebar-katie-dineen-renee-amelia@diypensacola
-DTSTAMP:20261202T000000Z
-SEQUENCE:13668536
-DTSTART;TZID=America/Chicago:20261213T150000
-DTEND;TZID=America/Chicago:20261213T180000
-SUMMARY:Katie Dineen\, Renee Amelia\, Steve Herwin +2 @ The Handlebar
-DESCRIPTION:Katie Dineen\, Renee Amelia\, Steve Herwin\, Cori\, Uncle Emmin
- gton\n3pm\n$10\nhttps://diypensacola.com/s/2026-12-13-handlebar-katie-dine
- en-renee-amelia.html\n\nSongwriter rounds matinee Dec 13 at @thehandlebar8
- 50\n\n@katiedineensings @steve.herwin
+UID:2027-01-22-handlebar-johnny-hayes-katie-dineen@diypensacola
+DTSTAMP:20261214T000000Z
+SEQUENCE:190378
+DTSTART;TZID=America/Chicago:20270122T190000
+DTEND;TZID=America/Chicago:20270122T230000
+SUMMARY:Johnny Hayes\, Katie Dineen\, The Big Reveal @ The Handlebar
+DESCRIPTION:Johnny Hayes\, Katie Dineen\, The Big Reveal\ndoors 7pm / show 
+ 8pm\nhttps://diypensacola.com/s/2027-01-22-handlebar-johnny-hayes-katie-di
+ neen.html\n\nJohnny Hayes Jan 22 at @thehandlebar850
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-13-handlebar-katie-dineen-renee-amel
- ia.html
+URL:https://diypensacola.com/s/2027-01-22-handlebar-johnny-hayes-katie-dine
+ en.html
 END:VEVENT
 END:VCALENDAR

@@ -23,25 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-29-pensacola-liberation-center-the-snatches-bastard-son@diypens
- acola
-DTSTAMP:20261116T000000Z
-SEQUENCE:12271043
-DTSTART;TZID=America/Chicago:20261129T163000
-DTEND;TZID=America/Chicago:20261129T200000
-SUMMARY:The Snatches\, Bastard Son\, Conflict of Interests +2 @ Pensacola L
- iberation Center
-DESCRIPTION:The Snatches\, Bastard Son\, Conflict of Interests\, Caca Del D
- iablo\, Rat Daughter\ndoors 4:30pm / music 5pm\nsliding scale ($5-$10 sugg
- ested donation)\nhttps://diypensacola.com/s/2026-11-29-pensacola-liberatio
- n-center-the-snatches-bastard-son.html\n\nPunxacola for Palestine Nov 29 a
- t the Liberation Center 💞\n\n@shuttlepunx @bastardsonband @conflictofin
- terestsband @caca.del.diablo @ratdaughterband
-LOCATION:Pensacola Liberation Center
-URL:https://diypensacola.com/s/2026-11-29-pensacola-liberation-center-the-s
- natches-bastard-son.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-02-handlebar-20-watt-tombstone@diypensacola
 DTSTAMP:20261015T000000Z
 SEQUENCE:1378615
@@ -251,7 +232,7 @@ URL:https://diypensacola.com/s/2026-12-10-bettys-holy-locust-johanna-rose-t
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-the-den-brotality-sacreus@diypensacola
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 SEQUENCE:10688807
 DTSTART;TZID=America/Chicago:20261211T180000
 DTEND;TZID=America/Chicago:20261211T220000
@@ -409,10 +390,27 @@ DTEND;TZID=America/Chicago:20261213T170000
 SUMMARY:Linoprint Workshop\, Eden O. @ Golden Hour
 DESCRIPTION:Linoprint Workshop\, Eden O.\n3-5pm\n$30\nhttps://diypensacola.
  com/s/2026-12-13-golden-hour-linoprint-workshop-eden-o.html\n\nLinoprint w
- orkshop with Eden O.\n\n@the.undergrowth
+ orkshop with Eden O. this Sunday at Golden Hour\n\n@the.undergrowth
 LOCATION:Golden Hour
 URL:https://diypensacola.com/s/2026-12-13-golden-hour-linoprint-workshop-ed
  en-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-the-den-spider-shed-coastal-high-school@diypensacola
+DTSTAMP:20261214T000000Z
+SEQUENCE:5493736
+DTSTART;TZID=America/Chicago:20261213T180000
+DTEND;TZID=America/Chicago:20261213T220000
+SUMMARY:Spidershed\, Coastal High School\, replacingstreetlightswithleds +1
+  @ The Den
+DESCRIPTION:Spidershed\, Coastal High School\, replacingstreetlightswithled
+ s\, 10\,000 Pound Manatee\ndoors 6pm / music 7pm\n$10\nhttps://diypensacol
+ a.com/s/2026-12-13-the-den-spider-shed-coastal-high-school.html\n\nWack Me
+ tal Weekend with Spider Shed Dec 13!\n\n@spidershed.nwfl @chs0nline
+LOCATION:The Den
+URL:https://diypensacola.com/s/2026-12-13-the-den-spider-shed-coastal-high-
+ school.html
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-handlebar-silver-and-gold-drag-show-andy-rodginous@diypensac
@@ -697,6 +695,20 @@ URL:https://diypensacola.com/s/2027-01-19-handlebar-adjust-the-sails-though
  ts-on-bowling.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-handlebar-johnny-hayes-katie-dineen@diypensacola
+DTSTAMP:20261214T000000Z
+SEQUENCE:190378
+DTSTART;TZID=America/Chicago:20270122T190000
+DTEND;TZID=America/Chicago:20270122T230000
+SUMMARY:Johnny Hayes\, Katie Dineen\, The Big Reveal @ The Handlebar
+DESCRIPTION:Johnny Hayes\, Katie Dineen\, The Big Reveal\ndoors 7pm / show 
+ 8pm\nhttps://diypensacola.com/s/2027-01-22-handlebar-johnny-hayes-katie-di
+ neen.html\n\nJohnny Hayes Jan 22 at @thehandlebar850
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-22-handlebar-johnny-hayes-katie-dine
+ en.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-24-handlebar-silverada@diypensacola
 DTSTAMP:20261020T000000Z
 SEQUENCE:5908435
@@ -714,10 +726,10 @@ DTSTAMP:20261209T000000Z
 SEQUENCE:12775744
 DTSTART;TZID=America/Chicago:20270125T180000
 DTEND;TZID=America/Chicago:20270125T220000
-SUMMARY:Oh\, Sleeper\, NYGMA @ The Handlebar
-DESCRIPTION:Oh\, Sleeper\, NYGMA\ndoors 6pm / show 7pm\nhttps://diypensacol
- a.com/s/2027-01-25-handlebar-oh-sleeper-nygma.html\n\nOh\, Sleeper Jan 25 
- at @thehandlebar850!
+SUMMARY:Oh\, Sleeper\, NYGMA\, NVSN +1 @ The Handlebar
+DESCRIPTION:Oh\, Sleeper\, NYGMA\, NVSN\, Safe Harbor\ndoors 6pm / show 7pm
+ \nhttps://diypensacola.com/s/2027-01-25-handlebar-oh-sleeper-nygma.html\n\
+ nOh\, Sleeper Jan 25 at @thehandlebar850!
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-25-handlebar-oh-sleeper-nygma.html
 END:VEVENT

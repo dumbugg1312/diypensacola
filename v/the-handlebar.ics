@@ -23,39 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-13-handlebar-katie-dineen-renee-amelia@diypensacola
-DTSTAMP:20261202T000000Z
-SEQUENCE:13668536
-DTSTART;TZID=America/Chicago:20261213T150000
-DTEND;TZID=America/Chicago:20261213T180000
-SUMMARY:Katie Dineen\, Renee Amelia\, Steve Herwin +2 @ The Handlebar
-DESCRIPTION:Katie Dineen\, Renee Amelia\, Steve Herwin\, Cori\, Uncle Emmin
- gton\n3pm\n$10\nhttps://diypensacola.com/s/2026-12-13-handlebar-katie-dine
- en-renee-amelia.html\n\nSongwriter rounds matinee Dec 13 at @thehandlebar8
- 50\n\n@katiedineensings @steve.herwin
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-13-handlebar-katie-dineen-renee-amel
- ia.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-handlebar-silver-and-gold-drag-show-andy-rodginous@diypensac
- ola
-DTSTAMP:20261204T000000Z
-SEQUENCE:14205690
-DTSTART;TZID=America/Chicago:20261213T193000
-DTEND;TZID=America/Chicago:20261213T223000
-SUMMARY:Silver and Gold Drag Show\, Andy Rodginous\, Vantasia Divine +3 @ T
- he Handlebar
-DESCRIPTION:Silver and Gold Drag Show\, Andy Rodginous\, Vantasia Divine\, 
- Jay Jay DuVay\, Xena-Morphine\, Deja Amor\ndoors 7:30pm\n18+ $15 / 21+ $10
- \nhttps://diypensacola.com/s/2026-12-13-handlebar-silver-and-gold-drag-sho
- w-andy-rodginous.html\n\nSilver and Gold drag show Dec 13 at @thehandlebar
- 850 💞\n\n@andy_rodginous @jayjay_duvay_king
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-13-handlebar-silver-and-gold-drag-sh
- ow-andy-rodginous.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-14-handlebar-wadeview-spidershed@diypensacola
 DTSTAMP:20261122T000000Z
 SEQUENCE:16693243
@@ -226,6 +193,20 @@ URL:https://diypensacola.com/s/2027-01-19-handlebar-adjust-the-sails-though
  ts-on-bowling.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-handlebar-johnny-hayes-katie-dineen@diypensacola
+DTSTAMP:20261214T000000Z
+SEQUENCE:190378
+DTSTART;TZID=America/Chicago:20270122T190000
+DTEND;TZID=America/Chicago:20270122T230000
+SUMMARY:Johnny Hayes\, Katie Dineen\, The Big Reveal @ The Handlebar
+DESCRIPTION:Johnny Hayes\, Katie Dineen\, The Big Reveal\ndoors 7pm / show 
+ 8pm\nhttps://diypensacola.com/s/2027-01-22-handlebar-johnny-hayes-katie-di
+ neen.html\n\nJohnny Hayes Jan 22 at @thehandlebar850
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-22-handlebar-johnny-hayes-katie-dine
+ en.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-24-handlebar-silverada@diypensacola
 DTSTAMP:20261020T000000Z
 SEQUENCE:5908435
@@ -243,10 +224,10 @@ DTSTAMP:20261209T000000Z
 SEQUENCE:12775744
 DTSTART;TZID=America/Chicago:20270125T180000
 DTEND;TZID=America/Chicago:20270125T220000
-SUMMARY:Oh\, Sleeper\, NYGMA @ The Handlebar
-DESCRIPTION:Oh\, Sleeper\, NYGMA\ndoors 6pm / show 7pm\nhttps://diypensacol
- a.com/s/2027-01-25-handlebar-oh-sleeper-nygma.html\n\nOh\, Sleeper Jan 25 
- at @thehandlebar850!
+SUMMARY:Oh\, Sleeper\, NYGMA\, NVSN +1 @ The Handlebar
+DESCRIPTION:Oh\, Sleeper\, NYGMA\, NVSN\, Safe Harbor\ndoors 6pm / show 7pm
+ \nhttps://diypensacola.com/s/2027-01-25-handlebar-oh-sleeper-nygma.html\n\
+ nOh\, Sleeper Jan 25 at @thehandlebar850!
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-25-handlebar-oh-sleeper-nygma.html
 END:VEVENT
