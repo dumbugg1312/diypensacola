@@ -293,6 +293,7 @@ addEventListener('pageshow',function(e){if(e.persisted)mark();});
 var bar=document.querySelector('.modebar');
 if(!bar||!window.Audio||bar.querySelector('.wpnx'))return;
 var STREAM='https://wpnx.org/api/stream',KEY='wpnx';
+var STATUS='https://stream.wpnx.org/status-json.xsl';
 var home=bar.querySelector('a.modetab'),ROOT=home?home.href:location.href;
 var host=null;
 try{var fe=window.frameElement;if(fe&&fe.id==='wpnxframe'&&window.parent.__wpnx)host=window.parent.__wpnx;}catch(e){}
@@ -301,13 +302,28 @@ chip.type='button';chip.className='wpnx';
 chip.innerHTML='<svg viewBox="0 0 10 10" aria-hidden="true"><path class="wpl" d="M1.5 .5l8 4.5-8 4.5z"/>'
 +'<path class="wpz" d="M1.5 .8h2.6v8.4H1.5zM5.9 .8h2.6v8.4H5.9z"/></svg>'
 +'<span><span class="wcall">WPNX </span>107.7</span>';
+var now=document.createElement('div'),np=null,shown='',popT=0;
+now.className='wpnxnow';now.hidden=true;
+now.innerHTML='<span class="wns"></span><span class="wna"></span>';
+bar.appendChild(now);
 bar.appendChild(chip);
+function paintNow(quiet){
+var n=on&&np?np:null,k=n?n.song+'\n'+n.artist:'';
+if(k===shown)return;
+shown=k;clearTimeout(popT);now.classList.remove('pop');now.hidden=!n;
+if(!n)return;
+now.firstChild.textContent=n.song;now.lastChild.textContent=n.artist;
+now.title='on WPNX 107.7 right now: '+n.song+(n.artist?' by '+n.artist:'');
+if(quiet)return;
+void now.offsetWidth;now.classList.add('pop');
+popT=setTimeout(function(){now.classList.remove('pop');},7000);
+}
 document.addEventListener('click',function(e){
 var b=e.target&&e.target.closest?e.target.closest('.onair'):null;
 if(b){e.preventDefault();chip.click();}
 });
 var on=false,wait=false,armed=false,audio=null,loading=false,fails=0,retry=0,armT=0,frame=null,open=false,pending=false,nav=false,tick=0,title0='',seq=0,cur=0,ys={},wantY=null;
-function paint(){
+function paint(quiet){
 chip.classList.toggle('on',on&&!wait);
 chip.classList.toggle('wait',wait||armed);
 chip.setAttribute('aria-pressed',on?'true':'false');
@@ -316,16 +332,17 @@ chip.title=on?'pause WPNX 107.7':'play WPNX 107.7, free radio pensacola, live';
 var oa=document.querySelectorAll('.onair');
 for(var i=0;i<oa.length;i++){oa[i].classList.toggle('on',on&&!wait);oa[i].classList.toggle('wait',wait||armed);
 oa[i].setAttribute('aria-pressed',on?'true':'false');oa[i].lastChild.textContent=on?'pause':'listen live';}
-if(frame){try{var w=frame.contentWindow;if(w&&w.__wpnxPaint)w.__wpnxPaint(on,wait);}catch(e){}}
+if(frame){try{var w=frame.contentWindow;if(w&&w.__wpnxPaint)w.__wpnxPaint(on,wait,np);}catch(e){}}
+paintNow(quiet);
 }
 function ytface(e){
 var a=e.target&&e.target.closest?e.target.closest('a.ytface[data-yt]'):null;
 return a&&!(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button);
 }
 if(host){
-window.__wpnxPaint=function(o,w){on=o;wait=w;paint();};
+window.__wpnxPaint=function(o,w,n){on=o;wait=w;np=n||null;paint();};
 window.__wpnx={stop:function(){host.stop();}};
-var s=host.state();on=s[0];wait=s[1];paint();
+var s=host.state();on=s[0];wait=s[1];np=s[2]||null;paint(true);
 chip.addEventListener('click',function(){host.toggle();});
 document.addEventListener('click',function(e){
 if(ytface(e)){host.stop();return;}
@@ -374,6 +391,31 @@ artwork:[{src:new URL('icon-512-v3.png',ROOT).href,sizes:'512x512',type:'image/p
 ms.setActionHandler('play',start);ms.setActionHandler('pause',stop);
 }catch(e){}
 }
+var npT=0,npMiss=0,npSeq=0;
+function readNow(j){
+var s=j&&j.icestats&&j.icestats.source;
+if(Array.isArray(s))s=s.filter(function(x){return x&&x.title;})[0];
+var t=String(s&&s.title||'').trim(),i=t.indexOf(' - ');
+var a=i<0?'':t.slice(0,i).trim(),g=i<0?t:t.slice(i+3).trim();
+if(!g){g=a;a='';}
+return /[^\s\-]/.test(g)?{song:g,artist:a}:null;
+}
+function poll(){
+clearTimeout(npT);
+if(!on||!window.fetch)return;
+npT=setTimeout(poll,12000);
+if(document.visibilityState==='hidden')return;
+var q=++npSeq;
+fetch(STATUS,{cache:'no-store',credentials:'omit'}).then(function(r){
+if(!r.ok)throw 0;return r.json();
+}).then(function(j){
+if(!on||q!==npSeq)return;
+npMiss=0;np=readNow(j);paint();
+}).then(null,function(){
+if(on&&q===npSeq&&++npMiss>=3&&np){np=null;paint();}
+});
+}
+document.addEventListener('visibilitychange',function(){if(on&&document.visibilityState!=='hidden')poll();});
 function start(){
 disarm();
 if(!audio){
@@ -384,7 +426,7 @@ audio.addEventListener('pause',function(){if(on&&!loading&&!audio.ended)stop();}
 audio.addEventListener('error',again);
 audio.addEventListener('ended',again);
 }
-on=true;wait=true;loading=true;paint();
+on=true;wait=true;loading=true;paint();poll();
 audio.src=STREAM;
 var p=audio.play();
 if(p&&p.catch)p.catch(function(err){
@@ -396,13 +438,13 @@ else if(!err||err.name!=='AbortError')again();
 meta();
 }
 function stop(){
-on=false;wait=false;loading=false;fails=0;clearTimeout(retry);retry=0;disarm();
+on=false;wait=false;loading=false;fails=0;np=null;npMiss=0;npSeq++;clearTimeout(npT);clearTimeout(retry);retry=0;disarm();
 if(audio){audio.pause();audio.removeAttribute('src');try{audio.load();}catch(e){}}
 paint();
 }
 function toggle(){if(on)stop();else start();}
 chip.addEventListener('click',toggle);
-window.__wpnx={toggle:toggle,stop:stop,state:function(){return [on,wait];}};
+window.__wpnx={toggle:toggle,stop:stop,state:function(){return [on,wait,np];}};
 (function(){
 var TK='wpnxtag',v,tag;
 try{
