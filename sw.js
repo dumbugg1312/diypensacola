@@ -1,6 +1,6 @@
-var CACHE='diypensacola-62b594effb0c';
+var CACHE='diypensacola-1e1eef146a55';
 var FONTS='diypensacola-fonts';
-var SHELL=["./", "offline.html", "style.css", "style.css?v=ad45197e9b", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
+var SHELL=["./", "offline.html", "style.css", "style.css?v=375884e194", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
 var PRECACHE=["flyers/thumbs/2026-12-14_handlebar_wadeview.webp", "flyers/thumbs/2026-12-17_downtown-music-hall_bunny-the-bear.webp", "flyers/thumbs/2026-12-17_309_craft-night-with-wanda-doomy.webp", "flyers/thumbs/2026-12-17_handlebar_rickshaw-billies-burger-patrol.webp", "flyers/thumbs/2026-12-18_handlebar_whitmer-thomas.webp", "flyers/thumbs/2026-12-19_309_weirdo-the-story-of-five-eight.webp", "flyers/thumbs/2026-12-19_handlebar_five-eight.webp", "flyers/thumbs/2026-12-22_handlebar_ty-thomas-benefit-show.webp"];
 var NAV_WAIT=3000;
 var ASSET_WAIT=1500;
