@@ -311,20 +311,19 @@ bar.appendChild(chip);
 function paintNow(quiet){
 var n=on&&np?np:null,k=n?n.song+'\n'+n.artist:'';
 if(k===shown)return;
-var first=!shown;
 shown=k;putAway();now.hidden=!n;
 if(!n)return;
 roll.firstChild.textContent=n.song;roll.lastChild.textContent=n.artist;
 now.title='on WPNX 107.7 right now: '+n.song+(n.artist?' by '+n.artist:'');
-if(!quiet)popNow(first);
+if(!quiet)popNow();
 }
 function scrolled(){return (window.scrollY||0)>40;}
 function putAway(){clearTimeout(popT);now.classList.remove('pop');}
-function popNow(force){
+function popNow(){
 putAway();
 if(slide){slide.cancel();slide=null;}
 now.classList.remove('slide');
-if(scrolled()&&!force)return;
+if(down)return;
 void now.offsetWidth;now.classList.add('pop');
 var ms=7000,cs=getComputedStyle(now);
 var over=roll.offsetWidth-(now.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight));
@@ -339,9 +338,11 @@ ms=one*times;
 popT=setTimeout(putAway,ms);
 }
 var down=scrolled();
+now.classList.toggle('down',down);
 window.addEventListener('scroll',function(){
-if(scrolled()){down=true;putAway();}
-else if(down){down=false;if(shown)popNow();}
+var d=scrolled();if(d===down)return;
+down=d;now.classList.toggle('down',d);
+if(d)putAway();else if(shown)popNow();
 },{passive:true});
 document.addEventListener('click',function(e){
 var b=e.target&&e.target.closest?e.target.closest('.onair'):null;
