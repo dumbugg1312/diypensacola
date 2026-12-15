@@ -304,19 +304,31 @@ chip.innerHTML='<svg viewBox="0 0 10 10" aria-hidden="true"><path class="wpl" d=
 +'<span><span class="wcall">WPNX </span>107.7</span>';
 var now=document.createElement('div'),np=null,shown='',popT=0;
 now.className='wpnxnow';now.hidden=true;
-now.innerHTML='<span class="wns"></span><span class="wna"></span>';
+now.innerHTML='<div class="wnr"><span class="wns"></span><span class="wna"></span></div>';
+var roll=now.firstChild,slide=null;
 bar.appendChild(now);
 bar.appendChild(chip);
 function paintNow(quiet){
 var n=on&&np?np:null,k=n?n.song+'\n'+n.artist:'';
 if(k===shown)return;
-shown=k;clearTimeout(popT);now.classList.remove('pop');now.hidden=!n;
+shown=k;clearTimeout(popT);now.classList.remove('pop','slide');now.hidden=!n;
+if(slide){slide.cancel();slide=null;}
 if(!n)return;
-now.firstChild.textContent=n.song;now.lastChild.textContent=n.artist;
+roll.firstChild.textContent=n.song;roll.lastChild.textContent=n.artist;
 now.title='on WPNX 107.7 right now: '+n.song+(n.artist?' by '+n.artist:'');
 if(quiet)return;
 void now.offsetWidth;now.classList.add('pop');
-popT=setTimeout(function(){now.classList.remove('pop');},7000);
+var ms=7000,cs=getComputedStyle(now);
+var over=roll.offsetWidth-(now.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight));
+if(over>1&&roll.animate&&matchMedia('(max-width:800px)').matches){
+var run=over/42*1000,one=1300+run+1300,times=one>9000?1:2;
+now.classList.add('slide');
+slide=roll.animate([{transform:'none',offset:0},{transform:'none',offset:1300/one},
+{transform:'translateX(-'+over+'px)',offset:(1300+run)/one},{transform:'translateX(-'+over+'px)',offset:1}],
+{duration:one,iterations:times,fill:'forwards'});
+ms=one*times;
+}
+popT=setTimeout(function(){now.classList.remove('pop');},ms);
 }
 document.addEventListener('click',function(e){
 var b=e.target&&e.target.closest?e.target.closest('.onair'):null;
