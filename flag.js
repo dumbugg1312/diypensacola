@@ -308,6 +308,18 @@ now.innerHTML='<div class="wnr"><span class="wns"></span><span class="wna"></spa
 var roll=now.firstChild,slide=null;
 bar.appendChild(now);
 bar.appendChild(chip);
+var vol=100,vbox=null,vin=null,sendVol=function(){};
+try{var vt=new Audio();vt.volume=.5;if(vt.volume===.5){
+vbox=document.createElement('label');vbox.className='wpnxvol';
+vbox.innerHTML='<span aria-hidden="true">vol</span><input type="range" min="0" max="100" step="1" aria-label="radio volume">';
+vin=vbox.lastChild;bar.appendChild(vbox);
+vin.addEventListener('input',function(){sendVol(+vin.value);});
+chip.addEventListener('keydown',function(e){
+var d=e.key==='ArrowUp'?5:e.key==='ArrowDown'?-5:0;
+if(d&&on){e.preventDefault();sendVol(vol+d);}
+});
+}}catch(e){}
+function showVol(v){vol=v;if(vin){vin.value=v;vin.style.setProperty('--v',v+'%');}}
 function paintNow(quiet){
 var n=on&&np?np:null,k=n?n.song+'\n'+n.artist:'';
 if(k===shown)return;
@@ -353,6 +365,7 @@ function paint(quiet){
 chip.classList.toggle('on',on&&!wait);
 chip.classList.toggle('wait',wait||armed);
 chip.setAttribute('aria-pressed',on?'true':'false');
+if(vbox)vbox.classList.toggle('live',on);
 chip.setAttribute('aria-label',(on?'pause':'play')+' WPNX 107.7, free radio pensacola, live');
 chip.title=on?'pause WPNX 107.7':'play WPNX 107.7, free radio pensacola, live';
 var oa=document.querySelectorAll('.onair');
@@ -368,6 +381,8 @@ return a&&!(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button);
 if(host){
 window.__wpnxPaint=function(o,w,n){on=o;wait=w;np=n||null;paint();};
 window.__wpnx={stop:function(){host.stop();}};
+if(host.vol){window.__wpnxVol=showVol;showVol(host.vol());sendVol=function(v){host.vol(v);};}
+else if(vbox){bar.removeChild(vbox);vbox=vin=null;}
 var s=host.state();on=s[0];wait=s[1];np=s[2]||null;paint(true);
 chip.addEventListener('click',function(){host.toggle();});
 document.addEventListener('click',function(e){
@@ -388,6 +403,14 @@ e.preventDefault();host.go(a.href);
 });
 return;
 }
+function setVol(v){
+v=Math.max(0,Math.min(100,Math.round(v)||0));showVol(v);
+if(audio)audio.volume=v*v/10000;
+try{localStorage.setItem('wpnxvol',String(v));}catch(e){}
+if(frame){try{var w=frame.contentWindow;if(w&&w.__wpnxVol)w.__wpnxVol(v);}catch(e){}}
+}
+sendVol=setVol;
+try{var sv=localStorage.getItem('wpnxvol');if(sv!==null&&sv!==''&&!isNaN(+sv))showVol(Math.max(0,Math.min(100,Math.round(+sv))));else showVol(100);}catch(e){showVol(100);}
 function flag(v){try{if(v)sessionStorage.setItem(KEY,String(Date.now()));else sessionStorage.removeItem(KEY);}catch(e){}}
 var GEST=['click','keydown','touchend'];
 function regest(e){
@@ -445,7 +468,7 @@ document.addEventListener('visibilitychange',function(){if(on&&document.visibili
 function start(){
 disarm();
 if(!audio){
-audio=new Audio();audio.preload='none';
+audio=new Audio();audio.preload='none';audio.volume=vol*vol/10000;
 audio.addEventListener('playing',function(){loading=false;fails=0;if(on){wait=false;paint();}});
 audio.addEventListener('waiting',function(){if(on){wait=true;paint();}});
 audio.addEventListener('pause',function(){if(on&&!loading&&!audio.ended)stop();});
@@ -470,7 +493,8 @@ paint();
 }
 function toggle(){if(on)stop();else start();}
 chip.addEventListener('click',toggle);
-window.__wpnx={toggle:toggle,stop:stop,state:function(){return [on,wait,np];}};
+window.__wpnx={toggle:toggle,stop:stop,state:function(){return [on,wait,np];},
+vol:function(v){if(v!==undefined)setVol(v);return vol;}};
 (function(){
 var TK='wpnxtag',v,tag;
 try{
