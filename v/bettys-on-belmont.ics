@@ -23,6 +23,51 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-17-bettys-steve-herwin-cletus-bean@diypensacola
+DTSTAMP:20261216T000000Z
+SEQUENCE:9263094
+DTSTART;TZID=America/Chicago:20261217T180000
+DTEND;TZID=America/Chicago:20261217T220000
+SUMMARY:Steve Herwin\, Cletus Bean\, Dentada @ Betty’s
+DESCRIPTION:Steve Herwin\, Cletus Bean\, Dentada\ndoors 6pm / show 7pm\n$5\
+ nhttps://diypensacola.com/s/2026-12-17-bettys-steve-herwin-cletus-bean.htm
+ l\n\nSteve Herwin\, Cletus Bean and Dentada Dec 17 at @bettys_on_belmont\n
+ \n@steve.herwin @dentadathebandfl
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-17-bettys-steve-herwin-cletus-bean.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-bettys-the-girls-room-kitonicx@diypensacola
+DTSTAMP:20261216T000000Z
+SEQUENCE:8819391
+DTSTART;TZID=America/Chicago:20261218T200000
+DTEND;TZID=America/Chicago:20261219T020000
+SUMMARY:The Girls Room\, Kitonicx\, Sizzer +5 @ Betty’s
+DESCRIPTION:The Girls Room\, Kitonicx\, Sizzer\, Bugs\, Shokra\, JBARZ\, Se
+ lectaverse\, Miatropolis\n8pm-2am\n$10\nhttps://diypensacola.com/s/2026-12
+ -18-bettys-the-girls-room-kitonicx.html\n\nAll girl DJ night Dec 18 at @be
+ ttys_on_belmont!
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-18-bettys-the-girls-room-kitonicx.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-bettys-sapphic-saturday-eve@diypensacola
+DTSTAMP:20261216T000000Z
+SEQUENCE:15380591
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sapphic Saturday\, Eve\, Earth Sign Ky +8 @ Betty’s (time TBA)
+DESCRIPTION:Sapphic Saturday\, Eve\, Earth Sign Ky\, Lady Grace\, Pixie Van
+  Dyke\, Sweet Lady Sleeze\, DJ Balance Universal\, Vixen Valentine\, J Nas
+ tyyy\, Miss Rainbow\, Devin X\ntime not listed\, check the venue\n$15\nhtt
+ ps://diypensacola.com/s/2026-12-19-bettys-sapphic-saturday-eve.html\n\nSap
+ phic Saturday Dec 19 at @bettys_on_belmont\, costume contest too
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-19-bettys-sapphic-saturday-eve.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-bettys-nye-bettys-bash@diypensacola
 DTSTAMP:20260918T000000Z
 SEQUENCE:53617

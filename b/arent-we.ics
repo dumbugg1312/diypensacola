@@ -22,4 +22,18 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-21-handlebar-holiday-jazz-and-jam-arent-we@diypensacola
+DTSTAMP:20261216T000000Z
+SEQUENCE:902421
+DTSTART;TZID=America/Chicago:20261221T180000
+DTEND;TZID=America/Chicago:20261221T220000
+SUMMARY:Holiday Jazz and Jam\, Aren’t We @ The Handlebar
+DESCRIPTION:Holiday Jazz and Jam\, Aren’t We\ndoors 6pm / music 7pm\nhttp
+ s://diypensacola.com/s/2026-12-21-handlebar-holiday-jazz-and-jam-arent-we.
+ html\n\nAren’t We holiday jazz and jam Dec 21 at @thehandlebar850
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-21-handlebar-holiday-jazz-and-jam-ar
+ ent-we.html
+END:VEVENT
 END:VCALENDAR

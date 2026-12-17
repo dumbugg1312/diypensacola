@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DIYPensacola//Shows//EN
+X-WR-CALNAME:diypensacola: Selectaverse
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-18-bettys-the-girls-room-kitonicx@diypensacola
+DTSTAMP:20261216T000000Z
+SEQUENCE:8819391
+DTSTART;TZID=America/Chicago:20261218T200000
+DTEND;TZID=America/Chicago:20261219T020000
+SUMMARY:The Girls Room\, Kitonicx\, Sizzer +5 @ Betty’s
+DESCRIPTION:The Girls Room\, Kitonicx\, Sizzer\, Bugs\, Shokra\, JBARZ\, Se
+ lectaverse\, Miatropolis\n8pm-2am\n$10\nhttps://diypensacola.com/s/2026-12
+ -18-bettys-the-girls-room-kitonicx.html\n\nAll girl DJ night Dec 18 at @be
+ ttys_on_belmont!
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-18-bettys-the-girls-room-kitonicx.ht
+ ml
+END:VEVENT
+END:VCALENDAR

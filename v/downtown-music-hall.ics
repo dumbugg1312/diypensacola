@@ -40,4 +40,20 @@ LOCATION:Downtown Music Hall
 URL:https://diypensacola.com/s/2026-12-17-downtown-music-hall-bunny-the-bea
  r-dot-dot-curve.html
 END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-17-downtown-music-hall-korpiklaani-trollfest@diypensacola
+DTSTAMP:20261216T000000Z
+SEQUENCE:8957701
+DTSTART;TZID=America/Chicago:20270417T180000
+DTEND;TZID=America/Chicago:20270417T220000
+SUMMARY:Korpiklaani\, TrollfesT\, Nine Treasures +1 @ Downtown Music Hall
+DESCRIPTION:Korpiklaani\, TrollfesT\, Nine Treasures\, 10\,000 Pound Manate
+ e\ndoors 6pm / show 7pm\n$30 adv / $40 door\nhttps://diypensacola.com/s/20
+ 27-04-17-downtown-music-hall-korpiklaani-trollfest.html\n\nKorpiklaani Apr
+  17 at @downtown_music_hall\n\n@official_korpiklaani @trollfest_official @
+ ninetreasures @the10000lbmanatee @wristmeetsrazorbooking
+LOCATION:Downtown Music Hall
+URL:https://diypensacola.com/s/2027-04-17-downtown-music-hall-korpiklaani-t
+ rollfest.html
+END:VEVENT
 END:VCALENDAR

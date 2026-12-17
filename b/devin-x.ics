@@ -22,4 +22,19 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-19-bettys-sapphic-saturday-eve@diypensacola
+DTSTAMP:20261216T000000Z
+SEQUENCE:15380591
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sapphic Saturday\, Eve\, Earth Sign Ky +8 @ Betty’s (time TBA)
+DESCRIPTION:Sapphic Saturday\, Eve\, Earth Sign Ky\, Lady Grace\, Pixie Van
+  Dyke\, Sweet Lady Sleeze\, DJ Balance Universal\, Vixen Valentine\, J Nas
+ tyyy\, Miss Rainbow\, Devin X\ntime not listed\, check the venue\n$15\nhtt
+ ps://diypensacola.com/s/2026-12-19-bettys-sapphic-saturday-eve.html\n\nSap
+ phic Saturday Dec 19 at @bettys_on_belmont\, costume contest too
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-19-bettys-sapphic-saturday-eve.html
+END:VEVENT
 END:VCALENDAR
