@@ -331,11 +331,23 @@ if(!quiet)popNow();
 }
 function scrolled(){return (window.scrollY||0)>40;}
 function putAway(){clearTimeout(popT);now.classList.remove('pop');}
+function fitNow(){
+var lg=document.querySelector('header .logo'),r=lg&&lg.getBoundingClientRect();
+if(r&&r.width){var c=chip.getBoundingClientRect();
+now.style.setProperty('--nowmax',Math.max(Math.ceil(c.width),Math.floor(c.right-r.right-10))+'px');}
+else now.style.removeProperty('--nowmax');
+}
+var ww=window.innerWidth;
+window.addEventListener('resize',function(){
+if(window.innerWidth===ww)return;ww=window.innerWidth;
+if(now.classList.contains('pop'))popNow();
+});
 function popNow(){
 putAway();
 if(slide){slide.cancel();slide=null;}
 now.classList.remove('slide');
 if(down)return;
+fitNow();
 void now.offsetWidth;now.classList.add('pop');
 var ms=7000,cs=getComputedStyle(now);
 var over=roll.offsetWidth-(now.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight));
