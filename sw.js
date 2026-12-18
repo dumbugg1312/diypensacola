@@ -1,4 +1,4 @@
-var CACHE='diypensacola-f12151c76c3a';
+var CACHE='diypensacola-676f73bd94fa';
 var FONTS='diypensacola-fonts';
 var SHELL=["./", "offline.html", "style.css", "style.css?v=dd0f1b386d", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
 var PRECACHE=["flyers/thumbs/2026-12-18_handlebar_katie-dineen.webp", "flyers/thumbs/2026-12-18_bettys_the-girls-room.webp", "flyers/thumbs/2026-12-18_handlebar_whitmer-thomas.webp", "flyers/thumbs/2026-12-19_309_weirdo-the-story-of-five-eight.webp", "flyers/thumbs/2026-12-19_handlebar_five-eight.webp", "flyers/thumbs/2026-12-19_bettys_sapphic-saturday.webp", "flyers/thumbs/2026-12-20_handlebar_ihatesundays.webp", "flyers/thumbs/2026-12-20_wpnx-107-7-fm_scott-satterwhite.webp", "flyers/thumbs/2026-12-21_handlebar_holiday-jazz-and-jam.webp"];
