@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DIYPensacola//Shows//EN
+X-WR-CALNAME:diypensacola: Mental Cruelty
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-16-handlebar-angelmaker-mental-cruelty@diypensacola
+DTSTAMP:20261218T000000Z
+SEQUENCE:14484096
+DTSTART;TZID=America/Chicago:20270316T180000
+DTEND;TZID=America/Chicago:20270316T220000
+SUMMARY:AngelMaker\, Mental Cruelty\, Netherwalker +1 @ The Handlebar
+DESCRIPTION:AngelMaker\, Mental Cruelty\, Netherwalker\, Thus Spoke Zarathu
+ stra\ndoors 6pm / show 7pm\nhttps://diypensacola.com/s/2027-03-16-handleba
+ r-angelmaker-mental-cruelty.html\n\nAngelMaker and Mental Cruelty Mar 16 a
+ t @thehandlebar850 😤
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-03-16-handlebar-angelmaker-mental-cruel
+ ty.html
+END:VEVENT
+END:VCALENDAR

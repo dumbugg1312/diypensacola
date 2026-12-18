@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DIYPensacola//Shows//EN
+X-WR-CALNAME:diypensacola: Iron Buddha
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-13-handlebar-insomniac-iron-buddha@diypensacola
+DTSTAMP:20261218T000000Z
+SEQUENCE:8069803
+DTSTART;TZID=America/Chicago:20270213T160000
+DTEND;TZID=America/Chicago:20270213T200000
+SUMMARY:Insomniac\, Iron Buddha @ The Handlebar
+DESCRIPTION:Insomniac\, Iron Buddha\ndoors 4pm / show 5pm\nhttps://diypensa
+ cola.com/s/2027-02-13-handlebar-insomniac-iron-buddha.html\n\nInsomniac an
+ d Iron Buddha Feb 13 at @thehandlebar850
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-02-13-handlebar-insomniac-iron-buddha.h
+ tml
+END:VEVENT
+END:VCALENDAR

@@ -22,4 +22,19 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-20-wpnx-107-7-fm-scott-satterwhite@diypensacola
+DTSTAMP:20261218T000000Z
+SEQUENCE:4657823
+DTSTART;TZID=America/Chicago:20261220T210000
+DTEND;TZID=America/Chicago:20261220T220000
+SUMMARY:Scott Satterwhite @ WPNX 107.7 FM
+DESCRIPTION:Scott Satterwhite\n9-10pm\nfree\nhttps://diypensacola.com/s/202
+ 6-12-20-wpnx-107-7-fm-scott-satterwhite.html\n\nScott Satterwhite from @30
+ 9punkproject on The Moonpie Danger Zone’s Christmas Spectacular\, Sunday
+  9 to 10pm on WPNX 107.7 FM
+LOCATION:WPNX 107.7 FM (on the air\, stream at wpnx.org)
+URL:https://diypensacola.com/s/2026-12-20-wpnx-107-7-fm-scott-satterwhite.h
+ tml
+END:VEVENT
 END:VCALENDAR

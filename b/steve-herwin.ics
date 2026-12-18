@@ -39,19 +39,4 @@ LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-22-handlebar-ty-thomas-benefit-show-
  goodwin-rainer.html
 END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17-bettys-steve-herwin-cletus-bean@diypensacola
-DTSTAMP:20261216T000000Z
-SEQUENCE:9263094
-DTSTART;TZID=America/Chicago:20261217T180000
-DTEND;TZID=America/Chicago:20261217T220000
-SUMMARY:Steve Herwin\, Cletus Bean\, Dentada @ Betty’s
-DESCRIPTION:Steve Herwin\, Cletus Bean\, Dentada\ndoors 6pm / show 7pm\n$5\
- nhttps://diypensacola.com/s/2026-12-17-bettys-steve-herwin-cletus-bean.htm
- l\n\nSteve Herwin\, Cletus Bean and Dentada Dec 17 at @bettys_on_belmont\n
- \n@steve.herwin @dentadathebandfl
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-17-bettys-steve-herwin-cletus-bean.h
- tml
-END:VEVENT
 END:VCALENDAR

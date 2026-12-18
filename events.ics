@@ -23,52 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-02-handlebar-20-watt-tombstone@diypensacola
-DTSTAMP:20261015T000000Z
-SEQUENCE:1378615
-DTSTART;TZID=America/Chicago:20261202T190000
-DTEND;TZID=America/Chicago:20261202T220000
-SUMMARY:20 Watt Tombstone\, Power Bomb\, Coastal High School @ The Handleba
- r
-DESCRIPTION:20 Watt Tombstone\, Power Bomb\, Coastal High School\nshow 7pm\
- nhttps://diypensacola.com/s/2026-12-02-handlebar-20-watt-tombstone.html\n\
- n20 Watt Tombstone Dec 2 at @thehandlebar850
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-02-handlebar-20-watt-tombstone.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-handlebar-bubblegum-chainsaw-lettersfromcarswell@diypensacol
- a
-DTSTAMP:20261119T000000Z
-SEQUENCE:11877342
-DTSTART;TZID=America/Chicago:20261203T180000
-DTEND;TZID=America/Chicago:20261203T220000
-SUMMARY:Bubblegum Chainsaw\, Lettersfromcarswell\, Spidershed +1 @ The Hand
- lebar
-DESCRIPTION:Bubblegum Chainsaw\, Lettersfromcarswell\, Spidershed\, Lesion\
- ndoors 6pm / music 7pm\n$15\nhttps://diypensacola.com/s/2026-12-03-handleb
- ar-bubblegum-chainsaw-lettersfromcarswell.html\n\nBubblegum Chainsaw this 
- thursday at @thehandlebar850!
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-03-handlebar-bubblegum-chainsaw-lett
- ersfromcarswell.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-bettys-snake-and-the-rabbit-dandelioness@diypensacola
-DTSTAMP:20261203T000000Z
-SEQUENCE:1943036
-DTSTART;TZID=America/Chicago:20261203T190000
-DTEND;TZID=America/Chicago:20261203T220000
-SUMMARY:Snake and the Rabbit\, dandelioness\, Mira Lazuli @ Betty’s
-DESCRIPTION:Snake and the Rabbit\, dandelioness\, Mira Lazuli\ndoors 7pm\nh
- ttps://diypensacola.com/s/2026-12-03-bettys-snake-and-the-rabbit-dandelion
- ess.html\n\nSnake and the Rabbit tonight at @bettys_on_belmont\n\n@snakean
- dtherabbit
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-03-bettys-snake-and-the-rabbit-dande
- lioness.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-handlebar-in-her-own-words@diypensacola
 DTSTAMP:20261005T000000Z
 SEQUENCE:2953118
@@ -613,6 +567,21 @@ URL:https://diypensacola.com/s/2026-12-20-handlebar-ihatesundays-tirra-lirr
  a.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-wpnx-107-7-fm-scott-satterwhite@diypensacola
+DTSTAMP:20261218T000000Z
+SEQUENCE:4657823
+DTSTART;TZID=America/Chicago:20261220T210000
+DTEND;TZID=America/Chicago:20261220T220000
+SUMMARY:Scott Satterwhite @ WPNX 107.7 FM
+DESCRIPTION:Scott Satterwhite\n9-10pm\nfree\nhttps://diypensacola.com/s/202
+ 6-12-20-wpnx-107-7-fm-scott-satterwhite.html\n\nScott Satterwhite from @30
+ 9punkproject on The Moonpie Danger Zone’s Christmas Spectacular\, Sunday
+  9 to 10pm on WPNX 107.7 FM
+LOCATION:WPNX 107.7 FM (on the air\, stream at wpnx.org)
+URL:https://diypensacola.com/s/2026-12-20-wpnx-107-7-fm-scott-satterwhite.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-handlebar-holiday-jazz-and-jam-arent-we@diypensacola
 DTSTAMP:20261216T000000Z
 SEQUENCE:902421
@@ -908,6 +877,20 @@ LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-02-10-handlebar-nervosa.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-13-handlebar-insomniac-iron-buddha@diypensacola
+DTSTAMP:20261218T000000Z
+SEQUENCE:8069803
+DTSTART;TZID=America/Chicago:20270213T160000
+DTEND;TZID=America/Chicago:20270213T200000
+SUMMARY:Insomniac\, Iron Buddha @ The Handlebar
+DESCRIPTION:Insomniac\, Iron Buddha\ndoors 4pm / show 5pm\nhttps://diypensa
+ cola.com/s/2027-02-13-handlebar-insomniac-iron-buddha.html\n\nInsomniac an
+ d Iron Buddha Feb 13 at @thehandlebar850
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-02-13-handlebar-insomniac-iron-buddha.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-16-handlebar-opal-in-sky-cyborg-octopus@diypensacola
 DTSTAMP:20261111T000000Z
 SEQUENCE:15915986
@@ -1016,6 +999,21 @@ DESCRIPTION:Slothrust\ndoors 6pm / show 7pm\nhttps://diypensacola.com/s/202
  7-03-14-handlebar-slothrust.html\n\nSlothrust Mar 14 at @thehandlebar850
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-03-14-handlebar-slothrust.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-16-handlebar-angelmaker-mental-cruelty@diypensacola
+DTSTAMP:20261218T000000Z
+SEQUENCE:14484096
+DTSTART;TZID=America/Chicago:20270316T180000
+DTEND;TZID=America/Chicago:20270316T220000
+SUMMARY:AngelMaker\, Mental Cruelty\, Netherwalker +1 @ The Handlebar
+DESCRIPTION:AngelMaker\, Mental Cruelty\, Netherwalker\, Thus Spoke Zarathu
+ stra\ndoors 6pm / show 7pm\nhttps://diypensacola.com/s/2027-03-16-handleba
+ r-angelmaker-mental-cruelty.html\n\nAngelMaker and Mental Cruelty Mar 16 a
+ t @thehandlebar850 😤
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-03-16-handlebar-angelmaker-mental-cruel
+ ty.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-bettys-just-dance@diypensacola
