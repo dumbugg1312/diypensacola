@@ -465,17 +465,18 @@ URL:https://diypensacola.com/s/2026-12-17-handlebar-rickshaw-billies-burger
  -patrol.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-18-handlebar-other-katie-dineen@diypensacola
+UID:2026-12-18-handlebar-katie-dineen-noah-mac@diypensacola
 DTSTAMP:20261216T000000Z
 SEQUENCE:7407900
 DTSTART;TZID=America/Chicago:20261218T180000
 DTEND;TZID=America/Chicago:20261218T220000
-SUMMARY:Other\, Katie Dineen\, Noah Mac @ The Handlebar
-DESCRIPTION:Other\, Katie Dineen\, Noah Mac\ndoors 6pm / show 7pm\n$10\nhtt
- ps://diypensacola.com/s/2026-12-18-handlebar-other-katie-dineen.html\n\n@o
- therband @katiedineensings @noahmac1928
+SUMMARY:Katie Dineen\, Noah Mac\, Neon Tomboy @ The Handlebar
+DESCRIPTION:Katie Dineen\, Noah Mac\, Neon Tomboy\ndoors 6pm / show 7pm\n$1
+ 0\nhttps://diypensacola.com/s/2026-12-18-handlebar-katie-dineen-noah-mac.h
+ tml\n\n@katiedineensings @noahmac1928 @neon.tomboy
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-18-handlebar-other-katie-dineen.html
+URL:https://diypensacola.com/s/2026-12-18-handlebar-katie-dineen-noah-mac.h
+ tml
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-bettys-the-girls-room-kitonicx@diypensacola
