@@ -23,6 +23,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-23-309-mourning-glories-goodwin-rainer@diypensacola
+DTSTAMP:20261219T000000Z
+SEQUENCE:2997440
+DTSTART;TZID=America/Chicago:20270123T180000
+DTEND;TZID=America/Chicago:20270123T213000
+SUMMARY:Mourning Glories\, Goodwin Rainer\, Steve Herwin @ 309
+DESCRIPTION:Mourning Glories\, Goodwin Rainer\, Steve Herwin\ndoors 6pm / m
+ usic 6:30pm\n$5-$10\nhttps://diypensacola.com/s/2027-01-23-309-mourning-gl
+ ories-goodwin-rainer.html\n\nAll locals show Jan 23 at @309punkproject 
+ 🖤\n@mourning.glories.official @goodwinrainer @steve.herwin
+LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-23-309-mourning-glories-goodwin-rain
+ er.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-handlebar-ty-thomas-benefit-show-goodwin-rainer@diypensacola
 DTSTAMP:20261103T000000Z
 SEQUENCE:5257868

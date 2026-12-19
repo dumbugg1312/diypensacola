@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DIYPensacola//Shows//EN
+X-WR-CALNAME:diypensacola shows
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-23-309-mourning-glories-goodwin-rainer@diypensacola
+DTSTAMP:20261219T000000Z
+SEQUENCE:2997440
+DTSTART;TZID=America/Chicago:20270123T180000
+DTEND;TZID=America/Chicago:20270123T213000
+SUMMARY:Mourning Glories\, Goodwin Rainer\, Steve Herwin @ 309
+DESCRIPTION:Mourning Glories\, Goodwin Rainer\, Steve Herwin\ndoors 6pm / m
+ usic 6:30pm\n$5-$10\nhttps://diypensacola.com/s/2027-01-23-309-mourning-gl
+ ories-goodwin-rainer.html\n\nAll locals show Jan 23 at @309punkproject 
+ 🖤\n@mourning.glories.official @goodwinrainer @steve.herwin
+LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-23-309-mourning-glories-goodwin-rain
+ er.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:tonight: Mourning Glories\, Goodwin Rainer\, Steve Herwin @ 309
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

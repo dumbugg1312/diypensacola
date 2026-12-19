@@ -23,19 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-handlebar-in-her-own-words@diypensacola
-DTSTAMP:20261005T000000Z
-SEQUENCE:2953118
-DTSTART;TZID=America/Chicago:20261204T190000
-DTEND;TZID=America/Chicago:20261204T220000
-SUMMARY:In Her Own Words\, Rematch\, Safety Training +1 @ The Handlebar
-DESCRIPTION:In Her Own Words\, Rematch\, Safety Training\, Empty Hands\ndoo
- rs 7pm\nhttps://diypensacola.com/s/2026-12-04-handlebar-in-her-own-words.h
- tml\n\nIn Her Own Words Dec 4 at @thehandlebar850
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-04-handlebar-in-her-own-words.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-handlebar-statement-of-pride-point-of-contact@diypensacola
 DTSTAMP:20260925T000000Z
 SEQUENCE:8571714
@@ -473,7 +460,8 @@ DTEND;TZID=America/Chicago:20261218T220000
 SUMMARY:Katie Dineen\, Noah Mac\, Neon Tomboy @ The Handlebar
 DESCRIPTION:Katie Dineen\, Noah Mac\, Neon Tomboy\ndoors 6pm / show 7pm\n$1
  0\nhttps://diypensacola.com/s/2026-12-18-handlebar-katie-dineen-noah-mac.h
- tml\n\n@katiedineensings @noahmac1928 @neon.tomboy
+ tml\n\nKatie Dineen Band this Friday at @thehandlebar850\n\n@katiedineensi
+ ngs @noahmac1928 @neon.tomboy
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-18-handlebar-katie-dineen-noah-mac.h
  tml
@@ -502,7 +490,7 @@ DTEND;VALUE=DATE:20261219
 SUMMARY:Whitmer Thomas\, Clay Tatum @ The Handlebar (time TBA)
 DESCRIPTION:Whitmer Thomas\, Clay Tatum\ntime not listed\, check the venue\
  nhttps://diypensacola.com/s/2026-12-18-handlebar-whitmer-thomas.html\n\nwh
- itmer thomas at the handlebar\, friday december 18th.
+ itmer thomas at the handlebar\, friday december 18th. tickets on sale now.
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-18-handlebar-whitmer-thomas.html
 STATUS:CANCELLED
@@ -764,6 +752,21 @@ DESCRIPTION:Johnny Hayes\, Katie Dineen\, The Big Reveal\ndoors 7pm / show
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-22-handlebar-johnny-hayes-katie-dine
  en.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-309-mourning-glories-goodwin-rainer@diypensacola
+DTSTAMP:20261219T000000Z
+SEQUENCE:2997440
+DTSTART;TZID=America/Chicago:20270123T180000
+DTEND;TZID=America/Chicago:20270123T213000
+SUMMARY:Mourning Glories\, Goodwin Rainer\, Steve Herwin @ 309
+DESCRIPTION:Mourning Glories\, Goodwin Rainer\, Steve Herwin\ndoors 6pm / m
+ usic 6:30pm\n$5-$10\nhttps://diypensacola.com/s/2027-01-23-309-mourning-gl
+ ories-goodwin-rainer.html\n\nAll locals show Jan 23 at @309punkproject 
+ 🖤\n@mourning.glories.official @goodwinrainer @steve.herwin
+LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-23-309-mourning-glories-goodwin-rain
+ er.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-handlebar-silverada@diypensacola
