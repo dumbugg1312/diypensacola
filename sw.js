@@ -1,7 +1,7 @@
-var CACHE='diypensacola-c266141f640f';
+var CACHE='diypensacola-84ad2738c43f';
 var FONTS='diypensacola-fonts';
 var SHELL=["./", "offline.html", "style.css", "style.css?v=c733b8a9d3", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
-var PRECACHE=["flyers/thumbs/2026-12-21_handlebar_holiday-jazz-and-jam.webp", "flyers/thumbs/2026-12-22_handlebar_ty-thomas-benefit-show.webp", "flyers/thumbs/2026-12-25_handlebar_cookies-cake.webp", "flyers/thumbs/2026-12-27_309_wanda-doomy-309-air-artist-talk-closing-exhibition.webp", "flyers/thumbs/2026-12-27_handlebar_the-thot-after-christmas-drag-show.webp", "flyers/thumbs/2026-12-31_bettys_nye-bettys-bash.webp"];
+var PRECACHE=["flyers/thumbs/2026-12-22_handlebar_ty-thomas-benefit-show.webp", "flyers/thumbs/2026-12-25_handlebar_cookies-cake.webp", "flyers/thumbs/2026-12-26_bettys_the-official-x-mas-afterparty.webp", "flyers/thumbs/2026-12-27_309_wanda-doomy-309-air-artist-talk-closing-exhibition.webp", "flyers/thumbs/2026-12-27_handlebar_the-thot-after-christmas-drag-show.webp", "flyers/thumbs/2026-12-31_bettys_nye-bettys-bash.webp"];
 var NAV_WAIT=3000;
 var ASSET_WAIT=1500;
 var slowAt=0;

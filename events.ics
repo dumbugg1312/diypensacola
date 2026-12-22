@@ -23,20 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-handlebar-d-r-i-authors-of-fate@diypensacola
-DTSTAMP:20261015T000000Z
-SEQUENCE:276495
-DTSTART;TZID=America/Chicago:20261207T190000
-DTEND;TZID=America/Chicago:20261207T220000
-SUMMARY:D.R.I.\, Authors of Fate\, Cursed Body @ The Handlebar
-DESCRIPTION:D.R.I.\, Authors of Fate\, Cursed Body\nshow 7pm\nhttps://diype
- nsacola.com/s/2026-12-07-handlebar-d-r-i-authors-of-fate.html\n\nD.R.I. De
- c 7 at @thehandlebar850
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-07-handlebar-d-r-i-authors-of-fate.h
- tml
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-08-handlebar-cliff-cash@diypensacola
 DTSTAMP:20260919T000000Z
 SEQUENCE:16159064
@@ -553,6 +539,19 @@ DESCRIPTION:Cookies & Cake\, The Basilantros\, Uraniumwilly\, Earl’s Kill
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-25-handlebar-cookies-cake-the-basila
  ntros.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-bettys-the-official-x-mas-afterparty@diypensacola
+DTSTAMP:20261222T000000Z
+SEQUENCE:1991485
+DTSTART;TZID=America/Chicago:20261226T200000
+DTEND;TZID=America/Chicago:20261226T230000
+SUMMARY:The Official X-mas AfterParty @ Betty’s
+DESCRIPTION:The Official X-mas AfterParty\n8pm\n$10\nhttps://diypensacola.c
+ om/s/2026-12-26-bettys-the-official-x-mas-afterparty.html
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-26-bettys-the-official-x-mas-afterpa
+ rty.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-309-wanda-doomy-309-air-artist-talk-closing-exhibition-wanda
