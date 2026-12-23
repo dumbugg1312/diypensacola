@@ -6,9 +6,8 @@
 
 Currently 1720 shows on record (1676 past, 44 upcoming; cancelled and postponed nights are not counted)
 across 104 venues and 2781 acts, going back to 1991.
-Run by volunteers, not a promoter or a ticketing company. No ads. Visits are
-counted with privacy-friendly analytics (GoatCounter: no cookies, no personal
-profiles); typefaces load from Google Fonts, and video from YouTube only when
+Run by volunteers, not a promoter or a ticketing company. No ads, no
+analytics; typefaces load from Google Fonts, and video from YouTube only when
 you press play.
 
 ## Structure
