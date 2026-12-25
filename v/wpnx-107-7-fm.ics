@@ -22,4 +22,20 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-25-wpnx-107-7-fm-savannah-campbell-dj-pensacolaman@diypensacola
+DTSTAMP:20261224T000000Z
+SEQUENCE:9922238
+DTSTART;TZID=America/Chicago:20261225T080000
+DTEND;TZID=America/Chicago:20261226T000000
+SUMMARY:Savannah Campbell\, DJ PensacolaMan\, St Benjamin +2 @ WPNX 107.7 F
+ M
+DESCRIPTION:Savannah Campbell\, DJ PensacolaMan\, St Benjamin\, Pop Rocks\,
+  justDerrick\n8am-12am\, 309 xmas stories 2pm\nfree\nhttps://diypensacola.
+ com/s/2026-12-25-wpnx-107-7-fm-savannah-campbell-dj-pensacolaman.html\n\nW
+ PNXmas on WPNX 107.7 FM\, 309 xmas stories at 2pm Christmas Day
+LOCATION:WPNX 107.7 FM (on the air\, stream at wpnx.org)
+URL:https://diypensacola.com/s/2026-12-25-wpnx-107-7-fm-savannah-campbell-d
+ j-pensacolaman.html
+END:VEVENT
 END:VCALENDAR

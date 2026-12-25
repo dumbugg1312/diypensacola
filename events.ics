@@ -23,48 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-08-handlebar-cliff-cash@diypensacola
-DTSTAMP:20260919T000000Z
-SEQUENCE:16159064
-DTSTART;TZID=America/Chicago:20261208T190000
-DTEND;TZID=America/Chicago:20261208T224000
-SUMMARY:Cliff Cash @ The Handlebar
-DESCRIPTION:Cliff Cash\ndoors 7pm / show 7:40pm\nhttps://diypensacola.com/s
- /2026-12-08-handlebar-cliff-cash.html\n\nCliff Cash Dec 8 at @thehandlebar
- 850 😤\n\n@cliffcashcomedy
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-08-handlebar-cliff-cash.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-bettys-help-us-decorate-our-tree@diypensacola
-DTSTAMP:20261202T000000Z
-SEQUENCE:7711013
-DTSTART;TZID=America/Chicago:20261209T180000
-DTEND;TZID=America/Chicago:20261209T210000
-SUMMARY:Help Us Decorate Our Tree @ Betty’s
-DESCRIPTION:Help Us Decorate Our Tree\n6pm\nsliding scale\nhttps://diypensa
- cola.com/s/2026-12-09-bettys-help-us-decorate-our-tree.html\n\nSupport the
-  NWFL Wildlife Sanctuary at @bettys_on_belmont Dec 9 💞
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-09-bettys-help-us-decorate-our-tree.
- html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-bunny-club-the-void-winds-escape-ism@diypensacola
-DTSTAMP:20261206T000000Z
-SEQUENCE:9047097
-DTSTART;TZID=America/Chicago:20261209T190000
-DTEND;TZID=America/Chicago:20261209T230000
-SUMMARY:The Void Winds\, Escape-ism @ Bunny Club
-DESCRIPTION:The Void Winds\, Escape-ism\ndoors 7pm / The Void Winds 8pm / E
- scape-ism 9pm\n~$20 donation\nhttps://diypensacola.com/s/2026-12-09-bunny-
- club-the-void-winds-escape-ism.html\n\nEscape-ism and The Void Winds Dec 9
-  at the Bunny Club\n\n@freeradiopnx @thevoid_winds
-LOCATION:Bunny Club
-URL:https://diypensacola.com/s/2026-12-09-bunny-club-the-void-winds-escape-
- ism.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-10-handlebar-your-arms-are-my-cocoon-febuary@diypensacola
 DTSTAMP:20261113T000000Z
 SEQUENCE:11858303
@@ -524,6 +482,22 @@ DESCRIPTION:Ty Thomas Benefit Show\, Goodwin Rainer\, Outlook Bleak\, Stufy
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-22-handlebar-ty-thomas-benefit-show-
  goodwin-rainer.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-wpnx-107-7-fm-savannah-campbell-dj-pensacolaman@diypensacola
+DTSTAMP:20261224T000000Z
+SEQUENCE:9922238
+DTSTART;TZID=America/Chicago:20261225T080000
+DTEND;TZID=America/Chicago:20261226T000000
+SUMMARY:Savannah Campbell\, DJ PensacolaMan\, St Benjamin +2 @ WPNX 107.7 F
+ M
+DESCRIPTION:Savannah Campbell\, DJ PensacolaMan\, St Benjamin\, Pop Rocks\,
+  justDerrick\n8am-12am\, 309 xmas stories 2pm\nfree\nhttps://diypensacola.
+ com/s/2026-12-25-wpnx-107-7-fm-savannah-campbell-dj-pensacolaman.html\n\nW
+ PNXmas on WPNX 107.7 FM\, 309 xmas stories at 2pm Christmas Day
+LOCATION:WPNX 107.7 FM (on the air\, stream at wpnx.org)
+URL:https://diypensacola.com/s/2026-12-25-wpnx-107-7-fm-savannah-campbell-d
+ j-pensacolaman.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-handlebar-cookies-cake-the-basilantros@diypensacola
