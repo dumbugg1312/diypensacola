@@ -23,37 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-10-handlebar-your-arms-are-my-cocoon-febuary@diypensacola
-DTSTAMP:20261113T000000Z
-SEQUENCE:11858303
-DTSTART;TZID=America/Chicago:20261210T180000
-DTEND;TZID=America/Chicago:20261210T220000
-SUMMARY:Your Arms Are My Cocoon\, Febuary\, Sadness +1 @ The Handlebar
-DESCRIPTION:Your Arms Are My Cocoon\, Febuary\, Sadness\, abriction\ndoors 
- 6pm / show 7pm\nhttps://diypensacola.com/s/2026-12-10-handlebar-your-arms-
- are-my-cocoon-febuary.html\n\nYour Arms Are My Cocoon Dec 10 at @thehandle
- bar850
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-10-handlebar-your-arms-are-my-cocoon
- -febuary.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-bettys-holy-locust-johanna-rose-the-dreamboats@diypensacola
-DTSTAMP:20261005T000000Z
-SEQUENCE:4355348
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Holy Locust\, Johanna Rose & The Dreamboats\, Other +1 @ Betty’s 
- (time TBA)
-DESCRIPTION:Holy Locust\, Johanna Rose & The Dreamboats\, Other\, The Earth
- ly Delights Sideshow\ntime not listed\, check the venue\nhttps://diypensac
- ola.com/s/2026-12-10-bettys-holy-locust-johanna-rose-the-dreamboats.html\n
- \nHoly Locust Dec 10 at @bettys_on_belmont!
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-10-bettys-holy-locust-johanna-rose-t
- he-dreamboats.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-11-the-den-brotality-sacreus@diypensacola
 DTSTAMP:20261214T000000Z
 SEQUENCE:10688807
