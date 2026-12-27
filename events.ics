@@ -23,53 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-11-the-den-brotality-sacreus@diypensacola
-DTSTAMP:20261214T000000Z
-SEQUENCE:10688807
-DTSTART;TZID=America/Chicago:20261211T180000
-DTEND;TZID=America/Chicago:20261211T220000
-SUMMARY:Brotality\, Sacreus\, Coastal High School @ The Den
-DESCRIPTION:Brotality\, Sacreus\, Coastal High School\ndoors 6pm\, music 7p
- m\n$10 adv / $15 dos\nhttps://diypensacola.com/s/2026-12-11-the-den-brotal
- ity-sacreus.html\n\nbrotality\, sacreus\, and coastal highschool at the de
- n\, friday december 11. doors 6\, music at 7. $10 advance\, $15 at the doo
- r.
-LOCATION:The Den
-URL:https://diypensacola.com/s/2026-12-11-the-den-brotality-sacreus.html
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-the-hoa-tirra-lirra-grave-chorus@diypensacola
-DTSTAMP:20261205T000000Z
-SEQUENCE:11291759
-DTSTART;TZID=America/Chicago:20261211T180000
-DTEND;TZID=America/Chicago:20261211T220000
-SUMMARY:Tirra Lirra\, Grave Chorus\, Outlook Bleak +2 @ The HOA
-DESCRIPTION:Tirra Lirra\, Grave Chorus\, Outlook Bleak\, The Snatches\, Kwi
- tter\ndoors 6 / music 7\n$10 ($5 if you bring a Christmas tree ornament)\n
- https://diypensacola.com/s/2026-12-11-the-hoa-tirra-lirra-grave-chorus.htm
- l\n\nHoliday HOA meeting Dec 11\, DM @thehoa850 for the address\n\n@tirral
- irraband @gravechorus @outlook_bleak @thesnatches @kwitter850
-LOCATION:The HOA
-URL:https://diypensacola.com/s/2026-12-11-the-hoa-tirra-lirra-grave-chorus.
- html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-handlebar-the-casualties-bullshit-detector@diypensacola
-DTSTAMP:20260925T000000Z
-SEQUENCE:12774571
-DTSTART;TZID=America/Chicago:20261211T190000
-DTEND;TZID=America/Chicago:20261211T220000
-SUMMARY:The Casualties\, Bullshit Detector\, Maggot Sandwich @ The Handleba
- r
-DESCRIPTION:The Casualties\, Bullshit Detector\, Maggot Sandwich\n7pm\nhttp
- s://diypensacola.com/s/2026-12-11-handlebar-the-casualties-bullshit-detect
- or.html\n\nThe Casualties Dec 11 at @thehandlebar850!
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-11-handlebar-the-casualties-bullshit
- -detector.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-12-pensacola-cinema-art-naza@diypensacola
 DTSTAMP:20261210T000000Z
 SEQUENCE:16473734
@@ -580,13 +533,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-pacific-kava-bar-swamp-rats@diypensacola
 DTSTAMP:20261212T000000Z
-SEQUENCE:12055752
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Swamp Rats @ Pacific Kava Bar (time TBA)
-DESCRIPTION:Swamp Rats\ntime not listed\, check the venue\nhttps://diypensa
- cola.com/s/2027-01-15-pacific-kava-bar-swamp-rats.html\n\nSwamp Rats Jan 1
- 5 at Pacific Kava\n\n@swampratsmusic @shuttlepunx
+SEQUENCE:12960036
+DTSTART;TZID=America/Chicago:20270115T173000
+DTEND;TZID=America/Chicago:20270115T210000
+SUMMARY:Swamp Rats\, Stufy\, Margo @ Pacific Kava Bar
+DESCRIPTION:Swamp Rats\, Stufy\, Margo\ndoors 5:30pm / music 6pm\n$7\nhttps
+ ://diypensacola.com/s/2027-01-15-pacific-kava-bar-swamp-rats.html\n\nSwamp
+  Rats Jan 15 at Pacific Kava\n\n@swampratsmusic @shuttlepunx
 LOCATION:Pacific Kava Bar
 URL:https://diypensacola.com/s/2027-01-15-pacific-kava-bar-swamp-rats.html
 END:VEVENT

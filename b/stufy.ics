@@ -22,4 +22,17 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-15-pacific-kava-bar-swamp-rats@diypensacola
+DTSTAMP:20261212T000000Z
+SEQUENCE:12960036
+DTSTART;TZID=America/Chicago:20270115T173000
+DTEND;TZID=America/Chicago:20270115T210000
+SUMMARY:Swamp Rats\, Stufy\, Margo @ Pacific Kava Bar
+DESCRIPTION:Swamp Rats\, Stufy\, Margo\ndoors 5:30pm / music 6pm\n$7\nhttps
+ ://diypensacola.com/s/2027-01-15-pacific-kava-bar-swamp-rats.html\n\nSwamp
+  Rats Jan 15 at Pacific Kava\n\n@swampratsmusic @shuttlepunx
+LOCATION:Pacific Kava Bar
+URL:https://diypensacola.com/s/2027-01-15-pacific-kava-bar-swamp-rats.html
+END:VEVENT
 END:VCALENDAR
