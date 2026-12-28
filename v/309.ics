@@ -37,17 +37,4 @@ LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-23-309-mourning-glories-goodwin-rain
  er.html
 END:VEVENT
-BEGIN:VEVENT
-UID:2027-12-30-309-zz-hq-test-4471@diypensacola
-DTSTAMP:20261228T000000Z
-SEQUENCE:6681943
-DTSTART;VALUE=DATE:20271230
-DTEND;VALUE=DATE:20271231
-SUMMARY:zz hq test 4471 @ 309 (time TBA)
-DESCRIPTION:zz hq test 4471\ntime not listed\, check the venue\nhttps://diy
- pensacola.com/s/2027-12-30-309-zz-hq-test-4471.html\n\nzz hq test 4471
-LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
-URL:https://diypensacola.com/s/2027-12-30-309-zz-hq-test-4471.html
-STATUS:CANCELLED
-END:VEVENT
 END:VCALENDAR
