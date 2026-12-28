@@ -22,4 +22,18 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-31-handlebar-raise-hell-nye-cvntteeth@diypensacola
+DTSTAMP:20261228T000000Z
+SEQUENCE:3117310
+DTSTART;TZID=America/Chicago:20261231T210000
+DTEND;TZID=America/Chicago:20270101T000000
+SUMMARY:Raise Hell NYE\, Cvntteeth\, Jay Jay DuVay +3 @ The Handlebar
+DESCRIPTION:Raise Hell NYE\, Cvntteeth\, Jay Jay DuVay\, Deja Amor\, Wanda 
+ Doomy\, Thotberry Shortcake\n9pm / drag show 10:30pm\n$20\nhttps://diypens
+ acola.com/s/2026-12-31-handlebar-raise-hell-nye-cvntteeth.html
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-31-handlebar-raise-hell-nye-cvntteet
+ h.html
+END:VEVENT
 END:VCALENDAR
