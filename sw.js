@@ -1,4 +1,4 @@
-var CACHE='diypensacola-4209fc049770';
+var CACHE='diypensacola-72f8bbc110d9';
 var FONTS='diypensacola-fonts';
 var SHELL=["./", "offline.html", "style.css", "style.css?v=cf43ec3d20", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
 var PRECACHE=["flyers/thumbs/2026-12-31_bettys_nye-bettys-bash.webp", "flyers/thumbs/2027-01-10_handlebar_collective-dust.webp"];
