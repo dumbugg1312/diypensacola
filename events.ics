@@ -23,80 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-pensacola-cinema-art-naza@diypensacola
-DTSTAMP:20261210T000000Z
-SEQUENCE:16473734
-DTSTART;TZID=America/Chicago:20261212T130000
-DTEND;TZID=America/Chicago:20261212T160000
-SUMMARY:NAZA @ Pensacola Cinema Art
-DESCRIPTION:NAZA\n1pm\n$10 donation\nhttps://diypensacola.com/s/2026-12-12-
- pensacola-cinema-art-naza.html\n\nEVERYONE check out this incredibly impor
- tant film THIS SATURDAY at the Studer building downtown
-LOCATION:Pensacola Cinema Art
-URL:https://diypensacola.com/s/2026-12-12-pensacola-cinema-art-naza.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-the-den-lesion-caca-del-diablo@diypensacola
-DTSTAMP:20261213T000000Z
-SEQUENCE:9346948
-DTSTART;TZID=America/Chicago:20261212T180000
-DTEND;TZID=America/Chicago:20261212T210000
-SUMMARY:Lesion\, Caca Del Diablo\, The Snatches +1 @ The Den
-DESCRIPTION:Lesion\, Caca Del Diablo\, The Snatches\, Bitchass\ndoors 6pm\n
- $10 pwyc\nhttps://diypensacola.com/s/2026-12-12-the-den-lesion-caca-del-di
- ablo.html\n\nPunkmas with Lesion Dec 12 🖤\n\n@lesion_bandfl @caca.del.d
- iablo
-LOCATION:The Den
-URL:https://diypensacola.com/s/2026-12-12-the-den-lesion-caca-del-diablo.ht
- ml
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-pacific-kava-bar-torso-man-cletus-bean@diypensacola
-DTSTAMP:20261122T000000Z
-SEQUENCE:10277647
-DTSTART;TZID=America/Chicago:20261212T180000
-DTEND;TZID=America/Chicago:20261212T210000
-SUMMARY:Torso Man\, Cletus Bean\, Dentada @ Pacific Kava Bar
-DESCRIPTION:Torso Man\, Cletus Bean\, Dentada\n6pm\n$7\nhttps://diypensacol
- a.com/s/2026-12-12-pacific-kava-bar-torso-man-cletus-bean.html\n\nTorso Ma
- n from Baltimore Dec 12 at Pacific Kava\n\n@shuttlepunx @torsoman.songs @d
- entadathebandfl
-LOCATION:Pacific Kava Bar
-URL:https://diypensacola.com/s/2026-12-12-pacific-kava-bar-torso-man-cletus
- -bean.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-handlebar-serenas-fire-silenced@diypensacola
-DTSTAMP:20261108T000000Z
-SEQUENCE:3160277
-DTSTART;TZID=America/Chicago:20261212T190000
-DTEND;TZID=America/Chicago:20261212T230000
-SUMMARY:Serena’s Fire\, Silenced\, Knives +1 @ The Handlebar
-DESCRIPTION:Serena’s Fire\, Silenced\, Knives\, Widow Anchor\ndoors 7pm /
-  show 8pm\nhttps://diypensacola.com/s/2026-12-12-handlebar-serenas-fire-si
- lenced.html\n\nSerena’s Fire Dec 12 at @thehandlebar850\n\n@serenasfireo
- fficial @silenced_mobileal
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-12-handlebar-serenas-fire-silenced.h
- tml
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-bettys-deadly-fists-of-kung-fu-cursed-body@diypensacola
-DTSTAMP:20261203T000000Z
-SEQUENCE:10758652
-DTSTART;TZID=America/Chicago:20261212T200000
-DTEND;TZID=America/Chicago:20261212T230000
-SUMMARY:Deadly Fists of Kung Fu\, Cursed Body @ Betty’s
-DESCRIPTION:Deadly Fists of Kung Fu\, Cursed Body\n8pm\nhttps://diypensacol
- a.com/s/2026-12-12-bettys-deadly-fists-of-kung-fu-cursed-body.html\n\nDead
- ly Fists of Kung Fu vs. Cursed Body\, Dec 12 at @bettys_on_belmont\n\n@cur
- sedbodyband
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-12-bettys-deadly-fists-of-kung-fu-cu
- rsed-body.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-13-cordova-square-pensacola-punk-rock-flea-market@diypensacola
 DTSTAMP:20261205T000000Z
 SEQUENCE:14973654
@@ -444,7 +370,8 @@ DTSTART;TZID=America/Chicago:20261226T200000
 DTEND;TZID=America/Chicago:20261226T230000
 SUMMARY:The Official X-mas AfterParty @ Betty’s
 DESCRIPTION:The Official X-mas AfterParty\n8pm\n$10\nhttps://diypensacola.c
- om/s/2026-12-26-bettys-the-official-x-mas-afterparty.html
+ om/s/2026-12-26-bettys-the-official-x-mas-afterparty.html\n\nX-mas AfterPa
+ rty this Saturday at @bettys_on_belmont\, burntout & hungover edition 🖤
 LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-26-bettys-the-official-x-mas-afterpa
  rty.html
@@ -453,16 +380,16 @@ BEGIN:VEVENT
 UID:2026-12-27-309-wanda-doomy-309-air-artist-talk-closing-exhibition-wanda
  -doomy@diypensacola
 DTSTAMP:20261201T000000Z
-SEQUENCE:7830353
+SEQUENCE:10563652
 DTSTART;TZID=America/Chicago:20261227T180000
 DTEND;TZID=America/Chicago:20261227T220000
 SUMMARY:Wanda Doomy: 309 AIR Artist Talk & Closing Exhibition\, Wanda Doomy
   @ 309
 DESCRIPTION:Wanda Doomy: 309 AIR Artist Talk & Closing Exhibition\, Wanda D
- oomy\ndoors 6pm / talk 6:30pm\, until 10pm\nfree\nhttps://diypensacola.com
- /s/2026-12-27-309-wanda-doomy-309-air-artist-talk-closing-exhibition-wanda
- -doomy.html\n\nWanda Doomy artist talk + closing show Dec 27 at @309punkpr
- oject!
+ oomy\ndoors 6pm / talk 7pm\, until 10pm\nfree\nhttps://diypensacola.com/s/
+ 2026-12-27-309-wanda-doomy-309-air-artist-talk-closing-exhibition-wanda-do
+ omy.html\n\nWanda Doomy artist talk + closing show Dec 27 at @309punkproje
+ ct!
 LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-27-309-wanda-doomy-309-air-artist-ta
  lk-closing-exhibition-wanda-doomy.html
@@ -708,8 +635,8 @@ DTSTART;TZID=America/Chicago:20270210T180000
 DTEND;TZID=America/Chicago:20270210T220000
 SUMMARY:Nervosa\, Embryonic Autopsy @ The Handlebar
 DESCRIPTION:Nervosa\, Embryonic Autopsy\ndoors 6pm / show 7pm\nhttps://diyp
- ensacola.com/s/2027-02-10-handlebar-nervosa.html\n\nnervosa with embryonic
-  autopsy at the handlebar\, wednesday february 10th. doors 6pm.
+ ensacola.com/s/2027-02-10-handlebar-nervosa.html\n\nNervosa and Embryonic 
+ Autopsy Feb 10 at @thehandlebar850
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-02-10-handlebar-nervosa.html
 END:VEVENT
