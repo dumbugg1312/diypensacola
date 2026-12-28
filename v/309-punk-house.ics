@@ -23,24 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-27-309-wanda-doomy-309-air-artist-talk-closing-exhibition-wanda
- -doomy@diypensacola
-DTSTAMP:20261201T000000Z
-SEQUENCE:10563652
-DTSTART;TZID=America/Chicago:20261227T180000
-DTEND;TZID=America/Chicago:20261227T220000
-SUMMARY:Wanda Doomy: 309 AIR Artist Talk & Closing Exhibition\, Wanda Doomy
-  @ 309
-DESCRIPTION:Wanda Doomy: 309 AIR Artist Talk & Closing Exhibition\, Wanda D
- oomy\ndoors 6pm / talk 7pm\, until 10pm\nfree\nhttps://diypensacola.com/s/
- 2026-12-27-309-wanda-doomy-309-air-artist-talk-closing-exhibition-wanda-do
- omy.html\n\nWanda Doomy artist talk + closing show Dec 27 at @309punkproje
- ct!
-LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-27-309-wanda-doomy-309-air-artist-ta
- lk-closing-exhibition-wanda-doomy.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-23-309-mourning-glories-goodwin-rainer@diypensacola
 DTSTAMP:20261219T000000Z
 SEQUENCE:2997440
@@ -54,5 +36,17 @@ DESCRIPTION:Mourning Glories\, Goodwin Rainer\, Steve Herwin\ndoors 6pm / m
 LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-23-309-mourning-glories-goodwin-rain
  er.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-30-309-zz-hq-test-4471@diypensacola
+DTSTAMP:20261228T000000Z
+SEQUENCE:940808
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:zz hq test 4471 @ 309 (time TBA)
+DESCRIPTION:zz hq test 4471\ntime not listed\, check the venue\nhttps://diy
+ pensacola.com/s/2027-12-30-309-zz-hq-test-4471.html\n\nzz hq test 4471
+LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-12-30-309-zz-hq-test-4471.html
 END:VEVENT
 END:VCALENDAR

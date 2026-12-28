@@ -1,7 +1,7 @@
-var CACHE='diypensacola-6a8c07af7764';
+var CACHE='diypensacola-fcbdb119c47b';
 var FONTS='diypensacola-fonts';
 var SHELL=["./", "offline.html", "style.css", "style.css?v=cf43ec3d20", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
-var PRECACHE=["flyers/thumbs/2026-12-27_309_wanda-doomy-309-air-artist-talk-closing-exhibition.webp", "flyers/thumbs/2026-12-27_handlebar_the-thot-after-christmas-drag-show.webp", "flyers/thumbs/2026-12-31_bettys_nye-bettys-bash.webp"];
+var PRECACHE=["flyers/thumbs/2026-12-31_bettys_nye-bettys-bash.webp", "flyers/thumbs/2027-01-10_handlebar_collective-dust.webp"];
 var NAV_WAIT=3000;
 var ASSET_WAIT=1500;
 var slowAt=0;
