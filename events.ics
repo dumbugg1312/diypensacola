@@ -23,21 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-14-handlebar-wadeview-spidershed@diypensacola
-DTSTAMP:20261122T000000Z
-SEQUENCE:16693243
-DTSTART;TZID=America/Chicago:20261214T180000
-DTEND;TZID=America/Chicago:20261214T220000
-SUMMARY:Wadeview\, Spidershed\, Bastard Son +1 @ The Handlebar
-DESCRIPTION:Wadeview\, Spidershed\, Bastard Son\, 10\,000 Pound Manatee\ndo
- ors 6pm / music 7pm\n$10\nhttps://diypensacola.com/s/2026-12-14-handlebar-
- wadeview-spidershed.html\n\nWadeview from Orlando Dec 14 at @thehandlebar8
- 50\n\n@spidershed.nwfl @bastardsonband
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-14-handlebar-wadeview-spidershed.htm
- l
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-downtown-music-hall-bunny-the-bear-dot-dot-curve@diypensacol
  a
 DTSTAMP:20261109T000000Z
@@ -334,6 +319,19 @@ URL:https://diypensacola.com/s/2026-12-27-handlebar-the-thot-after-christma
  s-drag-show-thotberry-shortcake.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-bettys-nye-bettys-bash@diypensacola
+DTSTAMP:20260918T000000Z
+SEQUENCE:3275905
+DTSTART;TZID=America/Chicago:20261231T200000
+DTEND;TZID=America/Chicago:20261231T230000
+SUMMARY:NYE Betty’s Bash @ Betty’s
+DESCRIPTION:NYE Betty’s Bash\n8pm\nhttps://diypensacola.com/s/2026-12-31-
+ bettys-nye-bettys-bash.html\n\nPanty Drop 3\, NYE at @bettys_on_belmont 
+ 💓
+LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2026-12-31-bettys-nye-bettys-bash.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-handlebar-raise-hell-nye-cvntteeth@diypensacola
 DTSTAMP:20261228T000000Z
 SEQUENCE:3117310
@@ -346,20 +344,6 @@ DESCRIPTION:Raise Hell NYE\, Cvntteeth\, Jay Jay DuVay\, Deja Amor\, Wanda
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-31-handlebar-raise-hell-nye-cvntteet
  h.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-bettys-nye-bettys-bash@diypensacola
-DTSTAMP:20260918T000000Z
-SEQUENCE:53617
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:NYE Betty’s Bash @ Betty’s (time TBA)
-DESCRIPTION:NYE Betty’s Bash\ntime not listed\, check the venue\nhttps://
- diypensacola.com/s/2026-12-31-bettys-nye-bettys-bash.html\n\nnye betty’s
-  bash\, thursday december 31st at betty’s on belmont and the old bunny c
- lub. part of the betty’s block party run.
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-31-bettys-nye-bettys-bash.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-handlebar-ritual-6@diypensacola

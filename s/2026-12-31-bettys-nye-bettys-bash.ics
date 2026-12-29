@@ -23,15 +23,19 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-31-bettys-nye-bettys-bash@diypensacola
 DTSTAMP:20260918T000000Z
-SEQUENCE:53617
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:NYE Betty’s Bash @ Betty’s (time TBA)
-DESCRIPTION:NYE Betty’s Bash\ntime not listed\, check the venue\nhttps://
- diypensacola.com/s/2026-12-31-bettys-nye-bettys-bash.html\n\nnye betty’s
-  bash\, thursday december 31st at betty’s on belmont and the old bunny c
- lub. part of the betty’s block party run.
+SEQUENCE:3275905
+DTSTART;TZID=America/Chicago:20261231T200000
+DTEND;TZID=America/Chicago:20261231T230000
+SUMMARY:NYE Betty’s Bash @ Betty’s
+DESCRIPTION:NYE Betty’s Bash\n8pm\nhttps://diypensacola.com/s/2026-12-31-
+ bettys-nye-bettys-bash.html\n\nPanty Drop 3\, NYE at @bettys_on_belmont 
+ 💓
 LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-31-bettys-nye-bettys-bash.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:tonight: NYE Betty’s Bash @ Betty’s
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
