@@ -742,4 +742,17 @@ setTimeout(function(){go(URLS[i]);},calm?0:150);
 });
 });
 window.addEventListener('pageshow',function(e){if(e.persisted)box.removeAttribute('data-go');});
+var root=document.documentElement,offT=0;
+function field(t){
+return !!(t&&t.matches&&t.matches('textarea,[contenteditable=""],[contenteditable="true"],input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]):not([type=file]):not([type=color]):not([type=image]):not([type=hidden])'));
+}
+document.addEventListener('focusin',function(e){
+if(!field(e.target)||!phone())return;
+clearTimeout(offT);root.classList.add('typing');
+});
+document.addEventListener('focusout',function(){
+clearTimeout(offT);
+offT=setTimeout(function(){if(!field(document.activeElement))root.classList.remove('typing');},120);
+});
+if(field(document.activeElement)&&phone())root.classList.add('typing');
 })();
