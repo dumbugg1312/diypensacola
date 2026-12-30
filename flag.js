@@ -60,15 +60,26 @@ set();window.addEventListener('resize',set);
 if(window.ResizeObserver){try{new ResizeObserver(set).observe(el);}catch(e){}}});
 (function(){
 var els=[].slice.call(document.querySelectorAll('header .tag,.finelinks'));if(!els.length)return;
+function need(el){
+var w=el.scrollWidth,a=el.firstElementChild,z=el.lastElementChild;
+if(a&&z&&a!==z){
+var c=getComputedStyle(el);
+w=Math.max(w,Math.ceil(z.getBoundingClientRect().right-a.getBoundingClientRect().left
++(parseFloat(c.paddingLeft)||0)+(parseFloat(c.paddingRight)||0)));
+}
+return w;
+}
 function fit(){els.forEach(function(el){
 el.classList.remove('wraps');el.style.fontSize='';
-if(el.scrollWidth<=el.clientWidth+3)return;
-var fs=parseFloat(getComputedStyle(el).fontSize)||0,k=el.clientWidth/el.scrollWidth;
-if(fs&&k>.875){
-el.style.fontSize=(Math.floor(fs*k*100)/100-.1)+'px';
-if(el.scrollWidth<=el.clientWidth+1)return;
-el.style.fontSize='';
+if(need(el)<=el.clientWidth+3)return;
+var fs=parseFloat(getComputedStyle(el).fontSize)||0;
+for(var i=0;fs&&i<4;i++){
+fs=Math.max(6,Math.floor(fs*el.clientWidth/need(el)*100)/100-.1);
+el.style.fontSize=fs+'px';
+if(need(el)<=el.clientWidth+1)return;
+if(fs<=6)break;
 }
+el.style.fontSize='';
 el.classList.add('wraps');});}
 var rz=0;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(fit,120);});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
