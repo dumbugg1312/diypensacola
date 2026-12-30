@@ -60,8 +60,16 @@ set();window.addEventListener('resize',set);
 if(window.ResizeObserver){try{new ResizeObserver(set).observe(el);}catch(e){}}});
 (function(){
 var els=[].slice.call(document.querySelectorAll('header .tag,.finelinks'));if(!els.length)return;
-function fit(){els.forEach(function(el){el.classList.remove('wraps');
-if(el.scrollWidth>el.clientWidth+3)el.classList.add('wraps');});}
+function fit(){els.forEach(function(el){
+el.classList.remove('wraps');el.style.fontSize='';
+if(el.scrollWidth<=el.clientWidth+3)return;
+var fs=parseFloat(getComputedStyle(el).fontSize)||0,k=el.clientWidth/el.scrollWidth;
+if(fs&&k>.875){
+el.style.fontSize=(Math.floor(fs*k*100)/100-.1)+'px';
+if(el.scrollWidth<=el.clientWidth+1)return;
+el.style.fontSize='';
+}
+el.classList.add('wraps');});}
 var rz=0;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(fit,120);});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
 else window.addEventListener('load',fit);
