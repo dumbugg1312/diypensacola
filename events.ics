@@ -319,6 +319,23 @@ URL:https://diypensacola.com/s/2026-12-27-handlebar-the-thot-after-christma
  s-drag-show-thotberry-shortcake.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-30-garden-palafox-stop-trumps-war-on-cuba-national-day-of-actio
+ n@diypensacola
+DTSTAMP:20261230T000000Z
+SEQUENCE:8084914
+DTSTART;TZID=America/Chicago:20261230T170000
+DTEND;TZID=America/Chicago:20261230T200000
+SUMMARY:Stop Trump’s War on Cuba! National Day of Action @ Garden & Palaf
+ ox
+DESCRIPTION:Stop Trump’s War on Cuba! National Day of Action\n5pm\nhttps:
+ //diypensacola.com/s/2026-12-30-garden-palafox-stop-trumps-war-on-cuba-nat
+ ional-day-of-action.html\n\nNational Day of Action today at 5\, corner of 
+ Palafox & Garden
+LOCATION:Garden & Palafox
+URL:https://diypensacola.com/s/2026-12-30-garden-palafox-stop-trumps-war-on
+ -cuba-national-day-of-action.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-bettys-nye-bettys-bash@diypensacola
 DTSTAMP:20260918T000000Z
 SEQUENCE:3275905
