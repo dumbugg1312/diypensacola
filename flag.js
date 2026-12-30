@@ -444,7 +444,7 @@ try{var sv=localStorage.getItem('wpnxvol');if(sv!==null&&sv!==''&&!isNaN(+sv))sh
 function flag(v){try{if(v)sessionStorage.setItem(KEY,String(Date.now()));else sessionStorage.removeItem(KEY);}catch(e){}}
 var GEST=['click','keydown','touchend'];
 function regest(e){
-if(e.target&&chip.contains(e.target)){disarm();return;}
+if(e.target&&(chip.contains(e.target)||(e.target.closest&&e.target.closest('.bbplay')))){disarm();return;}
 start();
 }
 function disarm(){
@@ -665,4 +665,80 @@ addEventListener('pageshow',function(e){if(e.persisted&&on&&audio&&audio.paused)
 var t0=0;
 try{t0=+sessionStorage.getItem(KEY)||0;sessionStorage.removeItem(KEY);}catch(e){}
 if(t0&&Date.now()-t0<15000)start();
+})();
+(function(){
+var mb=document.querySelector('.modebar');
+if(!mb||document.querySelector('.bbar'))return;
+var tabs=mb.querySelectorAll('a.modetab');
+if(tabs.length<2)return;
+var chip=mb.querySelector('.wpnx');
+var ARC=tabs[1].href;
+function el(tag,cls,html){var e=document.createElement(tag);e.className=cls;if(html)e.innerHTML=html;return e;}
+var S='<svg viewBox="0 0 24 24" aria-hidden="true">';
+var fade=el('div','bbfade'),bar=el('div','bbar');
+fade.style.display='none';bar.style.display='none';
+fade.setAttribute('aria-hidden','true');
+bar.setAttribute('role','navigation');bar.setAttribute('aria-label','shows, archive, search and radio');
+var find=el('button','bbround bbsearch',S+'<circle cx="10.5" cy="10.5" r="6"/><path d="M15.2 15.2l5 5"/></svg>');
+find.type='button';
+var pill=el('div','bbpill');
+function seg(tab,label,icon){
+var a=el('a','bbseg'+(tab.classList.contains('on')?' on':''),S+icon+'</svg><span>'+label+'</span>');
+a.href=tab.href;
+if(tab.getAttribute('aria-current')){
+a.setAttribute('aria-current','page');
+a.addEventListener('click',function(e){
+if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+e.preventDefault();window.scrollTo(0,0);
+});
+}
+pill.appendChild(a);
+}
+seg(tabs[0],'shows','<rect x="5" y="3.5" width="14" height="17"/><path d="M8.6 8.2h6.8M8.6 12h6.8M8.6 15.8h3.6"/>');
+seg(tabs[1],'archive','<path d="M3.5 4.5h17v4.2h-17z"/><path d="M5.2 8.7v10.8h13.6V8.7"/><path d="M9.6 12.6h4.8"/>');
+bar.appendChild(find);bar.appendChild(pill);
+if(chip){
+var play=el('button','bbround bbplay','<svg viewBox="0 0 10 10" aria-hidden="true"><path class="wpl" d="M1.5 .5l8 4.5-8 4.5z"/>'
++'<path class="wpz" d="M1.5 .8h2.6v8.4H1.5zM5.9 .8h2.6v8.4H5.9z"/></svg><span>107.7</span>');
+play.type='button';
+var lab=play.lastChild;
+var syncPlay=function(){
+var on=chip.classList.contains('on');
+play.classList.toggle('on',on);
+play.classList.toggle('wait',chip.classList.contains('wait'));
+play.setAttribute('aria-pressed',chip.getAttribute('aria-pressed')||'false');
+play.setAttribute('aria-label',chip.getAttribute('aria-label')||'play WPNX 107.7, free radio pensacola, live');
+lab.textContent=on?'on air':'107.7';
+};
+play.addEventListener('click',function(){chip.click();});
+if(window.MutationObserver)new MutationObserver(syncPlay).observe(chip,{attributes:true,attributeFilter:['class','aria-pressed','aria-label']});
+syncPlay();
+bar.appendChild(play);
+}
+var st=document.getElementById('searchtoggle'),fp=document.getElementById('filterpanel'),aq=document.getElementById('aq'),FK='dpc_find';
+function focusq(q){try{q.focus({preventScroll:true});}catch(e){try{q.focus();}catch(x){}}}
+if(st&&fp){
+find.setAttribute('aria-label','filter and search shows');find.setAttribute('aria-controls','filterpanel');
+var syncFind=function(){
+find.classList.toggle('on',st.classList.contains('on'));
+find.setAttribute('aria-expanded',st.getAttribute('aria-expanded')||'false');
+};
+find.addEventListener('click',function(){st.click();});
+if(window.MutationObserver)new MutationObserver(syncFind).observe(st,{attributes:true,attributeFilter:['class','aria-expanded']});
+syncFind();
+}else if(aq){
+find.setAttribute('aria-label','search the archive');
+find.addEventListener('click',function(){
+aq.scrollIntoView({block:'center'});focusq(aq);
+try{aq.select();}catch(e){}
+});
+}else{
+find.setAttribute('aria-label','search every show');
+find.addEventListener('click',function(){
+try{sessionStorage.setItem(FK,'1');}catch(e){}
+if(window.__wpnxGo)window.__wpnxGo(ARC);else location.href=ARC;
+});
+}
+if(aq){try{if(sessionStorage.getItem(FK)){sessionStorage.removeItem(FK);focusq(aq);}}catch(e){}}
+document.body.appendChild(fade);document.body.appendChild(bar);
 })();
