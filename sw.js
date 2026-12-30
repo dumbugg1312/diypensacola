@@ -1,4 +1,4 @@
-var CACHE='diypensacola-73b1b1aadc0e';
+var CACHE='diypensacola-c20716d2304c';
 var FONTS='diypensacola-fonts';
 var SHELL=["./", "offline.html", "style.css", "style.css?v=c24ca753c4", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
 var PRECACHE=["flyers/thumbs/2026-12-30_garden-palafox_stop-trumps-war-on-cuba-national-day-of-action.webp", "flyers/thumbs/2026-12-31_bettys_nye-bettys-bash.webp", "flyers/thumbs/2026-12-31_handlebar_raise-hell-nye.webp", "flyers/thumbs/2027-01-09_handlebar_ritual-6.webp", "flyers/thumbs/2027-01-10_handlebar_collective-dust.webp"];
