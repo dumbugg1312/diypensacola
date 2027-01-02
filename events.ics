@@ -23,71 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-17-downtown-music-hall-bunny-the-bear-dot-dot-curve@diypensacol
- a
-DTSTAMP:20261109T000000Z
-SEQUENCE:7822355
-DTSTART;TZID=America/Chicago:20261217T180000
-DTEND;TZID=America/Chicago:20261217T220000
-SUMMARY:Bunny The Bear\, Dot Dot Curve :)\, Mourning Glories +1 @ Downtown 
- Music Hall
-DESCRIPTION:Bunny The Bear\, Dot Dot Curve :)\, Mourning Glories\, Coastal 
- High School\ndoors 6pm / music 7pm\n$15 adv / $20 door\nhttps://diypensaco
- la.com/s/2026-12-17-downtown-music-hall-bunny-the-bear-dot-dot-curve.html\
- n\nBunny The Bear 15 year anniversary tour\, Dec 17 at @downtown_music_hal
- l\n\n@thebunnythebear @wristmeetsrazorbooking
-LOCATION:Downtown Music Hall
-URL:https://diypensacola.com/s/2026-12-17-downtown-music-hall-bunny-the-bea
- r-dot-dot-curve.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17-309-craft-night-with-wanda-doomy-wanda-doomy@diypensacola
-DTSTAMP:20261201T000000Z
-SEQUENCE:6243409
-DTSTART;TZID=America/Chicago:20261217T180000
-DTEND;TZID=America/Chicago:20261217T220000
-SUMMARY:Community Craft Night & Adult Swim with Wanda Doomy\, Wanda Doomy @
-  309
-DESCRIPTION:Community Craft Night & Adult Swim with Wanda Doomy\, Wanda Doo
- my\n6-10pm\nfree\nhttps://diypensacola.com/s/2026-12-17-309-craft-night-wi
- th-wanda-doomy-wanda-doomy.html\n\nCraft night with Wanda Doomy Dec 17 at 
- @309punkproject!
-LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-17-309-craft-night-with-wanda-doomy-
- wanda-doomy.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17-bettys-steve-herwin-cletus-bean@diypensacola
-DTSTAMP:20261216T000000Z
-SEQUENCE:9263094
-DTSTART;TZID=America/Chicago:20261217T180000
-DTEND;TZID=America/Chicago:20261217T220000
-SUMMARY:Steve Herwin\, Cletus Bean\, Dentada @ Betty’s
-DESCRIPTION:Steve Herwin\, Cletus Bean\, Dentada\ndoors 6pm / show 7pm\n$5\
- nhttps://diypensacola.com/s/2026-12-17-bettys-steve-herwin-cletus-bean.htm
- l\n\nSteve Herwin\, Cletus Bean and Dentada Dec 17 at @bettys_on_belmont\n
- \n@steve.herwin @dentadathebandfl
-LOCATION:Betty’s\, 506 W Belmont St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-17-bettys-steve-herwin-cletus-bean.h
- tml
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17-handlebar-rickshaw-billies-burger-patrol@diypensacola
-DTSTAMP:20260921T000000Z
-SEQUENCE:5091333
-DTSTART;TZID=America/Chicago:20261217T190000
-DTEND;TZID=America/Chicago:20261217T220000
-SUMMARY:Rickshaw Billie’s Burger Patrol\, Brass Wizard\, The Family Magic
-  @ The Handlebar
-DESCRIPTION:Rickshaw Billie’s Burger Patrol\, Brass Wizard\, The Family M
- agic\n7pm\nhttps://diypensacola.com/s/2026-12-17-handlebar-rickshaw-billie
- s-burger-patrol.html\n\nRickshaw Billie’s Burger Patrol dec 17 at @theha
- ndlebar850
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-17-handlebar-rickshaw-billies-burger
- -patrol.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-handlebar-katie-dineen-noah-mac@diypensacola
 DTSTAMP:20261216T000000Z
 SEQUENCE:7407900
@@ -357,7 +292,8 @@ DTEND;TZID=America/Chicago:20270101T000000
 SUMMARY:Raise Hell NYE\, Cvntteeth\, Jay Jay DuVay +3 @ The Handlebar
 DESCRIPTION:Raise Hell NYE\, Cvntteeth\, Jay Jay DuVay\, Deja Amor\, Wanda 
  Doomy\, Thotberry Shortcake\n9pm / drag show 10:30pm\n$20\nhttps://diypens
- acola.com/s/2026-12-31-handlebar-raise-hell-nye-cvntteeth.html
+ acola.com/s/2026-12-31-handlebar-raise-hell-nye-cvntteeth.html\n\nRaise He
+ ll NYE this thursday at @thehandlebar850 with DJ Cvntteeth ⛓️
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2026-12-31-handlebar-raise-hell-nye-cvntteet
  h.html
@@ -405,6 +341,37 @@ DESCRIPTION:Big D and the Kids Table\, Omnigone\ndoors 6:30pm / show 7:30pm
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-12-handlebar-big-d-and-the-kids-tabl
  e-omnigone.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-handlebar-mechanical-canine-caca-del-diablo@diypensacola
+DTSTAMP:20270101T000000Z
+SEQUENCE:13659737
+DTSTART;TZID=America/Chicago:20270114T180000
+DTEND;TZID=America/Chicago:20270114T220000
+SUMMARY:Mechanical Canine\, Caca Del Diablo\, Mourning Glories @ The Handle
+ bar
+DESCRIPTION:Mechanical Canine\, Caca Del Diablo\, Mourning Glories\ndoors 6
+ pm / show 7pm\nhttps://diypensacola.com/s/2027-01-14-handlebar-mechanical-
+ canine-caca-del-diablo.html\n\nMechanical Canine Jan 14 at @thehandlebar85
+ 0\n\n@mechk9 @caca.del.diablo @mourning.glories.official
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-14-handlebar-mechanical-canine-caca-
+ del-diablo.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-309-iemanja-brown-ericka-streeter@diypensacola
+DTSTAMP:20270101T000000Z
+SEQUENCE:2368583
+DTSTART;TZID=America/Chicago:20270114T180000
+DTEND;TZID=America/Chicago:20270114T210000
+SUMMARY:Iemanja Brown\, Ericka Streeter\, Dakota Parks @ 309
+DESCRIPTION:Iemanja Brown\, Ericka Streeter\, Dakota Parks\n6pm\nhttps://di
+ ypensacola.com/s/2027-01-14-309-iemanja-brown-ericka-streeter.html\n\nPoet
+ ry reading Jan 14 at @309punkproject with artist in residence Iemanja Brow
+ n 🖤\n\n@soulfireprose @dakotalparks
+LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-14-309-iemanja-brown-ericka-streeter
+ .html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-pacific-kava-bar-swamp-rats@diypensacola

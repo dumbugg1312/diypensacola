@@ -22,4 +22,20 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-14-handlebar-mechanical-canine-caca-del-diablo@diypensacola
+DTSTAMP:20270101T000000Z
+SEQUENCE:13659737
+DTSTART;TZID=America/Chicago:20270114T180000
+DTEND;TZID=America/Chicago:20270114T220000
+SUMMARY:Mechanical Canine\, Caca Del Diablo\, Mourning Glories @ The Handle
+ bar
+DESCRIPTION:Mechanical Canine\, Caca Del Diablo\, Mourning Glories\ndoors 6
+ pm / show 7pm\nhttps://diypensacola.com/s/2027-01-14-handlebar-mechanical-
+ canine-caca-del-diablo.html\n\nMechanical Canine Jan 14 at @thehandlebar85
+ 0\n\n@mechk9 @caca.del.diablo @mourning.glories.official
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-14-handlebar-mechanical-canine-caca-
+ del-diablo.html
+END:VEVENT
 END:VCALENDAR

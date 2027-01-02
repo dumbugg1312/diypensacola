@@ -22,4 +22,19 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-14-309-iemanja-brown-ericka-streeter@diypensacola
+DTSTAMP:20270101T000000Z
+SEQUENCE:2368583
+DTSTART;TZID=America/Chicago:20270114T180000
+DTEND;TZID=America/Chicago:20270114T210000
+SUMMARY:Iemanja Brown\, Ericka Streeter\, Dakota Parks @ 309
+DESCRIPTION:Iemanja Brown\, Ericka Streeter\, Dakota Parks\n6pm\nhttps://di
+ ypensacola.com/s/2027-01-14-309-iemanja-brown-ericka-streeter.html\n\nPoet
+ ry reading Jan 14 at @309punkproject with artist in residence Iemanja Brow
+ n 🖤\n\n@soulfireprose @dakotalparks
+LOCATION:309\, 309 N 6th Ave\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-14-309-iemanja-brown-ericka-streeter
+ .html
+END:VEVENT
 END:VCALENDAR

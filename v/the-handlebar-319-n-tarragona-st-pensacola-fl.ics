@@ -23,20 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-handlebar-raise-hell-nye-cvntteeth@diypensacola
-DTSTAMP:20261228T000000Z
-SEQUENCE:3117310
-DTSTART;TZID=America/Chicago:20261231T210000
-DTEND;TZID=America/Chicago:20270101T000000
-SUMMARY:Raise Hell NYE\, Cvntteeth\, Jay Jay DuVay +3 @ The Handlebar
-DESCRIPTION:Raise Hell NYE\, Cvntteeth\, Jay Jay DuVay\, Deja Amor\, Wanda 
- Doomy\, Thotberry Shortcake\n9pm / drag show 10:30pm\n$20\nhttps://diypens
- acola.com/s/2026-12-31-handlebar-raise-hell-nye-cvntteeth.html
-LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
-URL:https://diypensacola.com/s/2026-12-31-handlebar-raise-hell-nye-cvntteet
- h.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-09-handlebar-ritual-6@diypensacola
 DTSTAMP:20261228T000000Z
 SEQUENCE:8746665
@@ -79,6 +65,22 @@ DESCRIPTION:Big D and the Kids Table\, Omnigone\ndoors 6:30pm / show 7:30pm
 LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
 URL:https://diypensacola.com/s/2027-01-12-handlebar-big-d-and-the-kids-tabl
  e-omnigone.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-handlebar-mechanical-canine-caca-del-diablo@diypensacola
+DTSTAMP:20270101T000000Z
+SEQUENCE:13659737
+DTSTART;TZID=America/Chicago:20270114T180000
+DTEND;TZID=America/Chicago:20270114T220000
+SUMMARY:Mechanical Canine\, Caca Del Diablo\, Mourning Glories @ The Handle
+ bar
+DESCRIPTION:Mechanical Canine\, Caca Del Diablo\, Mourning Glories\ndoors 6
+ pm / show 7pm\nhttps://diypensacola.com/s/2027-01-14-handlebar-mechanical-
+ canine-caca-del-diablo.html\n\nMechanical Canine Jan 14 at @thehandlebar85
+ 0\n\n@mechk9 @caca.del.diablo @mourning.glories.official
+LOCATION:The Handlebar\, 319 N Tarragona St\, Pensacola\, FL
+URL:https://diypensacola.com/s/2027-01-14-handlebar-mechanical-canine-caca-
+ del-diablo.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-handlebar-colour-revolt@diypensacola
