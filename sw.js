@@ -1,4 +1,4 @@
-var CACHE='diypensacola-0399a03c3abc';
+var CACHE='diypensacola-f087fa91e00a';
 var FONTS='diypensacola-fonts';
 var SHELL=["./", "offline.html", "style.css", "style.css?v=c24ca753c4", "logo-hdr.webp", "flyer-soon.webp", "favicon-48.png", "manifest.webmanifest", "flag.js"];
 var PRECACHE=["flyers/thumbs/2027-01-09_handlebar_ritual-6.webp", "flyers/thumbs/2027-01-10_handlebar_collective-dust.webp"];
